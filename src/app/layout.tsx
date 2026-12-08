@@ -4,6 +4,7 @@ import "./globals.css";
 import { ToastProvider } from "@/components/ToastProvider";
 import { ScrollProgressBar } from "@/components/SiteChrome";
 import { COUPON_CODE, getSiteUrl, SITE_NAME } from "@/lib/siteConfig";
+import { Analytics } from "@vercel/analytics/next";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -78,6 +79,7 @@ export default function RootLayout({
           <ScrollProgressBar />
           {children}
         </ToastProvider>
+        <Analytics />
       </body>
     </html>
   );
