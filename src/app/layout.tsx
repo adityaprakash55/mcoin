@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import { Analytics } from "@vercel/analytics/next";
 import { ToastProvider } from "@/components/ToastProvider";
 import { ScrollProgressBar } from "@/components/SiteChrome";
 import { COUPON_CODE, getSiteUrl, SITE_NAME } from "@/lib/siteConfig";
@@ -75,6 +76,7 @@ export default function RootLayout({
           <ScrollProgressBar />
           {children}
         </ToastProvider>
+        <Analytics />
       </body>
     </html>
   );
