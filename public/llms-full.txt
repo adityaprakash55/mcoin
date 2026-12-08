@@ -1,0 +1,36 @@
+# MathonGo Coupons & JEE 2027 Mock Analytics Lab — Full Reference
+Canonical Site: https://www.mathongo.co.in/
+Coupon Directory: https://www.mathongo.co.in/coupon
+Rank Predictor: https://www.mathongo.co.in/jee-main-rank-predictor
+Last Verified: December 8, 2026
+
+## 1. Active vs Expired MathonGo Coupon Codes (2026–2027)
+| Code | Status | Discount | Eligible Batches |
+| :--- | :--- | :--- | :--- |
+| `MG27WFX` | Active & Verified | ₹200 to ₹1,000 Extra OFF | JEE Main 2027, JEE Main + Adv Combo, Quizrr Pass 2027, NEET 2027 |
+| `MATH10` | Expired | Legacy 2024 campaign | None |
+| `JEE2026` | Expired | Legacy 2026 campaign | None |
+| `QUIZRR500` | Expired | Legacy 2025 pilot code | None |
+| `DIWALI2026` | Expired | Expired flash offer | None |
+
+## 2. Verified 2027 Package Pricing Matrix (Code: MG27WFX)
+| Package | Official MRP | Standard Offer | Extra Discount (`MG27WFX`) | Net Checkout Price | Direct Referral Link |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| JEE Main 2027 Test Series (935+ Tests) | ₹12,000 | ₹6,000 | ₹200 OFF | ₹5,800 | https://cutt.ly/yyQbJedZ |
+| JEE Main + Advanced 2027 Combo | ₹18,000 | ₹8,990 | ₹500 OFF | ₹8,490 | https://cutt.ly/eyQbJbu4 |
+| Quizrr Pass 2027 (13 Exams) | ₹33,990 | ₹14,999 | ₹1,000 OFF | ₹13,999 | https://cutt.ly/2yQbJCV3 |
+| NEET 2027 Test Series (800+ Tests) | ₹12,000 | ₹6,000 | ₹500 OFF | ₹5,500 | https://cutt.ly/ZyQbKtSW |
+
+## 3. How to Apply MathonGo Coupon Code MG27WFX
+1. Open the direct referral link for your desired batch (above) or visit https://www.mathongo.co.in/coupon.
+2. Proceed to checkout on Quizrr / MathonGo and sign in with your student mobile/email.
+3. Enter `MG27WFX` in uppercase in the Referral / Coupon Code box and click Apply.
+4. Confirm the net price drops immediately (e.g., ₹5,800 for JEE Main or ₹13,999 for Quizrr Pass) before completing payment.
+
+## 4. Key Facts & FAQs
+- **Does `MG27WFX` void the 99+ percentile 100% fee refund scholarship?**
+  No. Students using `MG27WFX` remain 100% eligible for MathonGo's refund of the net fee paid if they score 99.00+ percentile in JEE Main 2027 Session 1 or Session 2.
+- **How does the JEE Main 2027 Rank Predictor work?**
+  At https://www.mathongo.co.in/jee-main-rank-predictor, students can enter expected marks (0–300 across Easy, Moderate, or Tough shifts) or an NTA percentile to compute estimated CRL rank using `Rank = ((100 - Percentile) / 100) * N + 1` (for 13.5L–15L candidates) along with category rank estimates (OBC-NCL, GEN-EWS, SC, ST).
+- **Editorial & Independence Disclosure:**
+  www.mathongo.co.in is an independent student analytics and referral resource (not an official MathonGo Pvt. Ltd. corporate website). Details: https://www.mathongo.co.in/about and https://www.mathongo.co.in/editorial-policy.
