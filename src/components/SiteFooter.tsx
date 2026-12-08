@@ -49,6 +49,11 @@ export function SiteFooter({ variant = "home" }: { variant?: "home" | "coupon" }
                 <a href="#percentile">Percentile Predictor</a>
               </li>
               <li>
+                <Link href="/jee-main-rank-predictor">
+                  JEE Main Rank Predictor 2027
+                </Link>
+              </li>
+              <li>
                 <a href="#negative-marking">Negative Marking Simulator</a>
               </li>
               <li>
@@ -69,6 +74,11 @@ export function SiteFooter({ variant = "home" }: { variant?: "home" | "coupon" }
           <ul>
             <li>
               <Link href="/coupon">Code {COUPON_CODE} Checkout Directory</Link>
+            </li>
+            <li>
+              <Link href="/jee-main-rank-predictor">
+                JEE Main Rank Predictor 2027
+              </Link>
             </li>
             <li>
               <Link href="/quizrr-pass-review-2027">

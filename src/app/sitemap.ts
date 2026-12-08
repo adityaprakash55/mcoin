@@ -29,6 +29,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       ],
     },
     {
+      url: `${siteUrl}/jee-main-rank-predictor`,
+      lastModified,
+      changeFrequency: "daily",
+      priority: 0.95,
+    },
+    {
       url: `${siteUrl}/allen-vs-motion-vs-mathongo-test-series`,
       lastModified,
       changeFrequency: "weekly",

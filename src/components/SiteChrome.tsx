@@ -62,6 +62,9 @@ export function HomeNavbar() {
           <a href="#percentile" className="nav-link" onClick={closeNav}>
             Percentile Predictor
           </a>
+          <Link href="/jee-main-rank-predictor" className="nav-link" onClick={closeNav}>
+            Rank Predictor
+          </Link>
           <a href="#negative-marking" className="nav-link" onClick={closeNav}>
             Negative Marking
           </a>
@@ -71,14 +74,8 @@ export function HomeNavbar() {
           <a href="#pricing-tiers" className="nav-link" onClick={closeNav}>
             Pricing &amp; Tiers
           </a>
-          <a href="#mock-lab" className="nav-link" onClick={closeNav}>
-            NTA Mock Lab
-          </a>
           <a href="#cbt-demo" className="nav-link" onClick={closeNav}>
             CBT Demo
-          </a>
-          <a href="#faq" className="nav-link" onClick={closeNav}>
-            FAQ
           </a>
           <Link href="/coupon" className="nav-link nav-link-dir" onClick={closeNav}>
             Coupon Directory →
@@ -102,6 +99,7 @@ export function SubpageNavbar({ activePath }: { activePath: string }) {
 
   const links = [
     { href: "/", label: "NTA Mock Lab" },
+    { href: "/jee-main-rank-predictor", label: "Rank Predictor" },
     {
       href: "/allen-vs-motion-vs-mathongo-test-series",
       label: "Allen vs MathonGo",

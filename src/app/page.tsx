@@ -232,9 +232,12 @@ export default function HomePage() {
                   </div>
 
                   <p className="hero-sub">
-                    Predict your JEE Main 2027 percentile, simulate negative
-                    marking penalty impacts, calculate exact net MathonGo test
-                    series fees with discount code{" "}
+                    Predict your JEE Main 2027 percentile, calculate your{" "}
+                    <Link href="/jee-main-rank-predictor" className="inline-link">
+                      JEE Main 2027 Rank
+                    </Link>
+                    , simulate negative marking penalty impacts, calculate exact
+                    net MathonGo test series fees with discount code{" "}
                     <strong>{COUPON_CODE}</strong>, and claim direct referral
                     links.
                   </p>
