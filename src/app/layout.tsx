@@ -1,7 +1,9 @@
 import type { Metadata, Viewport } from "next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import "./globals.css";
 import { ToastProvider } from "@/components/ToastProvider";
 import { ScrollProgressBar } from "@/components/SiteChrome";
+import { NonBlockingFonts } from "@/components/NonBlockingFonts";
 import { COUPON_CODE, getSiteUrl, SITE_NAME } from "@/lib/siteConfig";
 
 export const viewport: Viewport = {
@@ -65,16 +67,14 @@ export default function RootLayout({
           href="https://fonts.gstatic.com"
           crossOrigin="anonymous"
         />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700;800&display=swap"
-          rel="stylesheet"
-        />
       </head>
       <body>
+        <NonBlockingFonts />
         <ToastProvider>
           <ScrollProgressBar />
           {children}
         </ToastProvider>
+        <SpeedInsights />
       </body>
     </html>
   );

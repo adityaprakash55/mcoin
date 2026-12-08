@@ -11,7 +11,7 @@ import {
 import { SubpageNavbar } from "@/components/SiteChrome";
 import { SiteFooter } from "@/components/SiteFooter";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 3600;
 
 const SITE_URL = getSiteUrl();
 const PAGE_URL = `${SITE_URL}/quizrr-pass-review-2027`;

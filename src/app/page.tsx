@@ -24,73 +24,59 @@ import { FeeCalculator } from "@/components/FeeCalculator";
 import { CbtDemo } from "@/components/CbtDemo";
 import { CopyCodeBadge } from "@/components/CopyCodeBadge";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 3600;
 
 const SITE_URL = getSiteUrl();
 
-type SearchParamsInput = Promise<{ [key: string]: string | string[] | undefined }>;
-
-export async function generateMetadata({
-  searchParams,
-}: {
-  searchParams: SearchParamsInput;
-}): Promise<Metadata> {
-  const sp = await searchParams;
-  const hasSearchQuery = Boolean(sp?.q || sp?.search_term_string);
-
-  return {
+export const metadata: Metadata = {
+  title: `MathonGo Coupon Code 2027 (${COUPON_CODE}) — MathonGo Coupons & Discount Code`,
+  description: `Verified MathonGo coupons & discount code ${COUPON_CODE} for 2027: Save ₹1,000 OFF Quizrr Pass (₹13,999 net), ₹500 OFF JEE Combo & NEET, ₹200 OFF JEE Main (₹5,800 net) + interactive JEE Mock Lab.`,
+  keywords: [
+    "MathonGo coupons",
+    "MathonGo coupon code",
+    "MathonGo coupon code 2027",
+    "MathonGo discount code",
+    "MathonGo discount coupon code",
+    "MathonGo referral code",
+    "Quizrr coupon code",
+    "Quizrr discount code",
+    COUPON_CODE,
+    "MathonGo test series discount",
+    "JEE Main 2027 test series coupon",
+    "Quizrr Pass coupon code",
+    "MathonGo NEET test series discount",
+    "JEE percentile calculator",
+    "negative marking simulator",
+  ],
+  alternates: {
+    canonical: `${SITE_URL}/`,
+    languages: {
+      "en-IN": `${SITE_URL}/`,
+    },
+  },
+  openGraph: {
+    type: "website",
+    locale: "en_IN",
+    url: `${SITE_URL}/`,
     title: `MathonGo Coupon Code 2027 (${COUPON_CODE}) — MathonGo Coupons & Discount Code`,
-    description: `Verified MathonGo coupons & discount code ${COUPON_CODE} for 2027: Save ₹1,000 OFF Quizrr Pass (₹13,999 net), ₹500 OFF JEE Combo & NEET, ₹200 OFF JEE Main (₹5,800 net) + interactive JEE Mock Lab.`,
-    keywords: [
-      "MathonGo coupons",
-      "MathonGo coupon code",
-      "MathonGo coupon code 2027",
-      "MathonGo discount code",
-      "MathonGo discount coupon code",
-      "MathonGo referral code",
-      "Quizrr coupon code",
-      "Quizrr discount code",
-      COUPON_CODE,
-      "MathonGo test series discount",
-      "JEE Main 2027 test series coupon",
-      "Quizrr Pass coupon code",
-      "MathonGo NEET test series discount",
-      "JEE percentile calculator",
-      "negative marking simulator",
-    ],
-    alternates: {
-      canonical: `${SITE_URL}/`,
-      languages: {
-        "en-IN": `${SITE_URL}/`,
+    description: `Verified MathonGo Quizrr coupons & discount code ${COUPON_CODE}. JEE Main 2027 net ₹5,800, Quizrr Pass net ₹13,999, plus interactive score percentile predictor.`,
+    images: [
+      {
+        url: `${SITE_URL}/mathongo-offer.jpg`,
+        width: 1200,
+        height: 630,
+        alt: `MathonGo Coupon Code 2027 ${COUPON_CODE} — Up to ₹1,000 OFF on Quizrr Test Series`,
       },
-    },
-    ...(hasSearchQuery
-      ? { robots: { index: false, follow: false } }
-      : {}),
-    openGraph: {
-      type: "website",
-      locale: "en_IN",
-      url: `${SITE_URL}/`,
-      title: `MathonGo Coupon Code 2027 (${COUPON_CODE}) — MathonGo Coupons & Discount Code`,
-      description: `Verified MathonGo Quizrr coupons & discount code ${COUPON_CODE}. JEE Main 2027 net ₹5,800, Quizrr Pass net ₹13,999, plus interactive score percentile predictor.`,
-      images: [
-        {
-          url: `${SITE_URL}/mathongo-offer.jpg`,
-          width: 1200,
-          height: 630,
-          alt: `MathonGo Coupon Code 2027 ${COUPON_CODE} — Up to ₹1,000 OFF on Quizrr Test Series`,
-        },
-      ],
-      siteName: SITE_NAME,
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: `MathonGo Coupon Code 2027 (${COUPON_CODE}) — Up to ₹1,000 OFF`,
-      description: `Verified MathonGo coupons & discount code ${COUPON_CODE}: ₹1,000 OFF Quizrr Pass, ₹500 OFF Combo & NEET, ₹200 OFF JEE Main 2027.`,
-      images: [`${SITE_URL}/mathongo-offer.jpg`],
-    },
-  };
-}
+    ],
+    siteName: SITE_NAME,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `MathonGo Coupon Code 2027 (${COUPON_CODE}) — Up to ₹1,000 OFF`,
+    description: `Verified MathonGo coupons & discount code ${COUPON_CODE}: ₹1,000 OFF Quizrr Pass, ₹500 OFF Combo & NEET, ₹200 OFF JEE Main 2027.`,
+    images: [`${SITE_URL}/mathongo-offer.jpg`],
+  },
+};
 
 const FAQ_ITEMS: FaqEntry[] = [
   {
@@ -175,14 +161,23 @@ export default function HomePage() {
                 href="/coupon"
                 title={`MathonGo Coupons & Discount Code 2027 : ${COUPON_CODE} — Tap to Apply Up to ₹1,000 Off`}
               >
-                <img
-                  src="/code.png"
-                  alt={`MathonGo Coupons & Discount Code 2027 : ${COUPON_CODE} — Verified Tiered Extra Discounts on Quizrr Test Series`}
-                  className="promo-banner-img"
-                  width={2170}
-                  height={725}
-                  fetchPriority="high"
-                />
+                <picture>
+                  <source
+                    media="(max-width: 640px)"
+                    srcSet="/code-mobile.webp"
+                    type="image/webp"
+                  />
+                  <source srcSet="/code.webp" type="image/webp" />
+                  <img
+                    src="/code.png"
+                    alt={`MathonGo Coupons & Discount Code 2027 : ${COUPON_CODE} — Verified Tiered Extra Discounts on Quizrr Test Series`}
+                    className="promo-banner-img"
+                    width={1400}
+                    height={468}
+                    fetchPriority="high"
+                    decoding="async"
+                  />
+                </picture>
               </Link>
             </div>
 

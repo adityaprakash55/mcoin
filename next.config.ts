@@ -6,6 +6,7 @@ const nextConfig: NextConfig = {
   },
   poweredByHeader: false,
   trailingSlash: false,
+  compress: true,
   async headers() {
     return [
       {
@@ -26,6 +27,15 @@ const nextConfig: NextConfig = {
         ],
       },
       {
+        source: "/:asset(code\\.webp|code-mobile\\.webp|code\\.png|mathongo-offer\\.jpg|favicon\\.svg|favicon\\.ico|favicon-96x96\\.png|apple-touch-icon\\.png|web-app-manifest-192x192\\.png|web-app-manifest-512x512\\.png)",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=31536000, immutable",
+          },
+        ],
+      },
+      {
         source: "/sitemap.xml",
         headers: [
           {
@@ -34,7 +44,7 @@ const nextConfig: NextConfig = {
           },
           {
             key: "Cache-Control",
-            value: "public, max-age=3600, s-maxage=3600",
+            value: "public, max-age=3600, s-maxage=3600, stale-while-revalidate=86400",
           },
         ],
       },
