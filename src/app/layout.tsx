@@ -46,6 +46,9 @@ export const metadata: Metadata = {
     apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }],
   },
   manifest: "/site.webmanifest",
+  verification: {
+    google: "rCZt0Gu0gyhqMYj1KanPKDN0bveSJC_rKryXqfJHR8U",
+  },
   other: {
     "geo.region": "IN",
     "geo.country": "India",
