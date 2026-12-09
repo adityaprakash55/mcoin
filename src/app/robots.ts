@@ -13,6 +13,7 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/api/"],
       },
       { userAgent: "Googlebot", allow: "/" },
+      { userAgent: "Googlebot-Image", allow: "/" },
       { userAgent: "Google-Extended", allow: "/" },
       { userAgent: "Bingbot", allow: "/" },
       { userAgent: "GPTBot", allow: "/" },

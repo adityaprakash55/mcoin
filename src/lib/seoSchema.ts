@@ -23,9 +23,9 @@ export function buildOrganizationSchema(siteUrl = getSiteUrl()) {
     url: `${siteUrl}/`,
     logo: {
       "@type": "ImageObject",
-      url: `${siteUrl}/favicon-96x96.png`,
-      width: 96,
-      height: 96,
+      url: `${siteUrl}/web-app-manifest-512x512.png`,
+      width: 512,
+      height: 512,
     },
     description: `Verified MathonGo coupons, Quizrr discount code ${COUPON_CODE}, JEE Main percentile predictor, and negative marking diagnostics.`,
   };
