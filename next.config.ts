@@ -27,6 +27,15 @@ const nextConfig: NextConfig = {
         ],
       },
       {
+        source: "/fonts/:file*",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=31536000, immutable",
+          },
+        ],
+      },
+      {
         source: "/:asset(code\\.webp|code-mobile\\.webp|code\\.png|mathongo-offer\\.jpg|favicon\\.svg|favicon\\.ico|favicon-96x96\\.png|apple-touch-icon\\.png|web-app-manifest-192x192\\.png|web-app-manifest-512x512\\.png)",
         headers: [
           {
