@@ -176,7 +176,7 @@ export default function QuizrrPassReviewPage() {
                 <th>Standard Offer</th>
                 <th>Code {COUPON_CODE} Extra OFF</th>
                 <th className="featured">Net Checkout Price</th>
-                <th>Referral Link</th>
+                <th>Coupon Link</th>
               </tr>
             </thead>
             <tbody>

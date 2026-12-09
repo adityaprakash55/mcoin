@@ -16,7 +16,7 @@ export function CopyCodeBadge({
       type="button"
       className="badge-em"
       onClick={() => copyText(COUPON_CODE)}
-      title="Click to copy referral code"
+      title="Click to copy coupon code"
     >
       <svg
         width="10"
@@ -99,9 +99,9 @@ export function CopyReferralLinkButton({ url }: { url: string }) {
       type="button"
       className="btn-tab-copy-link"
       onClick={() =>
-        copyText(url, `Shareable referral link copied: ${url}`)
+        copyText(url, `Direct coupon link copied: ${url}`)
       }
-      title={`Copy direct shareable referral link: ${url}`}
+      title={`Copy direct coupon link: ${url}`}
     >
       <svg
         width="12"
@@ -115,7 +115,7 @@ export function CopyReferralLinkButton({ url }: { url: string }) {
         <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
         <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
       </svg>
-      Copy Referral Link
+      Copy Coupon Link
     </button>
   );
 }

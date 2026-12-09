@@ -19,8 +19,8 @@ export function SiteFooter({ variant = "home" }: { variant?: "home" | "coupon" }
           </div>
           <div className="footer-desc">
             {variant === "coupon"
-              ? `Independent student peer portal for JEE 2027 aspirants. Not an official MathonGo corporate website. Verified Referral Code: ${COUPON_CODE} supports free open academic utilities.`
-              : `Independent student analytics & referral resource — not affiliated with MathonGo Pvt. Ltd. MathonGo & Quizrr are trademarks of their respective owners. • Verified Referral Code: ${COUPON_CODE}`}
+              ? `Independent student peer portal for JEE 2027 aspirants. Not an official MathonGo corporate website. Verified Coupon Code: ${COUPON_CODE} supports free open academic utilities.`
+              : `Independent student analytics & coupon resource — not affiliated with MathonGo Pvt. Ltd. MathonGo & Quizrr are trademarks of their respective owners. • Verified Coupon Code: ${COUPON_CODE}`}
           </div>
         </div>
 
@@ -111,9 +111,9 @@ export function SiteFooter({ variant = "home" }: { variant?: "home" | "coupon" }
       </div>
 
       <div className="footer-bottom">
-        Independent student analytics &amp; referral resource — not affiliated
+        Independent student analytics &amp; coupon resource — not affiliated
         with MathonGo Pvt. Ltd. MathonGo &amp; Quizrr are trademarks of their
-        respective owners. &nbsp;·&nbsp; Verified Referral Code:{" "}
+        respective owners. &nbsp;·&nbsp; Verified Coupon Code:{" "}
         <strong style={{ color: "#FFFFFF" }}>{COUPON_CODE}</strong> &nbsp;·&nbsp;{" "}
         <Link href="/coupon" style={{ color: "#7AB7FF", fontWeight: 700 }}>
           View All 4 Test Series Batches &amp; Apply Code ↗

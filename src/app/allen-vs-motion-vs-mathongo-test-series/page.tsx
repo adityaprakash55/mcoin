@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     url: PAGE_URL,
     title:
       "Allen CBT vs Motion vs MathonGo (Quizrr) vs PW Test Series for JEE 2027",
-    description: `Side-by-side technical and academic comparison of Allen, Motion, PW, and MathonGo Quizrr JEE 2027 test series covering NTA CBT simulation, analytics depth, reattempt rules, and net fee after referral code ${COUPON_CODE}.`,
+    description: `Side-by-side technical and academic comparison of Allen, Motion, PW, and MathonGo Quizrr JEE 2027 test series covering NTA CBT simulation, analytics depth, reattempt rules, and net fee after coupon code ${COUPON_CODE}.`,
     images: [`${SITE_URL}/mathongo-offer.jpg`],
     siteName: SITE_NAME,
   },
@@ -47,11 +47,11 @@ const FAQS = [
   },
   {
     q: `What is the net fee for MathonGo JEE Main 2027 with code ${COUPON_CODE}?`,
-    a: `The standard offer price is ₹6,000 (MRP ₹12,000). Applying referral code ${COUPON_CODE} gives ₹200 instant discount, bringing the final payable amount to ₹5,800. For Quizrr Pass (13 exams), code ${COUPON_CODE} gives ₹1,000 OFF (net ₹13,999). This includes access to all 935+ tests and video solutions.`,
+    a: `The standard offer price is ₹6,000 (MRP ₹12,000). Applying coupon code ${COUPON_CODE} gives ₹200 instant discount, bringing the final payable amount to ₹5,800. For Quizrr Pass (13 exams), code ${COUPON_CODE} gives ₹1,000 OFF (net ₹13,999). This includes access to all 935+ tests and video solutions.`,
   },
   {
-    q: `Is the 100% fee refund scholarship valid when using referral code ${COUPON_CODE}?`,
-    a: "Yes. Any student who scores 99.00+ percentile in JEE Main 2027 Session 1 or Session 2 is eligible for a 100% full fee refund from MathonGo, regardless of whether a referral code was used at purchase.",
+    q: `Is the 100% fee refund scholarship valid when using coupon code ${COUPON_CODE}?`,
+    a: "Yes. Any student who scores 99.00+ percentile in JEE Main 2027 Session 1 or Session 2 is eligible for a 100% full fee refund from MathonGo, regardless of whether a coupon code was used at purchase.",
   },
   {
     q: "How does the Quizrr Pass differ from the single JEE Main Test Series?",
@@ -94,7 +94,7 @@ export default function AllenVsMathongoPage() {
         datePublished: "2026-10-18T12:00:00+05:30",
         dateModified: LAST_MODIFIED_ISO,
         mainEntityOfPage: PAGE_URL,
-        description: `Side-by-side comparison of Allen, Motion, PW, and MathonGo Quizrr JEE 2027 test series and net fee after referral code ${COUPON_CODE}.`,
+        description: `Side-by-side comparison of Allen, Motion, PW, and MathonGo Quizrr JEE 2027 test series and net fee after coupon code ${COUPON_CODE}.`,
       },
       {
         "@type": "FAQPage",
@@ -406,7 +406,7 @@ export default function AllenVsMathongoPage() {
         </div>
 
         <h2 className="article-h2">
-          4. How to Apply Referral Code {COUPON_CODE} for Tiered Quizrr
+          4. How to Apply Coupon Code {COUPON_CODE} for Tiered Quizrr
           Discounts
         </h2>
         <div className="article-card" style={{ marginBottom: 30 }}>
@@ -432,7 +432,7 @@ export default function AllenVsMathongoPage() {
             }}
           >
             <li>
-              Use our direct referral links for{" "}
+              Use our direct coupon links for{" "}
               <a
                 href={REFERRAL_LINKS.jeeMain}
                 target="_blank"
@@ -465,7 +465,7 @@ export default function AllenVsMathongoPage() {
               Click <strong>&ldquo;Proceed to Checkout&rdquo;</strong>.
             </li>
             <li>
-              In the referral / coupon code input box, enter{" "}
+              In the Coupon Code input box, enter{" "}
               <strong className="code-pill">{COUPON_CODE}</strong> in all-caps.
             </li>
             <li>
@@ -510,7 +510,7 @@ export default function AllenVsMathongoPage() {
           <h2>Save Up to ₹1,000 on MathonGo Quizrr 2027</h2>
           <p>
             Enroll in the Quizrr JEE Main 2027 Test Series (935+ tests, net
-            ₹5,800) or the Quizrr Pass (net ₹13,999) and apply verified referral
+            ₹5,800) or the Quizrr Pass (net ₹13,999) and apply verified coupon
             code <strong>{COUPON_CODE}</strong> at checkout for instant savings.
           </p>
           <Link href="/coupon" className="cta-btn-primary">

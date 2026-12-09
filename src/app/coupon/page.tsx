@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     "MathonGo Discount Code",
     "Mathongo Test Series Coupon Code",
     "Coupon Code for Mathongo Test Series",
-    "MathonGo Referral Code",
+    "MathonGo Promo Code",
     COUPON_CODE,
     "Quizrr coupon code",
     "quizrr pass discount code",
@@ -65,7 +65,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: `MathonGo Coupons & Discount Code 2027 (${COUPON_CODE})`,
-    description: `Verified MathonGo Quizrr referral code ${COUPON_CODE}: tiered savings up to ₹1,000 extra OFF on Quizrr Pass, JEE Main 2027, Combo & NEET.`,
+    description: `Verified MathonGo Quizrr coupon code ${COUPON_CODE}: tiered savings up to ₹1,000 extra OFF on Quizrr Pass, JEE Main 2027, Combo & NEET.`,
     images: [`${SITE_URL}/mathongo-offer.jpg`],
   },
 };
@@ -77,7 +77,7 @@ const COUPON_FAQS: FaqEntry[] = [
   },
   {
     q: "2. How do I get a ₹1,000 discount on MathonGo Test Series?",
-    a: `Simply copy the coupon code ${COUPON_CODE} from this page or use our direct Quizrr Pass referral link. Visit MathonGo/Quizrr, select Quizrr Pass 2027, and enter ${COUPON_CODE} in the coupon code field during checkout to unlock ₹1,000 extra OFF.`,
+    a: `Simply copy the coupon code ${COUPON_CODE} from this page or use our direct Quizrr Pass coupon link. Visit MathonGo/Quizrr, select Quizrr Pass 2027, and enter ${COUPON_CODE} in the coupon code field during checkout to unlock ₹1,000 extra OFF.`,
   },
   {
     q: `3. Does coupon code ${COUPON_CODE} work for MathonGo Quizrr Pass?`,
@@ -88,16 +88,16 @@ const COUPON_FAQS: FaqEntry[] = [
     a: `Yes. ${COUPON_CODE} applies to JEE Main 2027 (net ₹5,800), JEE Main + Advanced Combo (net ₹8,490), Quizrr Pass 2027 covering 13 engineering exams including BITSAT & UGEE (net ₹13,999), and NEET 2027 (net ₹5,500).`,
   },
   {
-    q: "5. Can I combine the MathonGo referral code with existing discounts?",
-    a: `Yes. ${COUPON_CODE} applies an extra referral deduction on top of Quizrr's standard offer pricing (e.g., deducting ₹200 off the ₹6,000 standard JEE Main offer price).`,
+    q: "5. Can I combine the MathonGo coupon code with existing discounts?",
+    a: `Yes. ${COUPON_CODE} applies an extra coupon deduction on top of Quizrr's standard offer pricing (e.g., deducting ₹200 off the ₹6,000 standard JEE Main offer price).`,
   },
   {
     q: "6. Are there any 100% free MathonGo Test Series coupon codes?",
-    a: `No legitimate coupon code makes the full paid Quizrr test series completely free. However, ${COUPON_CODE} gives the maximum official referral discount (up to ₹1,000 OFF) and preserves 100% fee refund eligibility if you score 99.00+ percentile in JEE Main 2027.`,
+    a: `No legitimate coupon code makes the full paid Quizrr test series completely free. However, ${COUPON_CODE} gives the maximum official coupon discount (up to ₹1,000 OFF) and preserves 100% fee refund eligibility if you score 99.00+ percentile in JEE Main 2027.`,
   },
   {
     q: `7. What should I do if MathonGo coupon code ${COUPON_CODE} does not work?`,
-    a: `Make sure you enter ${COUPON_CODE} in capital letters without any extra spaces, or open the direct shareable referral link for your chosen batch above so the referral code applies seamlessly.`,
+    a: `Make sure you enter ${COUPON_CODE} in capital letters without any extra spaces, or open the direct shareable coupon link for your chosen batch above so the coupon code applies seamlessly.`,
   },
   {
     q: "8. Is MathonGo Test Series worth it for JEE Main and JEE Advanced preparation?",
@@ -109,10 +109,10 @@ const COUPON_FAQS: FaqEntry[] = [
   },
   {
     q: `10. How long is MathonGo coupon code ${COUPON_CODE} valid?`,
-    a: `${COUPON_CODE} is an active 2026–2027 student referral code with no redemption limit. Click any batch's Get Discount link above to verify live checkout pricing.`,
+    a: `${COUPON_CODE} is an active 2026–2027 student coupon code with no redemption limit. Click any batch's Get Discount link above to verify live checkout pricing.`,
   },
   {
-    q: `11. Does using referral code ${COUPON_CODE} affect my 100% fee refund scholarship?`,
+    q: `11. Does using coupon code ${COUPON_CODE} affect my 100% fee refund scholarship?`,
     a: `No. You remain 100% eligible for MathonGo's full fee refund scholarship when using code ${COUPON_CODE}. If you score 99.00+ percentile in JEE Main 2027, you can submit your scorecard within 30 days of results to receive a 100% refund of your net payment.`,
   },
 ];
@@ -128,7 +128,7 @@ export default function CouponDirectoryPage() {
         "@id": `${SITE_URL}/coupon#webpage`,
         url: `${SITE_URL}/coupon`,
         name: `MathonGo Coupons & Discount Code Directory (${COUPON_CODE}) | 2027`,
-        description: `Official referral directory and checkout verification for MathonGo Quizrr 2027 test series. Code ${COUPON_CODE} unlocks verified tiered discounts.`,
+        description: `Official coupon directory and checkout verification for MathonGo Quizrr 2027 test series. Code ${COUPON_CODE} unlocks verified tiered discounts.`,
         isPartOf: { "@id": `${SITE_URL}/#website` },
       },
       buildBreadcrumbSchema(
@@ -173,7 +173,7 @@ export default function CouponDirectoryPage() {
               Back to JEE Mock Lab &amp; Percentile Predictor
             </Link>
             <span className="top-ref-pill">
-              ✓ Referral Code: <strong>{COUPON_CODE}</strong> (Verified Active
+              ✓ Coupon Code: <strong>{COUPON_CODE}</strong> (Verified Active
               on Quizrr)
             </span>
           </div>
@@ -196,17 +196,17 @@ export default function CouponDirectoryPage() {
             </h1>
             <p className="coupon-sub">
               Direct checkout verification directory for MathonGo Quizrr test
-              series and Quizrr Pass. Verified student referral discount code{" "}
+              series and Quizrr Pass. Verified student coupon discount code{" "}
               <strong>{COUPON_CODE}</strong> unlocks tiered savings up to ₹1,000
               extra OFF at checkout. Select your exam batch below to open
-              official Quizrr checkout via your direct shareable referral link.
+              official Quizrr checkout via your direct shareable coupon link.
             </p>
 
             {/* Primary Top Action Card */}
             <div className="top-action-card">
               <div className="code-headline-row">
                 <div className="code-label-group">
-                  <span className="code-tag">Available Referral Discount</span>
+                  <span className="code-tag">Available Coupon Discount</span>
                   <div className="code-save-text">
                     Tiered Discounts: ₹200 to ₹1,000 OFF •{" "}
                     <span>Quizrr Pass, JEE Main, Combo &amp; NEET</span>
@@ -218,7 +218,7 @@ export default function CouponDirectoryPage() {
               <div className="code-controls-grid">
                 <div className="code-display-box">
                   <span className="code-avail-label">
-                    Your Referral Coupon Code
+                    Your Coupon Code
                   </span>
                   <div className="code-val-row">
                     <span className="code-mono-text" id="mainCodeDisplay">
@@ -238,7 +238,7 @@ export default function CouponDirectoryPage() {
                 <div className="tabs-heading">
                   Select Your Target Batch{" "}
                   <span>
-                    (Opens Specific Test Series via Direct Shareable Referral
+                    (Opens Specific Test Series via Direct Shareable Coupon
                     Link)
                   </span>
                   :
@@ -451,7 +451,7 @@ export default function CouponDirectoryPage() {
             2026–2027
           </h2>
           <p className="section-desc">
-            Everything you need to know about applying MathonGo referral code{" "}
+            Everything you need to know about applying MathonGo coupon code{" "}
             {COUPON_CODE} for MathonGo &amp; Quizrr test series.
           </p>
 

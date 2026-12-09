@@ -87,7 +87,7 @@ export function HomeNavbar() {
           className="nav-cta"
           onClick={() => copyText(COUPON_CODE)}
         >
-          Referral Code <span className="code-chip">{COUPON_CODE}</span> Up to ₹1K Off
+          Coupon Code <span className="code-chip">{COUPON_CODE}</span> Up to ₹1K Off
         </button>
       </div>
     </header>
@@ -121,7 +121,7 @@ export function SubpageNavbar({ activePath }: { activePath: string }) {
     <>
       <div className="independence-bar">
         <strong>
-          Independent student analytics &amp; referral resource — not affiliated
+          Independent student analytics &amp; coupon resource — not affiliated
           with MathonGo Pvt. Ltd. MathonGo &amp; Quizrr are trademarks of their
           respective owners.
         </strong>

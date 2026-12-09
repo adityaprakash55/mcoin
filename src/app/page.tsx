@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     "MathonGo coupon code 2027",
     "MathonGo discount code",
     "MathonGo discount coupon code",
-    "MathonGo referral code",
+    "MathonGo promo code",
     "Quizrr coupon code",
     "Quizrr discount code",
     COUPON_CODE,
@@ -89,15 +89,15 @@ const FAQ_ITEMS: FaqEntry[] = [
   },
   {
     q: `What is the net checkout price for MathonGo JEE Main 2027 with code ${COUPON_CODE}?`,
-    a: `The net checkout price is ₹5,800. The official MRP is ₹12,000, the standard offer price is ₹6,000, and entering referral code ${COUPON_CODE} provides an instant ₹200 extra discount. It includes access to all 935+ mock tests and the 100% refund scholarship on 99.00+ percentile.`,
+    a: `The net checkout price is ₹5,800. The official MRP is ₹12,000, the standard offer price is ₹6,000, and entering coupon code ${COUPON_CODE} provides an instant ₹200 extra discount. It includes access to all 935+ mock tests and the 100% refund scholarship on 99.00+ percentile.`,
   },
   {
     q: `How much discount does MathonGo discount code ${COUPON_CODE} give on Quizrr Pass?`,
     a: `On Quizrr Pass 2027 (covering 13 engineering entrance exams including JEE Main, JEE Advanced, BITSAT, and UGEE), code ${COUPON_CODE} gives the full ₹1,000 EXTRA discount, bringing the net checkout price from ₹14,999 down to ₹13,999 (from ₹33,990 official MRP).`,
   },
   {
-    q: `Does applying referral code ${COUPON_CODE} void the 100% fee refund on scoring 99+ percentile?`,
-    a: `No, applying referral code ${COUPON_CODE} does not void your scholarship. MathonGo provides a 100% refund of the net amount you actually paid (₹5,800 on JEE Main or ₹13,999 on Quizrr Pass) if you score 99.00+ percentile in JEE Main 2027 Session 1 or Session 2.`,
+    q: `Does applying coupon code ${COUPON_CODE} void the 100% fee refund on scoring 99+ percentile?`,
+    a: `No, applying coupon code ${COUPON_CODE} does not void your scholarship. MathonGo provides a 100% refund of the net amount you actually paid (₹5,800 on JEE Main or ₹13,999 on Quizrr Pass) if you score 99.00+ percentile in JEE Main 2027 Session 1 or Session 2.`,
   },
   {
     q: `Can I use code ${COUPON_CODE} for the JEE Main + Advanced Combo or NEET series?`,
@@ -130,7 +130,7 @@ export default function HomePage() {
         applicationCategory: "EducationalApplication",
         operatingSystem: "All",
         offers: { "@type": "Offer", price: "0", priceCurrency: "INR" },
-        description: `Interactive tools: mock score to percentile estimator, negative marking penalty simulator, effective fee calculator with MathonGo referral discount code ${COUPON_CODE}, and NTA CBT comparison matrix.`,
+        description: `Interactive tools: mock score to percentile estimator, negative marking penalty simulator, effective fee calculator with MathonGo coupon discount code ${COUPON_CODE}, and NTA CBT comparison matrix.`,
       },
       buildProductSchema(
         "/",
@@ -200,7 +200,7 @@ export default function HomePage() {
                     <p className="answer-capsule-text">
                       Looking for verified <strong>MathonGo coupons</strong> or
                       a working <strong>MathonGo discount code</strong> for
-                      2027? Use official referral code{" "}
+                      2027? Use official coupon code{" "}
                       <strong>{COUPON_CODE}</strong> to unlock ₹1,000 extra off
                       Quizrr Pass (₹13,999 net), ₹500 extra off JEE Main +
                       Advanced Combo (₹8,490 net) and NEET 2027 (₹5,500 net),
@@ -209,7 +209,7 @@ export default function HomePage() {
                     </p>
                     <dl className="quick-facts-grid">
                       <div className="qf-item">
-                        <dt>MathonGo Referral Code</dt>
+                        <dt>MathonGo Coupon Code</dt>
                         <dd className="qf-code">{COUPON_CODE}</dd>
                       </div>
                       <div className="qf-item">
@@ -238,7 +238,7 @@ export default function HomePage() {
                     </Link>
                     , simulate negative marking penalty impacts, calculate exact
                     net MathonGo test series fees with discount code{" "}
-                    <strong>{COUPON_CODE}</strong>, and claim direct referral
+                    <strong>{COUPON_CODE}</strong>, and claim direct coupon
                     links.
                   </p>
 
@@ -305,10 +305,10 @@ export default function HomePage() {
                 <p className="section-desc" style={{ marginBottom: 18 }}>
                   Select your exam batch. See the net payable cost after
                   MathonGo Quizrr&apos;s official standard offer price plus
-                  referral coupon code discount.
+                  coupon code discount.
                 </p>
                 <div className="context-para">
-                  Applying verified MathonGo referral code{" "}
+                  Applying verified MathonGo coupon code{" "}
                   <strong>{COUPON_CODE}</strong> at checkout deducts tiered
                   discounts: <strong>₹200 extra OFF</strong> on JEE Main 2027
                   (net <strong>₹5,800</strong> from ₹6,000 offer / ₹12,000 MRP),{" "}
@@ -335,12 +335,12 @@ export default function HomePage() {
             <span className="section-tag">Single Source of Truth</span>
             <h2 className="section-h2">
               MathonGo Discount Code {COUPON_CODE}: Verified 2027 Pricing &amp;
-              Direct Referral Links
+              Direct Coupon Links
             </h2>
             <div className="fan-direct-answer">
               Many third-party coupon sites advertise misleading &ldquo;Flat
               ₹1,000 OFF on every series&rdquo;, whereas MathonGo Quizrr applies
-              tiered referral discounts. On JEE Main 2027, code{" "}
+              tiered coupon discounts. On JEE Main 2027, code{" "}
               <strong>{COUPON_CODE}</strong> deducts ₹200 off the ₹6,000 offer
               price for ₹5,800 net; on JEE Main + Advanced and NEET 2027 it
               deducts ₹500 off; and on Quizrr Pass 2027 it unlocks the full
@@ -357,7 +357,7 @@ export default function HomePage() {
                     <th>Code {COUPON_CODE} Extra Discount</th>
                     <th className="featured">Net Checkout Price</th>
                     <th>Scholarship Terms</th>
-                    <th>Direct Shareable Referral Link</th>
+                    <th>Direct Shareable Coupon Link</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -423,7 +423,7 @@ export default function HomePage() {
             <div className="fan-direct-answer">
               Students frequently search for expired MathonGo coupons like
               MATH10, JEE2026, or QUIZRR500 that no longer validate at
-              checkout. The verified active student referral discount code
+              checkout. The verified active student coupon discount code
               across MathonGo &amp; Quizrr in 2026–2027 is{" "}
               <strong>{COUPON_CODE}</strong>, carrying zero redemption limits
               and preserving 100% fee refund eligibility.
@@ -433,7 +433,7 @@ export default function HomePage() {
               <table className="comp-table">
                 <thead>
                   <tr>
-                    <th>Coupon / Referral Code</th>
+                    <th>Coupon Code</th>
                     <th>Status</th>
                     <th>Applicable Discount</th>
                     <th>Eligible Batches</th>
@@ -559,9 +559,9 @@ export default function HomePage() {
               Guide
             </h2>
             <div className="fan-direct-answer">
-              Applying MathonGo referral code <strong>{COUPON_CODE}</strong>{" "}
+              Applying MathonGo coupon code <strong>{COUPON_CODE}</strong>{" "}
               takes less than 30 seconds. Choose your target 2027 test series
-              batch using our verified referral links, proceed to the order
+              batch using our verified coupon links, proceed to the order
               summary, enter <strong>{COUPON_CODE}</strong> in the coupon input
               box if not pre-filled, and verify that your net payable price
               reflects the tiered discount before completing payment.
@@ -580,7 +580,7 @@ export default function HomePage() {
                 >
                   Choose <strong>JEE Main 2027</strong>,{" "}
                   <strong>JEE Combo</strong>, <strong>Quizrr Pass</strong>, or{" "}
-                  <strong>NEET</strong> using our direct referral links.
+                  <strong>NEET</strong> using our direct coupon links.
                 </p>
               </div>
               <div className="bento-card">
@@ -607,7 +607,7 @@ export default function HomePage() {
                     lineHeight: 1.6,
                   }}
                 >
-                  In the Referral / Coupon Code field, input{" "}
+                  In the Coupon Code field, input{" "}
                   <strong className="code-pill">{COUPON_CODE}</strong> in
                   capital letters and click <strong>Apply</strong>.
                 </p>
@@ -717,15 +717,15 @@ export default function HomePage() {
                     <td>₹8,499</td>
                   </tr>
                   <tr>
-                    <td className="metric">MathonGo Referral Code</td>
+                    <td className="metric">MathonGo Coupon Code</td>
                     <td className="featured">
                       <CopyCodeBadge label={`${COUPON_CODE} (Up to −₹1,000)`} />
                     </td>
                     <td>
-                      <span className="badge-no">✗ No referral program</span>
+                      <span className="badge-no">✗ No coupon code</span>
                     </td>
                     <td>
-                      <span className="badge-no">✗ No referral program</span>
+                      <span className="badge-no">✗ No coupon code</span>
                     </td>
                   </tr>
                   <tr>
@@ -744,7 +744,7 @@ export default function HomePage() {
                     <td style={{ color: "var(--muted)" }}>₹8,499</td>
                   </tr>
                   <tr>
-                    <td className="metric">Direct Referral Portal</td>
+                    <td className="metric">Direct Coupon Portal</td>
                     <td className="featured">
                       <Link
                         href="/coupon#test-series-tabs"
@@ -845,7 +845,7 @@ export default function HomePage() {
                   <li>
                     Enter code{" "}
                     <strong className="code-pill">{COUPON_CODE}</strong> in
-                    referral field
+                    coupon field
                   </li>
                   <li>
                     Tiered discount deducts instantly with zero restrictions

@@ -56,7 +56,7 @@ export function ToastProvider({ children }: { children: React.ReactNode }) {
   const copyText = useCallback(
     (text: string, customMessage?: string) => {
       const toastMsg =
-        customMessage || `Referral code ${text} copied to clipboard!`;
+        customMessage || `Coupon code ${text} copied to clipboard!`;
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard
           .writeText(text)

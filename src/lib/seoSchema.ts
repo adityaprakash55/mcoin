@@ -37,7 +37,7 @@ export function buildWebsiteSchema(siteUrl = getSiteUrl()) {
     "@id": `${siteUrl}/#website`,
     url: `${siteUrl}/`,
     name: `MathonGo Coupons & Discount Code 2027 (${COUPON_CODE})`,
-    description: `Official student referral resource for MathonGo coupons, Quizrr discount code ${COUPON_CODE} (up to ₹1,000 OFF), JEE percentile predictor, and NTA CBT diagnostics.`,
+    description: `Official student coupon resource for MathonGo coupons, Quizrr discount code ${COUPON_CODE} (up to ₹1,000 OFF), JEE percentile predictor, and NTA CBT diagnostics.`,
     inLanguage: "en-IN",
     publisher: { "@id": `${siteUrl}/#organization` },
   };
@@ -132,14 +132,14 @@ export function buildHowToSchema(siteUrl = getSiteUrl()) {
     "@type": "HowTo",
     "@id": `${siteUrl}/#howto`,
     name: `How to Apply MathonGo Coupon Code ${COUPON_CODE} on Quizrr`,
-    description: `Step-by-step instructions to claim up to ₹1,000 extra OFF on MathonGo Quizrr Test Series and Quizrr Pass 2027 using referral code ${COUPON_CODE}.`,
+    description: `Step-by-step instructions to claim up to ₹1,000 extra OFF on MathonGo Quizrr Test Series and Quizrr Pass 2027 using coupon code ${COUPON_CODE}.`,
     totalTime: "PT1M",
     step: [
       {
         "@type": "HowToStep",
         position: 1,
         name: "Copy MathonGo Discount Code",
-        text: `Copy the verified MathonGo referral code ${COUPON_CODE} or open the direct shareable link for your target 2027 batch.`,
+        text: `Copy the verified MathonGo coupon code ${COUPON_CODE} or open the direct shareable coupon link for your target 2027 batch.`,
       },
       {
         "@type": "HowToStep",
@@ -151,7 +151,7 @@ export function buildHowToSchema(siteUrl = getSiteUrl()) {
         "@type": "HowToStep",
         position: 3,
         name: `Enter Code ${COUPON_CODE} at Checkout`,
-        text: `Paste ${COUPON_CODE} in uppercase inside the "Referral / Coupon Code" field on Quizrr checkout and click Apply.`,
+        text: `Paste ${COUPON_CODE} in uppercase inside the "Coupon Code" field on Quizrr checkout and click Apply.`,
       },
       {
         "@type": "HowToStep",

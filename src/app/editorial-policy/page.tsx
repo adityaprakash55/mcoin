@@ -104,7 +104,7 @@ export default function EditorialPolicyPage() {
           >
             <li>
               <strong>Direct Quizrr Checkout Audits:</strong> We do not rely on
-              third-party aggregators or hearsay. Referral code{" "}
+              third-party aggregators or hearsay. Coupon code{" "}
               <strong className="code-pill">{COUPON_CODE}</strong> and its direct
               shareable links are verified directly against official checkout
               flows on <code>quizrr.in</code> and <code>mathongo.com</code>.
@@ -214,7 +214,7 @@ export default function EditorialPolicyPage() {
             }}
           >
             <li>
-              Applying peer referral code <strong>{COUPON_CODE}</strong> does
+              Applying coupon code <strong>{COUPON_CODE}</strong> does
               NOT void or compromise scholarship eligibility.
             </li>
             <li>
@@ -240,7 +240,7 @@ export default function EditorialPolicyPage() {
         </div>
 
         <h2 className="article-h2">
-          4. Affiliate &amp; Referral Transparency (FTC &amp; ASCI Compliance)
+          4. Affiliate &amp; Coupon Transparency (FTC &amp; ASCI Compliance)
         </h2>
         <div className="article-card">
           <p className="article-p">
@@ -257,9 +257,9 @@ export default function EditorialPolicyPage() {
             }}
           >
             <li>
-              <strong>Referral Relationship:</strong> Outbound batch links on
-              this website are student referral links paired with authorized
-              referral code <strong className="code-pill">{COUPON_CODE}</strong>
+              <strong>Affiliate Relationship:</strong> Outbound batch links on
+              this website are partner coupon links paired with authorized
+              coupon code <strong className="code-pill">{COUPON_CODE}</strong>
               .
             </li>
             <li>

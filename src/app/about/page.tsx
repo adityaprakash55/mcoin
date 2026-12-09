@@ -100,7 +100,7 @@ export default function AboutPage() {
             Our portal was built to solve these exact challenges: providing open
             diagnostic tools like our Percentile Predictor and Negative Marking
             Simulator, while maintaining a 100% verified directory of active
-            Quizrr student referral discounts.
+            Quizrr student coupon discounts.
           </p>
         </div>
 
@@ -124,7 +124,7 @@ export default function AboutPage() {
             }}
           >
             <strong>Important Notice:</strong> This website is an independent
-            student analytics and referral portal. We are{" "}
+            student analytics and coupon portal. We are{" "}
             <strong>
               NOT affiliated, associated, authorized, endorsed by, or in any way
               officially connected with MathonGo Pvt. Ltd., Quizrr, or the
@@ -132,8 +132,8 @@ export default function AboutPage() {
             </strong>
             . MathonGo, Quizrr, and all related brand names, logos, and
             trademarks belong exclusively to their respective owners. Outbound
-            referral links direct students to official MathonGo/Quizrr
-            checkouts and may earn peer referral commissions that support our
+            coupon links direct students to official MathonGo/Quizrr
+            checkouts and may earn affiliate commissions that support our
             free diagnostic tools.
           </p>
         </div>
@@ -154,7 +154,7 @@ export default function AboutPage() {
           >
             <li>
               <strong>Live Checkout Verification:</strong> We regularly test
-              peer referral code{" "}
+              peer coupon code{" "}
               <strong className="code-pill">{COUPON_CODE}</strong> directly on
               the official <code>quizrr.in</code> checkout engine to confirm
               active status and exact net checkout amounts.
@@ -168,7 +168,7 @@ export default function AboutPage() {
             <li>
               <strong>Scholarship Verification:</strong> We monitor
               MathonGo&apos;s official 100% net fee refund policy for 99.00+
-              percentile scorers to ensure students using referral codes retain
+              percentile scorers to ensure students using coupon codes retain
               full scholarship eligibility.
             </li>
             <li>

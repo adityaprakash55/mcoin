@@ -161,7 +161,7 @@ const RANK_FAQS: FaqEntry[] = [
   },
   {
     q: "Does MathonGo offer a 100% fee refund if I score 99+ percentile?",
-    a: `Yes. Students enrolled in MathonGo Quizrr Test Series (including purchases made with referral code ${COUPON_CODE}) receive a 100% net fee refund if they score 99.00+ percentile in JEE Main 2027 Session 1 or Session 2.`,
+    a: `Yes. Students enrolled in MathonGo Quizrr Test Series (including purchases made with coupon code ${COUPON_CODE}) receive a 100% net fee refund if they score 99.00+ percentile in JEE Main 2027 Session 1 or Session 2.`,
   },
   {
     q: "What is the expected JEE Main 2027 cutoff for JEE Advanced?",
@@ -424,7 +424,7 @@ export default function JeeRankPredictorPage() {
             <h2>Want to Push Your Score into the Top 1% (99+ Percentile)?</h2>
             <p>
               Practice on MathonGo Quizrr&apos;s 1:1 NTA TCS iON replica with
-              935+ tests and 15-page analytics. Use referral code{" "}
+              935+ tests and 15-page analytics. Use coupon code{" "}
               <strong>{COUPON_CODE}</strong> for up to ₹1,000 extra OFF plus
               100% fee refund on 99+ percentile.
             </p>
