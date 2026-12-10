@@ -85,18 +85,19 @@ export default function QuizrrPassReviewPage() {
         </div>
 
         <h1 className="article-h1">
-          Quizrr Pass Review 2027 — Is MathonGo Quizrr Pass Worth It?
+          Quizrr Pass 2027 Review — 13-Exam Coverage &amp; ₹1,000 OFF Coupon (
+          {COUPON_CODE})
         </h1>
 
         <div className="direct-answer-box">
-          <strong>Verdict:</strong> <strong>Yes, Quizrr Pass is worth it</strong>{" "}
-          for multi-exam engineering aspirants targeting JEE Main, JEE Advanced,
-          and BITSAT. At <strong>₹13,999 net</strong> with code{" "}
-          <strong className="code-pill">{COUPON_CODE}</strong> (₹1,000 EXTRA OFF
-          the ₹14,999 standard offer price / ₹33,990 official MRP), you unlock{" "}
-          <strong>2,500+ tests</strong> across 13 engineering entrance exams —
-          including 935+ JEE Main tests, Advanced tests, BITSAT simulators, and
-          15-page diagnostic analytics.
+          <strong>Quick Summary:</strong> <strong>Quizrr Pass 2027</strong> is
+          worthwhile if you are appearing for multiple engineering exams beyond
+          JEE Main (such as JEE Advanced, BITSAT, UGEE, VITEEE, and WBJEE).
+          With MathonGo coupon code{" "}
+          <strong className="code-pill">{COUPON_CODE}</strong>, you save{" "}
+          <strong>₹1,000 extra</strong> (net <strong>₹13,999</strong> vs
+          ₹14,999 offer / ₹33,990 MRP) across <strong>2,500+ tests</strong> and
+          keep full 99%ile fee-refund eligibility.
         </div>
 
         <h2 className="article-h2">What Is Quizrr Pass?</h2>

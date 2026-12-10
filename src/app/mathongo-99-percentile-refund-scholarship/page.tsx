@@ -85,18 +85,21 @@ export default function ScholarshipPage() {
         </div>
 
         <h1 className="article-h1">
-          MathonGo 99 Percentile Refund Scholarship 2027 — Rules, Eligibility
-          &amp; How to Claim
+          MathonGo 99 Percentile 100% Fee Refund 2027 — Eligibility &amp; Claim
+          Guide
         </h1>
 
         <div className="direct-answer-box gold">
-          <strong>Key Fact:</strong> MathonGo offers a{" "}
-          <strong>100% net fee refund</strong> to students who score{" "}
-          <strong>99.00+ percentile</strong> in JEE Main 2027 after purchasing
-          any MathonGo test series — including purchases made using coupon code{" "}
-          <strong className="code-pill">{COUPON_CODE}</strong> (Save up to ₹1,000
-          extra at checkout). The refund covers the <em>net amount paid</em>{" "}
-          (e.g. ₹5,800 net for JEE Main 2027, or ₹13,999 net for Quizrr Pass).
+          <strong>Policy Overview:</strong> Scoring{" "}
+          <strong>99.00+ percentile</strong> in JEE Main 2027 (Session 1 or
+          Session 2) qualifies you for a <strong>100% net fee refund</strong>{" "}
+          on your MathonGo Quizrr test series—even when purchased with coupon
+          code <strong className="code-pill">{COUPON_CODE}</strong>. Check what
+          rank corresponds to 99%ile in our{" "}
+          <Link href="/jee-main-rank-predictor" className="inline-link">
+            JEE Main 2027 Rank Predictor
+          </Link>
+          .
         </div>
 
         <h2 className="article-h2">

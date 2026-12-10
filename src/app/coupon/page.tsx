@@ -191,15 +191,15 @@ export default function CouponDirectoryPage() {
             </div>
 
             <h1 className="coupon-h1">
-              MathonGo Coupons &amp; Discount Code Directory (
-              <span className="accent-blue">{COUPON_CODE}</span>)
+              MathonGo Coupons &amp; Discount Code 2027 (
+              <span className="accent-blue">{COUPON_CODE}</span>) — Verified
+              Batch Links
             </h1>
             <p className="coupon-sub">
-              Direct checkout verification directory for MathonGo Quizrr test
-              series and Quizrr Pass. Verified student coupon discount code{" "}
-              <strong>{COUPON_CODE}</strong> unlocks tiered savings up to ₹1,000
-              extra OFF at checkout. Select your exam batch below to open
-              official Quizrr checkout via your direct shareable coupon link.
+              Compare live 2027 net prices across all four MathonGo Quizrr test
+              series packages and apply verified coupon code{" "}
+              <strong>{COUPON_CODE}</strong> for instant ₹200 to ₹1,000 extra
+              savings without losing 99%ile fee-refund eligibility.
             </p>
 
             {/* Primary Top Action Card */}

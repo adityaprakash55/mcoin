@@ -80,40 +80,36 @@ export const metadata: Metadata = {
 
 const FAQ_ITEMS: FaqEntry[] = [
   {
-    q: `What is the verified MathonGo coupon code and discount code for 2027?`,
-    a: `The active verified MathonGo coupon code for 2027 is ${COUPON_CODE}. Entering ${COUPON_CODE} at Quizrr checkout gives ₹1,000 extra OFF on Quizrr Pass (₹13,999 net), ₹500 extra OFF on JEE Main + Advanced Combo (₹8,490 net) and NEET 2027 (₹5,500 net), and ₹200 extra OFF on JEE Main 2027 (₹5,800 net).`,
+    q: `What is the working MathonGo coupon code for 2027 test series?`,
+    a: `The verified MathonGo coupon code for 2027 is ${COUPON_CODE}. Applying ${COUPON_CODE} on Quizrr checkout deducts ₹1,000 extra on Quizrr Pass (₹13,999 net), ₹500 extra on JEE Main + Advanced Combo (₹8,490 net) and NEET 2027 (₹5,500 net), and ₹200 extra on JEE Main 2027 (₹5,800 net).`,
   },
   {
-    q: `Is coupon code ${COUPON_CODE} valid for the JEE Main 2027 Test Series?`,
-    a: `Yes, MathonGo coupon code ${COUPON_CODE} is verified and active on Quizrr for the JEE Main 2027 Test Series. Applying ${COUPON_CODE} at checkout deducts ₹200 extra from the ₹6,000 standard offer price, making your net checkout price ₹5,800 (from ₹12,000 official MRP).`,
+    q: `How much does MathonGo JEE Main 2027 Test Series cost after ${COUPON_CODE}?`,
+    a: `With coupon code ${COUPON_CODE}, your final payable amount for JEE Main 2027 drops from the ₹6,000 offer price (₹12,000 MRP) to ₹5,800 net. This unlocks the full 935+ test library, 15-page post-test analytics, and the 99%ile refund guarantee.`,
   },
   {
-    q: `What is the net checkout price for MathonGo JEE Main 2027 with code ${COUPON_CODE}?`,
-    a: `The net checkout price is ₹5,800. The official MRP is ₹12,000, the standard offer price is ₹6,000, and entering coupon code ${COUPON_CODE} provides an instant ₹200 extra discount. It includes access to all 935+ mock tests and the 100% refund scholarship on 99.00+ percentile.`,
+    q: `How much extra discount does ${COUPON_CODE} give on Quizrr Pass 2027?`,
+    a: `Quizrr Pass 2027 covers 13 engineering entrance exams (JEE Main, JEE Advanced, BITSAT, UGEE, VITEEE, MET, WBJEE, and more). Entering ${COUPON_CODE} at checkout applies the maximum ₹1,000 extra savings, reducing the net fee from ₹14,999 to ₹13,999.`,
   },
   {
-    q: `How much discount does MathonGo discount code ${COUPON_CODE} give on Quizrr Pass?`,
-    a: `On Quizrr Pass 2027 (covering 13 engineering entrance exams including JEE Main, JEE Advanced, BITSAT, and UGEE), code ${COUPON_CODE} gives the full ₹1,000 EXTRA discount, bringing the net checkout price from ₹14,999 down to ₹13,999 (from ₹33,990 official MRP).`,
+    q: `Am I still eligible for MathonGo's 99 percentile 100% fee refund if I use ${COUPON_CODE}?`,
+    a: `Yes. Using coupon code ${COUPON_CODE} keeps your 100% fee refund scholarship intact. If you score 99.00+ percentile in JEE Main 2027 (January or April attempt), MathonGo refunds 100% of the net amount you paid.`,
   },
   {
-    q: `Does applying coupon code ${COUPON_CODE} void the 100% fee refund on scoring 99+ percentile?`,
-    a: `No, applying coupon code ${COUPON_CODE} does not void your scholarship. MathonGo provides a 100% refund of the net amount you actually paid (₹5,800 on JEE Main or ₹13,999 on Quizrr Pass) if you score 99.00+ percentile in JEE Main 2027 Session 1 or Session 2.`,
+    q: `Does ${COUPON_CODE} work for JEE Main + Advanced Combo and NEET 2027?`,
+    a: `Yes. ${COUPON_CODE} applies ₹500 extra OFF on the JEE Main + Advanced 2027 Combo (bringing it from ₹8,990 to ₹8,490 net) and ₹500 extra OFF on the NEET 2027 Test Series (bringing it from ₹6,000 to ₹5,500 net).`,
   },
   {
-    q: `Can I use code ${COUPON_CODE} for the JEE Main + Advanced Combo or NEET series?`,
-    a: `Yes. On the JEE Main + Advanced 2027 Combo, code ${COUPON_CODE} deducts ₹500 extra (net ₹8,490 from ₹8,990 offer). On the NEET 2027 Test Series, code ${COUPON_CODE} deducts ₹500 extra (net ₹5,500 from ₹6,000 offer).`,
+    q: "Why do older MathonGo codes like MATH10 or QUIZRR500 fail at checkout?",
+    a: `Seasonal and legacy campaign codes from 2024–2026 (such as MATH10, JEE2026, QUIZRR500, and DIWALI2026) have been deactivated. Enter ${COUPON_CODE} in uppercase without spaces—or open our direct batch coupon links—to apply the active 2027 discount.`,
   },
   {
-    q: "Why is my MathonGo coupon code showing an invalid error on Quizrr?",
-    a: `Ensure you type ${COUPON_CODE} in all capital letters without spaces. Older promotional codes like MATH10, JEE2026, or QUIZRR500 have expired. Code ${COUPON_CODE} is currently active and verified with zero redemption limits.`,
+    q: "Can I download MathonGo mock tests as free PDFs?",
+    a: "Quizrr's 935+ mocks are delivered inside an interactive Computer Based Test (CBT) engine designed to mirror NTA's exam console. For free official practice papers, use the government NTA portal (nta.ac.in/Quiz) alongside our free Percentile Estimator, Rank Predictor, and CBT Demo.",
   },
   {
-    q: "Does MathonGo offer free mock test PDFs?",
-    a: "MathonGo's 935+ test suite is an interactive Computer Based Test (CBT) portal on Quizrr with dynamic TCS iON replica navigation and 15-page diagnostic reports. For free official papers, students can access the government NTA mock portal at nta.ac.in/Quiz and use the free interactive diagnostic tools on this page.",
-  },
-  {
-    q: "What makes MathonGo Quizrr different from Allen Leader CBT or PW RTS?",
-    a: "MathonGo Quizrr provides an exact 1:1 clone of the NTA TCS iON exam hall interface, shift-calibrated question relevance without out-of-syllabus Olympiad traps, a 15-page post-test diagnostic report, an automated Error Notebook, and a 100% fee refund guarantee for 99+ percentile scorers.",
+    q: "How does MathonGo Quizrr compare with Allen Digital or PW Real Test Series?",
+    a: "Quizrr stands out for its 1:1 TCS iON exam interface accuracy, shift-calibrated JEE Main difficulty without inflated Olympiad-only traps, 15-page diagnostic analytics, automated Error Notebook, and 100% fee refund for 99+ percentile scorers.",
   },
 ];
 
@@ -198,14 +194,15 @@ export default function HomePage() {
 
                   <div className="answer-capsule-box">
                     <p className="answer-capsule-text">
-                      Looking for verified <strong>MathonGo coupons</strong> or
-                      a working <strong>MathonGo discount code</strong> for
-                      2027? Use official coupon code{" "}
-                      <strong>{COUPON_CODE}</strong> to unlock ₹1,000 extra off
-                      Quizrr Pass (₹13,999 net), ₹500 extra off JEE Main +
-                      Advanced Combo (₹8,490 net) and NEET 2027 (₹5,500 net),
-                      and ₹200 extra off JEE Main 2027 (₹5,800 net), verified on{" "}
-                      {LAST_VERIFIED_DATE}.
+                      Use verified 2027 MathonGo coupon code{" "}
+                      <strong>{COUPON_CODE}</strong> on{" "}
+                      <strong>{SITE_DOMAIN}</strong> to save up to ₹1,000 extra
+                      at Quizrr checkout: <strong>₹13,999 net</strong> on Quizrr
+                      Pass (₹1,000 OFF), <strong>₹8,490 net</strong> on JEE
+                      Main + Advanced Combo (₹500 OFF),{" "}
+                      <strong>₹5,500 net</strong> on NEET 2027 (₹500 OFF), and{" "}
+                      <strong>₹5,800 net</strong> on JEE Main 2027 (₹200 OFF) —
+                      all verified on {LAST_VERIFIED_DATE}.
                     </p>
                     <dl className="quick-facts-grid">
                       <div className="qf-item">
