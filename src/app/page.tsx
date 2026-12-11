@@ -29,8 +29,8 @@ export const revalidate = 3600;
 const SITE_URL = getSiteUrl();
 
 export const metadata: Metadata = {
-  title: `MathonGo Coupon Code 2027 (${COUPON_CODE}) — MathonGo Coupons & Discount Code`,
-  description: `Verified MathonGo coupons & discount code ${COUPON_CODE} for 2027: Save ₹1,000 OFF Quizrr Pass (₹13,999 net), ₹500 OFF JEE Combo & NEET, ₹200 OFF JEE Main (₹5,800 net) + interactive JEE Mock Lab.`,
+  title: `JEE 2027 Mock Analytics Lab & MathonGo Fee Calculator (${COUPON_CODE})`,
+  description: `Free JEE Main 2027 Percentile Predictor, Negative Marking Simulator, NTA CBT Demo & MathonGo Test Series Fee Calculator with verified coupon code ${COUPON_CODE} (up to ₹1,000 OFF).`,
   keywords: [
     "MathonGo coupons",
     "MathonGo coupon code",

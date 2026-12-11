@@ -4,6 +4,8 @@ import {
   BATCH_PACKAGES,
   COUPON_CODE,
   getSiteUrl,
+  LAST_MODIFIED_ISO,
+  LAST_VERIFIED_DATE,
   SITE_NAME,
 } from "@/lib/siteConfig";
 import {
@@ -15,7 +17,7 @@ import {
   buildWebsiteSchema,
   type FaqEntry,
 } from "@/lib/seoSchema";
-import { MobileFloatingDock } from "@/components/SiteChrome";
+import { MobileFloatingDock, SubpageNavbar } from "@/components/SiteChrome";
 import { SiteFooter } from "@/components/SiteFooter";
 import {
   CopyReferralLinkButton,
@@ -27,20 +29,22 @@ export const revalidate = 3600;
 const SITE_URL = getSiteUrl();
 
 export const metadata: Metadata = {
-  title: `MathonGo Coupons & Discount Code 2027 (${COUPON_CODE}) | Up to ₹1,000 OFF`,
-  description: `Verified MathonGo coupons & Quizrr discount code ${COUPON_CODE} for 2027 batches. Unlock ₹1,000 OFF Quizrr Pass (₹13,999), ₹500 OFF JEE Combo & NEET, and ₹200 OFF JEE Main (₹5,800).`,
+  title: `MathonGo Coupons & Discount Code 2027 (${COUPON_CODE}) — Verified Promo Code`,
+  description: `Verified MathonGo coupons & discount code ${COUPON_CODE} for 2027: Save ₹1,000 OFF Quizrr Pass (₹13,999), ₹500 OFF JEE Combo & NEET, and ₹200 OFF JEE Main (₹5,800). Updated ${LAST_VERIFIED_DATE}.`,
   keywords: [
     "MathonGo coupons",
+    "MathonGo coupon",
+    "Mathongo coupon code",
+    "Mathongo coupon code 2027",
+    "MathonGo discount code",
     "Mathongo discount coupon code 2027",
-    "Mathongo Coupon Code",
-    "Mathongo Coupon Code 2027",
-    "MathonGo Discount Code",
-    "Mathongo Test Series Coupon Code",
-    "Coupon Code for Mathongo Test Series",
-    "MathonGo Promo Code",
+    "Mathongo test series coupon code",
+    "Coupon code for Mathongo test series",
+    "MathonGo promo code",
     COUPON_CODE,
     "Quizrr coupon code",
-    "quizrr pass discount code",
+    "Quizrr discount code",
+    "Quizrr Pass coupon code",
   ],
   alternates: {
     canonical: `${SITE_URL}/coupon`,
@@ -127,9 +131,16 @@ export default function CouponDirectoryPage() {
         "@type": "WebPage",
         "@id": `${SITE_URL}/coupon#webpage`,
         url: `${SITE_URL}/coupon`,
-        name: `MathonGo Coupons & Discount Code Directory (${COUPON_CODE}) | 2027`,
-        description: `Official coupon directory and checkout verification for MathonGo Quizrr 2027 test series. Code ${COUPON_CODE} unlocks verified tiered discounts.`,
+        name: `MathonGo Coupons & Discount Code 2027 (${COUPON_CODE}) — Verified Promo Code`,
+        description: `Official MathonGo coupons & checkout verification for Quizrr 2027 test series. Code ${COUPON_CODE} unlocks verified tiered discounts.`,
+        datePublished: "2026-11-01T09:00:00+05:30",
+        dateModified: LAST_MODIFIED_ISO,
+        inLanguage: "en-IN",
         isPartOf: { "@id": `${SITE_URL}/#website` },
+        primaryImageOfPage: {
+          "@type": "ImageObject",
+          url: `${SITE_URL}/mathongo-offer.jpg`,
+        },
       },
       buildBreadcrumbSchema(
         [
@@ -143,7 +154,7 @@ export default function CouponDirectoryPage() {
         "MathonGo Quizrr Test Series & Pass Checkout Directory",
         SITE_URL
       ),
-      buildHowToSchema(SITE_URL),
+      buildHowToSchema(SITE_URL, "/coupon"),
       buildFaqSchema(COUPON_FAQS, `${SITE_URL}/coupon#faq`),
     ],
   };
@@ -155,29 +166,10 @@ export default function CouponDirectoryPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
+      <SubpageNavbar activePath="/coupon" />
+
       <div className="hero-surface" style={{ paddingBottom: 32 }}>
         <div className="container">
-          <div className="top-nav-row">
-            <Link href="/" className="back-link">
-              <svg
-                width="15"
-                height="15"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2.5"
-                aria-hidden="true"
-              >
-                <polyline points="15 18 9 12 15 6" />
-              </svg>
-              Back to JEE Mock Lab &amp; Percentile Predictor
-            </Link>
-            <span className="top-ref-pill">
-              ✓ Coupon Code: <strong>{COUPON_CODE}</strong> (Verified Active
-              on Quizrr)
-            </span>
-          </div>
-
           <section className="coupon-top-hero">
             <div className="breadcrumb" style={{ marginBottom: 10 }}>
               <Link href="/">Home</Link> &rsaquo;{" "}
@@ -298,6 +290,80 @@ export default function CouponDirectoryPage() {
       </div>
 
       <main className="container">
+        {/* Live Coupon Discount Ledger */}
+        <section id="coupon-ledger" className="section-block">
+          <span className="section-tag">Verified {LAST_VERIFIED_DATE}</span>
+          <h2 className="section-h2">
+            MathonGo Coupons &amp; Discount Code {COUPON_CODE} — 2027 Savings
+            Breakdown
+          </h2>
+          <p className="section-desc" style={{ marginBottom: 18 }}>
+            Every MathonGo test series batch has a different verified discount
+            tier with code <strong>{COUPON_CODE}</strong>. Use the direct
+            links below to lock the lowest net checkout price.
+          </p>
+
+          <div className="table-wrap">
+            <table className="comp-table">
+              <thead>
+                <tr>
+                  <th>MathonGo / Quizrr Batch</th>
+                  <th>MRP</th>
+                  <th>Offer Price</th>
+                  <th>Code {COUPON_CODE} Savings</th>
+                  <th className="featured">Final Net Fee</th>
+                  <th>99%ile Refund</th>
+                  <th>Direct Coupon Link</th>
+                </tr>
+              </thead>
+              <tbody>
+                {BATCH_PACKAGES.map((pkg) => (
+                  <tr key={pkg.key}>
+                    <td className="metric">
+                      <strong>{pkg.name}</strong>
+                    </td>
+                    <td
+                      style={{
+                        color: "var(--muted)",
+                        textDecoration: "line-through",
+                      }}
+                    >
+                      {pkg.mrp}
+                    </td>
+                    <td>{pkg.offer}</td>
+                    <td style={{ color: "var(--yellow-text)", fontWeight: 800 }}>
+                      {pkg.discountPill}
+                    </td>
+                    <td
+                      className="featured"
+                      style={{
+                        color: "var(--green)",
+                        fontWeight: 800,
+                        fontFamily: "var(--mono)",
+                      }}
+                    >
+                      {pkg.net}
+                    </td>
+                    <td>{pkg.scholarshipTerm}</td>
+                    <td>
+                      <a
+                        href={pkg.referralLink}
+                        target="_blank"
+                        rel="noopener noreferrer sponsored"
+                        className="badge-em"
+                      >
+                        Apply {COUPON_CODE} ↗
+                      </a>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <div className="divider" />
+
         {/* 4-Step Checkout Guide */}
         <section id="how-to-apply" className="section-block">
           <span className="section-tag">Zero Confusion Checkout</span>
