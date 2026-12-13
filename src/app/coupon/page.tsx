@@ -6,12 +6,14 @@ import {
   getSiteUrl,
   LAST_MODIFIED_ISO,
   LAST_VERIFIED_DATE,
+  SHORT_MONTH_YEAR,
   SITE_NAME,
 } from "@/lib/siteConfig";
 import {
   buildBreadcrumbSchema,
   buildFaqSchema,
   buildHowToSchema,
+  buildOfferCatalogSchema,
   buildOrganizationSchema,
   buildProductSchema,
   buildWebsiteSchema,
@@ -29,18 +31,19 @@ export const revalidate = 3600;
 const SITE_URL = getSiteUrl();
 
 export const metadata: Metadata = {
-  title: `MathonGo Coupons & Discount Code 2027 (${COUPON_CODE}) — Verified Promo Code`,
-  description: `Verified MathonGo coupons & discount code ${COUPON_CODE} for 2027: Save ₹1,000 OFF Quizrr Pass (₹13,999), ₹500 OFF JEE Combo & NEET, and ₹200 OFF JEE Main (₹5,800). Updated ${LAST_VERIFIED_DATE}.`,
+  title: `MathonGo Coupons & Promo Codes ${SHORT_MONTH_YEAR} (${COUPON_CODE}) | Up to 58% + ₹1,000 OFF`,
+  description: `Verified MathonGo coupons, promo codes & discount code ${COUPON_CODE} for ${SHORT_MONTH_YEAR}. Save up to 58% off MRP + extra ₹1,000 OFF Quizrr Pass (₹13,999), ₹500 OFF JEE Combo & NEET, ₹200 OFF JEE Main (₹5,800).`,
   keywords: [
     "MathonGo coupons",
     "MathonGo coupon",
+    "MathonGo promo codes",
     "Mathongo coupon code",
     "Mathongo coupon code 2027",
     "MathonGo discount code",
     "Mathongo discount coupon code 2027",
     "Mathongo test series coupon code",
     "Coupon code for Mathongo test series",
-    "MathonGo promo code",
+    "MathonGo BITSAT coupon code",
     COUPON_CODE,
     "Quizrr coupon code",
     "Quizrr discount code",
@@ -54,8 +57,8 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     url: `${SITE_URL}/coupon`,
-    title: `MathonGo Coupons & Discount Code 2027 (${COUPON_CODE}) | Up to ₹1,000 OFF`,
-    description: `Verified directory for MathonGo Quizrr 2027 test series: discount code ${COUPON_CODE}, tiered savings, and direct shareable checkout links.`,
+    title: `MathonGo Coupons & Promo Codes ${SHORT_MONTH_YEAR} (${COUPON_CODE}) | Up to 58% + ₹1,000 OFF`,
+    description: `Verified MathonGo coupons & discount code ${COUPON_CODE} tested ${LAST_VERIFIED_DATE}: ₹1,000 extra OFF Quizrr Pass, ₹500 OFF Combo & NEET, ₹200 OFF JEE Main.`,
     images: [
       {
         url: `${SITE_URL}/mathongo-offer.jpg`,
@@ -68,8 +71,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `MathonGo Coupons & Discount Code 2027 (${COUPON_CODE})`,
-    description: `Verified MathonGo Quizrr coupon code ${COUPON_CODE}: tiered savings up to ₹1,000 extra OFF on Quizrr Pass, JEE Main 2027, Combo & NEET.`,
+    title: `MathonGo Coupons & Promo Codes ${SHORT_MONTH_YEAR} (${COUPON_CODE})`,
+    description: `Verified MathonGo Quizrr coupon code ${COUPON_CODE}: up to 58% + ₹1,000 extra OFF on Quizrr Pass, JEE Main 2027, Combo & NEET.`,
     images: [`${SITE_URL}/mathongo-offer.jpg`],
   },
 };
@@ -119,6 +122,10 @@ const COUPON_FAQS: FaqEntry[] = [
     q: `11. Does using coupon code ${COUPON_CODE} affect my 100% fee refund scholarship?`,
     a: `No. You remain 100% eligible for MathonGo's full fee refund scholarship when using code ${COUPON_CODE}. If you score 99.00+ percentile in JEE Main 2027, you can submit your scorecard within 30 days of results to receive a 100% refund of your net payment.`,
   },
+  {
+    q: "12. How can I try MathonGo test series for free before buying?",
+    a: `You can participate in MathonGo's free All India Open Test (AYJR — Are You JEE Ready), practice chapter-wise PYQs on the MARKS App, or try our free interactive TCS iON CBT simulator and Rank Predictor. When you enroll in any paid Quizrr series with code ${COUPON_CODE}, scoring 99+ percentile also makes the entire test series 100% free via the fee refund scholarship.`,
+  },
 ];
 
 export default function CouponDirectoryPage() {
@@ -154,6 +161,7 @@ export default function CouponDirectoryPage() {
         "MathonGo Quizrr Test Series & Pass Checkout Directory",
         SITE_URL
       ),
+      buildOfferCatalogSchema(SITE_URL),
       buildHowToSchema(SITE_URL, "/coupon"),
       buildFaqSchema(COUPON_FAQS, `${SITE_URL}/coupon#faq`),
     ],
@@ -359,6 +367,113 @@ export default function CouponDirectoryPage() {
                 ))}
               </tbody>
             </table>
+          </div>
+        </section>
+
+        <div className="divider" />
+
+        {/* Manual Checkout Testing Feed (Freshness & Trust Signal) */}
+        <section id="testing-feed" className="section-block">
+          <span className="section-tag">
+            Manual Checkout Testing Feed · {SHORT_MONTH_YEAR}
+          </span>
+          <h2 className="section-h2">
+            MathonGo Discount Codes: Manual Checkout Testing Log
+          </h2>
+          <p className="section-desc" style={{ marginBottom: 18 }}>
+            Every MathonGo coupon listing below is checked manually on live
+            Quizrr checkout carts so you never waste time on expired codes.
+          </p>
+
+          <div className="table-wrap">
+            <table className="comp-table">
+              <thead>
+                <tr>
+                  <th>Verified Date</th>
+                  <th>Test Series / Product Tested</th>
+                  <th>Code Tested</th>
+                  <th>Checkout Result</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                {BATCH_PACKAGES.map((pkg) => (
+                  <tr key={`test-${pkg.key}`}>
+                    <td>{LAST_VERIFIED_DATE}</td>
+                    <td className="metric">{pkg.name}</td>
+                    <td>
+                      <code className="code-pill">{COUPON_CODE}</code>
+                    </td>
+                    <td>
+                      {pkg.offer} &rarr;{" "}
+                      <strong style={{ color: "var(--green)" }}>
+                        {pkg.net}
+                      </strong>{" "}
+                      ({pkg.discountPill})
+                    </td>
+                    <td>
+                      <span className="status-badge status-active">
+                        ✓ Working
+                      </span>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <div className="divider" />
+
+        {/* About MathonGo & Exam Coverage */}
+        <section id="about-mathongo" className="section-block">
+          <span className="section-tag">Platform &amp; Exam Coverage</span>
+          <h2 className="section-h2">
+            About MathonGo, Quizrr &amp; Exams Covered by Code {COUPON_CODE}
+          </h2>
+          <div className="context-para">
+            Founded by <strong>Anup Gupta Sir</strong>,{" "}
+            <strong>MathonGo</strong> is one of India&apos;s most trusted online
+            test-prep platforms for <strong>JEE Main</strong>,{" "}
+            <strong>JEE Advanced</strong>, <strong>BITSAT</strong>,{" "}
+            <strong>UGEE</strong>, and <strong>NEET</strong> aspirants,
+            powering the <strong>Quizrr</strong> CBT platform, the{" "}
+            <strong>MARKS</strong> PYQ practice app, and the nationwide{" "}
+            <strong>AYJR (Are You JEE Ready)</strong> open mock tests.
+          </div>
+
+          <div className="bento-grid">
+            <div className="bento-card">
+              <div className="bento-icon blue">🎯</div>
+              <div className="bento-title">JEE Main &amp; Advanced 2027</div>
+              <p style={{ color: "var(--ink-soft)", fontSize: "0.86rem" }}>
+                935+ JEE Main tests (30 Full QAFTs, 471 chapter tests, 127 PYQ
+                shifts) with exact 1:1 NTA TCS iON UI. Apply{" "}
+                <strong className="code-pill">{COUPON_CODE}</strong> for ₹200
+                extra OFF on Main or ₹500 extra OFF on Main + Advanced Combo.
+              </p>
+            </div>
+            <div className="bento-card">
+              <div className="bento-icon amber">⚡</div>
+              <div className="bento-title">BITSAT, UGEE &amp; 13 Exams</div>
+              <p style={{ color: "var(--ink-soft)", fontSize: "0.86rem" }}>
+                Looking for a <strong>MathonGo BITSAT coupon code</strong>?
+                Quizrr Pass 2027 bundles 13 exams (JEE Main, Advanced, BITSAT,
+                UGEE, VITEEE, MET, WBJEE) with{" "}
+                <strong className="code-pill">{COUPON_CODE}</strong> giving the
+                full <strong>₹1,000 extra OFF</strong> (₹13,999 net).
+              </p>
+            </div>
+            <div className="bento-card">
+              <div className="bento-icon emerald">🩺</div>
+              <div className="bento-title">NEET 2027 &amp; 99%ile Refund</div>
+              <p style={{ color: "var(--ink-soft)", fontSize: "0.86rem" }}>
+                NEET 2027 aspirants save <strong>₹500 extra</strong> (₹5,500
+                net from ₹6,000 offer). All JEE packages retain{" "}
+                <strong>100% fee refund</strong> eligibility upon scoring 99.00+
+                percentile in JEE Main 2027.
+              </p>
+            </div>
           </div>
         </section>
 

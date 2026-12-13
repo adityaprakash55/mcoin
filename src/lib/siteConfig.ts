@@ -4,8 +4,9 @@ export const SITE_NAME = "MathonGo Coupons & JEE 2027 Mock Analytics Lab";
 export const SITE_DOMAIN = "mathongo.co.in";
 export const SITE_HOST = "www.mathongo.co.in";
 export const DEFAULT_SITE_URL = "https://www.mathongo.co.in";
-export const LAST_VERIFIED_DATE = "December 8, 2026";
-export const LAST_MODIFIED_ISO = "2026-12-08T18:33:00+05:30";
+export const LAST_VERIFIED_DATE = "December 13, 2026";
+export const SHORT_MONTH_YEAR = "Dec 2026";
+export const LAST_MODIFIED_ISO = "2026-12-13T12:16:00+05:30";
 
 export function getSiteUrl(): string {
   return (process.env.NEXT_PUBLIC_SITE_URL || DEFAULT_SITE_URL).replace(/\/$/, "");

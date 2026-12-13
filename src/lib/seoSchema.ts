@@ -179,6 +179,28 @@ export function buildBreadcrumbSchema(
   };
 }
 
+export function buildOfferCatalogSchema(siteUrl = getSiteUrl()) {
+  return {
+    "@type": "ItemList",
+    "@id": `${siteUrl}/coupon#deals`,
+    name: `Verified MathonGo Coupons & Promo Codes (${COUPON_CODE})`,
+    numberOfItems: BATCH_PACKAGES.length,
+    itemListElement: BATCH_PACKAGES.map((pkg, idx) => ({
+      "@type": "ListItem",
+      position: idx + 1,
+      item: {
+        "@type": "Offer",
+        name: `${pkg.name} — ${pkg.discountPill} with Code ${COUPON_CODE}`,
+        url: pkg.referralLink,
+        price: pkg.numericPrice,
+        priceCurrency: "INR",
+        availability: "https://schema.org/InStock",
+        couponCode: COUPON_CODE,
+      },
+    })),
+  };
+}
+
 export function buildFaqSchema(faqs: FaqEntry[], idUrl?: string) {
   return {
     "@type": "FAQPage",
