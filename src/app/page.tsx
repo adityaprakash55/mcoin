@@ -30,8 +30,8 @@ export const revalidate = 3600;
 const SITE_URL = getSiteUrl();
 
 export const metadata: Metadata = {
-  title: `MathonGo Coupons ${SHORT_MONTH_YEAR} (${COUPON_CODE}) — Discount Code & JEE 2027 Mock Lab`,
-  description: `Verified MathonGo coupons & discount code ${COUPON_CODE} (${SHORT_MONTH_YEAR}): Save up to ₹1,000 OFF Quizrr Pass (₹13,999), ₹500 OFF Combo & NEET, ₹200 OFF JEE Main (₹5,800) + JEE Percentile & Rank tools.`,
+  title: `MathonGo Coupon Code 2027 (${COUPON_CODE}) | MathonGo Coupon & JEE Mock Lab`,
+  description: `Verified MathonGo coupon & MathonGo coupon code ${COUPON_CODE} (${SHORT_MONTH_YEAR}): Save up to ₹1,000 OFF Quizrr Pass (₹13,999), ₹500 OFF Combo & NEET, ₹200 OFF JEE Main (₹5,800) + JEE Mock Lab.`,
   keywords: [
     "MathonGo coupons",
     "MathonGo coupon code",

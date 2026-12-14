@@ -13,12 +13,12 @@ export function GET() {
 
   const items = [
     {
-      title: `MathonGo Coupons & Promo Codes Dec 2026 (${COUPON_CODE}) — Up to 58% + ₹1,000 OFF`,
+      title: `MathonGo Coupon Code (${COUPON_CODE}) — MathonGo Coupon & Discount Dec 2026`,
       link: `${siteUrl}/coupon`,
-      description: `Verified MathonGo coupons and discount code ${COUPON_CODE}: ₹1,000 extra OFF Quizrr Pass (₹13,999 net), ₹500 extra OFF JEE Main + Advanced Combo & NEET, and ₹200 extra OFF JEE Main 2027 (₹5,800 net).`,
+      description: `Verified MathonGo coupon and MathonGo coupon code ${COUPON_CODE}: ₹1,000 extra OFF Quizrr Pass (₹13,999 net), ₹500 extra OFF JEE Main + Advanced Combo & NEET, and ₹200 extra OFF JEE Main 2027 (₹5,800 net).`,
     },
     {
-      title: `MathonGo Coupons Dec 2026 (${COUPON_CODE}) & JEE 2027 Mock Analytics Lab`,
+      title: `MathonGo Coupon Code 2027 (${COUPON_CODE}) | MathonGo Coupon & JEE Mock Lab`,
       link: `${siteUrl}/`,
       description: `Free JEE Main 2027 Percentile Predictor, Negative Marking Simulator, TCS iON CBT Demo, and Fee Calculator with code ${COUPON_CODE}.`,
     },

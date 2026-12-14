@@ -73,7 +73,9 @@ export function SiteFooter({ variant = "home" }: { variant?: "home" | "coupon" }
           <h4>Guides &amp; Batches</h4>
           <ul>
             <li>
-              <Link href="/coupon">Code {COUPON_CODE} Checkout Directory</Link>
+              <Link href="/coupon">
+                MathonGo Coupon Code ({COUPON_CODE})
+              </Link>
             </li>
             <li>
               <Link href="/jee-main-rank-predictor">

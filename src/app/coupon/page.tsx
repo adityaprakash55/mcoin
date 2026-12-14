@@ -31,18 +31,18 @@ export const revalidate = 3600;
 const SITE_URL = getSiteUrl();
 
 export const metadata: Metadata = {
-  title: `MathonGo Coupons & Promo Codes ${SHORT_MONTH_YEAR} (${COUPON_CODE}) | Up to 58% + ₹1,000 OFF`,
-  description: `Verified MathonGo coupons, promo codes & discount code ${COUPON_CODE} for ${SHORT_MONTH_YEAR}. Save up to 58% off MRP + extra ₹1,000 OFF Quizrr Pass (₹13,999), ₹500 OFF JEE Combo & NEET, ₹200 OFF JEE Main (₹5,800).`,
+  title: `MathonGo Coupon Code (${COUPON_CODE}) — MathonGo Coupon & Discount ${SHORT_MONTH_YEAR}`,
+  description: `Active MathonGo coupon & MathonGo coupon code ${COUPON_CODE} (${SHORT_MONTH_YEAR}): Save ₹1,000 OFF Quizrr Pass (₹13,999), ₹500 OFF JEE Combo & NEET, and ₹200 OFF JEE Main (₹5,800). Verified ${LAST_VERIFIED_DATE}.`,
   keywords: [
-    "MathonGo coupons",
     "MathonGo coupon",
-    "MathonGo promo codes",
-    "Mathongo coupon code",
+    "MathonGo coupon code",
     "Mathongo coupon code 2027",
+    "MathonGo coupons",
     "MathonGo discount code",
     "Mathongo discount coupon code 2027",
     "Mathongo test series coupon code",
     "Coupon code for Mathongo test series",
+    "MathonGo promo code",
     "MathonGo BITSAT coupon code",
     COUPON_CODE,
     "Quizrr coupon code",
@@ -57,22 +57,22 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     url: `${SITE_URL}/coupon`,
-    title: `MathonGo Coupons & Promo Codes ${SHORT_MONTH_YEAR} (${COUPON_CODE}) | Up to 58% + ₹1,000 OFF`,
-    description: `Verified MathonGo coupons & discount code ${COUPON_CODE} tested ${LAST_VERIFIED_DATE}: ₹1,000 extra OFF Quizrr Pass, ₹500 OFF Combo & NEET, ₹200 OFF JEE Main.`,
+    title: `MathonGo Coupon Code (${COUPON_CODE}) — MathonGo Coupon & Discount ${SHORT_MONTH_YEAR}`,
+    description: `Verified MathonGo coupon & MathonGo coupon code ${COUPON_CODE} tested ${LAST_VERIFIED_DATE}: ₹1,000 extra OFF Quizrr Pass, ₹500 OFF Combo & NEET, ₹200 OFF JEE Main.`,
     images: [
       {
         url: `${SITE_URL}/mathongo-offer.jpg`,
         width: 1200,
         height: 630,
-        alt: `MathonGo Coupons & Discount Code ${COUPON_CODE}`,
+        alt: `MathonGo Coupon Code ${COUPON_CODE} — MathonGo Coupon 2027`,
       },
     ],
     siteName: SITE_NAME,
   },
   twitter: {
     card: "summary_large_image",
-    title: `MathonGo Coupons & Promo Codes ${SHORT_MONTH_YEAR} (${COUPON_CODE})`,
-    description: `Verified MathonGo Quizrr coupon code ${COUPON_CODE}: up to 58% + ₹1,000 extra OFF on Quizrr Pass, JEE Main 2027, Combo & NEET.`,
+    title: `MathonGo Coupon Code (${COUPON_CODE}) — MathonGo Coupon ${SHORT_MONTH_YEAR}`,
+    description: `Verified MathonGo coupon code ${COUPON_CODE}: up to 58% + ₹1,000 extra OFF on Quizrr Pass, JEE Main 2027, Combo & NEET.`,
     images: [`${SITE_URL}/mathongo-offer.jpg`],
   },
 };
@@ -195,15 +195,17 @@ export default function CouponDirectoryPage() {
             </div>
 
             <h1 className="coupon-h1">
-              MathonGo Coupons &amp; Discount Code 2027 (
+              MathonGo Coupon Code 2027 (
               <span className="accent-blue">{COUPON_CODE}</span>) — Verified
-              Batch Links
+              MathonGo Coupon &amp; Batch Links
             </h1>
             <p className="coupon-sub">
-              Compare live 2027 net prices across all four MathonGo Quizrr test
-              series packages and apply verified coupon code{" "}
-              <strong>{COUPON_CODE}</strong> for instant ₹200 to ₹1,000 extra
-              savings without losing 99%ile fee-refund eligibility.
+              Looking for the working <strong>MathonGo coupon</strong> or{" "}
+              <strong>MathonGo coupon code</strong>? Apply verified code{" "}
+              <strong>{COUPON_CODE}</strong> at Quizrr checkout for instant
+              ₹200 to ₹1,000 extra savings across JEE Main 2027, Advanced
+              Combo, Quizrr Pass &amp; NEET without losing 99%ile refund
+              eligibility.
             </p>
 
             {/* Primary Top Action Card */}
@@ -306,8 +308,7 @@ export default function CouponDirectoryPage() {
         <section id="coupon-ledger" className="section-block">
           <span className="section-tag">Verified {LAST_VERIFIED_DATE}</span>
           <h2 className="section-h2">
-            MathonGo Coupons &amp; Discount Code {COUPON_CODE} — 2027 Savings
-            Breakdown
+            MathonGo Coupon Code {COUPON_CODE} — 2027 Discount Breakdown
           </h2>
           <p className="section-desc" style={{ marginBottom: 18 }}>
             Every MathonGo test series batch has a different verified discount
