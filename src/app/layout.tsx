@@ -86,6 +86,12 @@ export default function RootLayout({
           title="LLMs.txt"
           href="/llms.txt"
         />
+        <link
+          rel="alternate"
+          type="application/rss+xml"
+          title="MathonGo Coupons &amp; JEE 2027 Updates"
+          href="/feed.xml"
+        />
       </head>
       <body>
         <ToastProvider>

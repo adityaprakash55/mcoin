@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getSiteUrl, LAST_MODIFIED_ISO } from "@/lib/siteConfig";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 3600;
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const siteUrl = getSiteUrl();
@@ -14,7 +14,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "daily",
       priority: 1.0,
       images: [
-        `${siteUrl}/code.png`,
+        `${siteUrl}/code.webp`,
+        `${siteUrl}/code-mobile.webp`,
         `${siteUrl}/mathongo-offer.jpg`,
       ],
     },
@@ -25,7 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1.0,
       images: [
         `${siteUrl}/mathongo-offer.jpg`,
-        `${siteUrl}/code.png`,
+        `${siteUrl}/code.webp`,
       ],
     },
     {

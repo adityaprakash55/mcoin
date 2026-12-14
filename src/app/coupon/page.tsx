@@ -148,6 +148,10 @@ export default function CouponDirectoryPage() {
           "@type": "ImageObject",
           url: `${SITE_URL}/mathongo-offer.jpg`,
         },
+        speakable: {
+          "@type": "SpeakableSpecification",
+          cssSelector: [".coupon-h1", ".coupon-sub", ".code-mono-text"],
+        },
       },
       buildBreadcrumbSchema(
         [
