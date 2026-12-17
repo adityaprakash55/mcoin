@@ -4,6 +4,7 @@ import {
   BATCH_PACKAGES,
   COUPON_CODE,
   getSiteUrl,
+  LAST_MODIFIED_ISO,
   LAST_VERIFIED_DATE,
   SHORT_MONTH_YEAR,
   SITE_DOMAIN,
@@ -11,9 +12,9 @@ import {
 } from "@/lib/siteConfig";
 import {
   buildFaqSchema,
-  buildHowToSchema,
+  buildOfferCatalogSchema,
   buildOrganizationSchema,
-  buildProductSchema,
+  buildWebPageSchema,
   buildWebsiteSchema,
   type FaqEntry,
 } from "@/lib/seoSchema";
@@ -23,32 +24,15 @@ import { PercentileEstimator } from "@/components/PercentileEstimator";
 import { NegativeMarkingSim } from "@/components/NegativeMarkingSim";
 import { FeeCalculator } from "@/components/FeeCalculator";
 import { CbtDemo } from "@/components/CbtDemo";
-import { CopyCodeBadge } from "@/components/CopyCodeBadge";
+import { CopyCodeBadge, HeroCouponStrip } from "@/components/CopyCodeBadge";
 
 export const revalidate = 3600;
 
 const SITE_URL = getSiteUrl();
 
 export const metadata: Metadata = {
-  title: `MathonGo Coupon Code 2027 (${COUPON_CODE}) | MathonGo Coupon & JEE Mock Lab`,
-  description: `Verified MathonGo coupon & MathonGo coupon code ${COUPON_CODE} (${SHORT_MONTH_YEAR}): Save up to ₹1,000 OFF Quizrr Pass (₹13,999), ₹500 OFF Combo & NEET, ₹200 OFF JEE Main (₹5,800) + JEE Mock Lab.`,
-  keywords: [
-    "MathonGo coupons",
-    "MathonGo coupon code",
-    "MathonGo coupon code 2027",
-    "MathonGo discount code",
-    "MathonGo discount coupon code",
-    "MathonGo promo code",
-    "Quizrr coupon code",
-    "Quizrr discount code",
-    COUPON_CODE,
-    "MathonGo test series discount",
-    "JEE Main 2027 test series coupon",
-    "Quizrr Pass coupon code",
-    "MathonGo NEET test series discount",
-    "JEE percentile calculator",
-    "negative marking simulator",
-  ],
+  title: `MathonGo Coupons 2027 (${COUPON_CODE}) — Verified Quizrr Discount Codes`,
+  description: `Verified MathonGo coupons & discount code ${COUPON_CODE} (${SHORT_MONTH_YEAR}): Save ₹1,000 OFF Quizrr Pass (₹13,999), ₹500 OFF JEE Combo & NEET, ₹200 OFF JEE Main (₹5,800) + JEE Mock Lab.`,
   alternates: {
     canonical: `${SITE_URL}/`,
     languages: {
@@ -59,58 +43,58 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     url: `${SITE_URL}/`,
-    title: `MathonGo Coupon Code 2027 (${COUPON_CODE}) — MathonGo Coupons & Discount Code`,
-    description: `Verified MathonGo Quizrr coupons & discount code ${COUPON_CODE}. JEE Main 2027 net ₹5,800, Quizrr Pass net ₹13,999, plus interactive score percentile predictor.`,
+    title: `MathonGo Coupons 2027 (${COUPON_CODE}) — Verified Quizrr Discount Codes`,
+    description: `Active MathonGo coupons for 2027: apply code ${COUPON_CODE} at Quizrr checkout for ₹5,800 net JEE Main, ₹8,490 JEE Combo, ₹13,999 Quizrr Pass, and ₹5,500 NEET.`,
     images: [
       {
         url: `${SITE_URL}/mathongo-offer.jpg`,
         width: 1200,
         height: 630,
-        alt: `MathonGo Coupon Code 2027 ${COUPON_CODE} — Up to ₹1,000 OFF on Quizrr Test Series`,
+        alt: `MathonGo Coupons 2027 ${COUPON_CODE} — Quizrr Test Series Savings`,
       },
     ],
     siteName: SITE_NAME,
   },
   twitter: {
     card: "summary_large_image",
-    title: `MathonGo Coupon Code 2027 (${COUPON_CODE}) — Up to ₹1,000 OFF`,
-    description: `Verified MathonGo coupons & discount code ${COUPON_CODE}: ₹1,000 OFF Quizrr Pass, ₹500 OFF Combo & NEET, ₹200 OFF JEE Main 2027.`,
+    title: `MathonGo Coupons 2027 (${COUPON_CODE}) — Up to ₹1,000 OFF`,
+    description: `Working MathonGo coupons (${COUPON_CODE}): ₹1,000 OFF Quizrr Pass, ₹500 OFF Combo & NEET, ₹200 OFF JEE Main 2027.`,
     images: [`${SITE_URL}/mathongo-offer.jpg`],
   },
 };
 
-const FAQ_ITEMS: FaqEntry[] = [
+const HOME_FAQS: FaqEntry[] = [
   {
-    q: `What is the working MathonGo coupon code for 2027 test series?`,
-    a: `The verified MathonGo coupon code for 2027 is ${COUPON_CODE}. Applying ${COUPON_CODE} on Quizrr checkout deducts ₹1,000 extra on Quizrr Pass (₹13,999 net), ₹500 extra on JEE Main + Advanced Combo (₹8,490 net) and NEET 2027 (₹5,500 net), and ₹200 extra on JEE Main 2027 (₹5,800 net).`,
+    q: `Which MathonGo coupon code is working in ${SHORT_MONTH_YEAR} for 2027 batches?`,
+    a: `The verified working code across MathonGo and Quizrr 2027 test series is ${COUPON_CODE}. Applying ${COUPON_CODE} at checkout deducts ₹1,000 extra on Quizrr Pass (₹13,999 net), ₹500 extra on JEE Main + Advanced Combo (₹8,490 net) and NEET 2027 (₹5,500 net), and ₹200 extra on JEE Main 2027 (₹5,800 net).`,
   },
   {
-    q: `How much does MathonGo JEE Main 2027 Test Series cost after ${COUPON_CODE}?`,
-    a: `With coupon code ${COUPON_CODE}, your final payable amount for JEE Main 2027 drops from the ₹6,000 offer price (₹12,000 MRP) to ₹5,800 net. This unlocks the full 935+ test library, 15-page post-test analytics, and the 99%ile refund guarantee.`,
+    q: `Why do different MathonGo coupons give ₹200, ₹500, or ₹1,000 OFF instead of one flat rate?`,
+    a: `Quizrr calculates referral and student coupon deductions by batch tier rather than one flat rupee amount. Standalone JEE Main 2027 receives ₹200 extra OFF beneath its ₹6,000 standard offer, mid-tier JEE Combo and NEET receive ₹500 extra OFF, and the 13-exam Quizrr Pass unlocks the full ₹1,000 extra OFF.`,
   },
   {
-    q: `How much extra discount does ${COUPON_CODE} give on Quizrr Pass 2027?`,
-    a: `Quizrr Pass 2027 covers 13 engineering entrance exams (JEE Main, JEE Advanced, BITSAT, UGEE, VITEEE, MET, WBJEE, and more). Entering ${COUPON_CODE} at checkout applies the maximum ₹1,000 extra savings, reducing the net fee from ₹14,999 to ₹13,999.`,
+    q: `Does applying ${COUPON_CODE} cancel the MathonGo 99 percentile fee refund?`,
+    a: `No. Students who enroll using ${COUPON_CODE} remain fully eligible for MathonGo's performance refund. When you score 99.00 percentile or higher in JEE Main 2027 (Session 1 or Session 2) and submit your NTA scorecard within the claim window, 100% of your net paid checkout fee is refunded—making your effective test series cost ₹0.`,
   },
   {
-    q: `Am I still eligible for MathonGo's 99 percentile 100% fee refund if I use ${COUPON_CODE}?`,
-    a: `Yes. Using coupon code ${COUPON_CODE} keeps your 100% fee refund scholarship intact. If you score 99.00+ percentile in JEE Main 2027 (January or April attempt), MathonGo refunds 100% of the net amount you paid.`,
+    q: "What is the lowest net price for MathonGo JEE Main 2027 Test Series?",
+    a: `After the standard offer reduction from ₹12,000 MRP to ₹6,000, entering ${COUPON_CODE} drops your net checkout fee to ₹5,800. That unlocks 935+ tests (30 full QAFTs, 471 chapter-wise mocks, and 127 shift PYQ papers) plus 15-page diagnostic analytics.`,
   },
   {
-    q: `Does ${COUPON_CODE} work for JEE Main + Advanced Combo and NEET 2027?`,
-    a: `Yes. ${COUPON_CODE} applies ₹500 extra OFF on the JEE Main + Advanced 2027 Combo (bringing it from ₹8,990 to ₹8,490 net) and ₹500 extra OFF on the NEET 2027 Test Series (bringing it from ₹6,000 to ₹5,500 net).`,
+    q: "Can I use MathonGo coupons for BITSAT, UGEE, or WBJEE test series?",
+    a: `Yes. Individual BITSAT, UGEE, VITEEE, MET, and WBJEE test series are bundled inside Quizrr Pass 2027 (13 engineering exams total). Entering ${COUPON_CODE} deducts ₹1,000 from the ₹14,999 offer price for a net total of ₹13,999.`,
   },
   {
-    q: "Why do older MathonGo codes like MATH10 or QUIZRR500 fail at checkout?",
-    a: `Seasonal and legacy campaign codes from 2024–2026 (such as MATH10, JEE2026, QUIZRR500, and DIWALI2026) have been deactivated. Enter ${COUPON_CODE} in uppercase without spaces—or open our direct batch coupon links—to apply the active 2027 discount.`,
+    q: "How can students practice MathonGo or NTA-pattern mocks for free before buying?",
+    a: "Before purchasing a paid Quizrr batch, aspirants can write MathonGo's free nationwide AYJR (Are You JEE Ready) open mock tests, solve chapter-wise PYQs on the MARKS App, use the official NTA Abhyas portal (nta.ac.in/Quiz), and test their accuracy using our free 3-subject CBT simulator and Rank Predictor.",
   },
   {
-    q: "Can I download MathonGo mock tests as free PDFs?",
-    a: "Quizrr's 935+ mocks are delivered inside an interactive Computer Based Test (CBT) engine designed to mirror NTA's exam console. For free official practice papers, use the government NTA portal (nta.ac.in/Quiz) alongside our free Percentile Estimator, Rank Predictor, and CBT Demo.",
+    q: "Why do promo codes such as MATH10, QUIZRR500, or JEE2026 show invalid at checkout?",
+    a: `Older promotional codes from past admission cycles and short-lived festive flash sales have been retired on Quizrr's payment gateway. Use ${COUPON_CODE} in uppercase without trailing spaces, or launch your batch directly from our verified discount links.`,
   },
   {
-    q: "How does MathonGo Quizrr compare with Allen Digital or PW Real Test Series?",
-    a: "Quizrr stands out for its 1:1 TCS iON exam interface accuracy, shift-calibrated JEE Main difficulty without inflated Olympiad-only traps, 15-page diagnostic analytics, automated Error Notebook, and 100% fee refund for 99+ percentile scorers.",
+    q: "Is MathonGo Quizrr better than Allen Digital or Motion for JEE Main 2027?",
+    a: "For JEE Main specifically, Quizrr closely matches NTA's actual TCS iON difficulty curve and UI instead of skewing overly tough like Olympiad-heavy offline series. Combined with automated error tagging, 935+ tests, and the 99%ile full refund policy, it delivers stronger value per rupee for most self-study and coaching aspirants.",
   },
 ];
 
@@ -120,22 +104,27 @@ export default function HomePage() {
     "@graph": [
       buildOrganizationSchema(SITE_URL),
       buildWebsiteSchema(SITE_URL),
+      buildWebPageSchema({
+        path: "/",
+        name: `MathonGo Coupons 2027 (${COUPON_CODE}) — Verified Quizrr Discount Codes`,
+        description: `Independent student hub for verified MathonGo coupons (${COUPON_CODE}), batch-wise net Quizrr pricing, 99%ile refund rules, and free JEE 2027 diagnostic tools.`,
+        datePublished: "2026-10-18T12:00:00+05:30",
+        dateModified: LAST_MODIFIED_ISO,
+        speakableSelectors: [".hero-h1", ".answer-capsule-text"],
+        siteUrl: SITE_URL,
+      }),
       {
         "@type": "SoftwareApplication",
         "@id": `${SITE_URL}/#app`,
-        name: "JEE 2027 Mock Score & Fee Analytics Lab",
+        name: "JEE 2027 Score, Negative Marking & Fee Lab",
         applicationCategory: "EducationalApplication",
         operatingSystem: "All",
+        url: `${SITE_URL}/`,
         offers: { "@type": "Offer", price: "0", priceCurrency: "INR" },
-        description: `Interactive tools: mock score to percentile estimator, negative marking penalty simulator, effective fee calculator with MathonGo coupon discount code ${COUPON_CODE}, and NTA CBT comparison matrix.`,
+        description: `Free interactive JEE Main 2027 score-to-percentile estimator, negative marking penalty calculator, 3-subject NTA CBT simulator, and Quizrr net fee calculator with coupon ${COUPON_CODE}.`,
       },
-      buildProductSchema(
-        "/",
-        "MathonGo Quizrr Test Series & Quizrr Pass 2027",
-        SITE_URL
-      ),
-      buildHowToSchema(SITE_URL),
-      buildFaqSchema(FAQ_ITEMS, `${SITE_URL}/#faq`),
+      buildOfferCatalogSchema(SITE_URL, "/#coupons"),
+      buildFaqSchema(HOME_FAQS, `${SITE_URL}/#faq`),
     ],
   };
 
@@ -149,14 +138,13 @@ export default function HomePage() {
       <HomeNavbar />
 
       <main>
-        {/* ── Hero Gradient Surface (MathonGo Brand Backdrop) ── */}
+        {/* Hero Surface */}
         <div className="hero-surface">
           <div className="container">
-            {/* Top Banner: code.png clickable to /coupon */}
             <div className="banner-img-wrap">
               <Link
                 href="/coupon"
-                title={`MathonGo Coupons & Discount Code 2027 : ${COUPON_CODE} — Tap to Apply Up to ₹1,000 Off`}
+                title={`MathonGo Coupons 2027 — Apply Verified Code ${COUPON_CODE} for ₹200 to ₹1,000 Off`}
               >
                 <picture>
                   <source
@@ -167,7 +155,7 @@ export default function HomePage() {
                   <source srcSet="/code.webp" type="image/webp" />
                   <img
                     src="/code.png"
-                    alt={`MathonGo Coupons & Discount Code 2027 : ${COUPON_CODE} — Verified Tiered Extra Discounts on Quizrr Test Series`}
+                    alt={`MathonGo Coupons 2027 — Verified Quizrr Discount Code ${COUPON_CODE} Savings Banner`}
                     className="promo-banner-img"
                     width={1400}
                     height={468}
@@ -178,79 +166,90 @@ export default function HomePage() {
               </Link>
             </div>
 
-            {/* Hero Split Column */}
             <section id="percentile">
               <div className="hero">
                 <div>
                   <div className="hero-eyebrow">
                     <span className="dot-live" />
-                    MathonGo Coupons · {SITE_DOMAIN} · 2027 Verified
+                    MathonGo Coupons · {SITE_DOMAIN} · Checked {LAST_VERIFIED_DATE}
                   </div>
 
                   <h1 className="hero-h1">
-                    MathonGo Coupon Code 2027 (
-                    <span className="accent">{COUPON_CODE}</span>): MathonGo
-                    Coupons, Discount Links &amp; JEE Mock Lab
+                    MathonGo Coupons 2027 (
+                    <span className="accent">{COUPON_CODE}</span>): Verified
+                    Quizrr Discount Codes &amp; JEE Mock Lab
                   </h1>
+
+                  {/* Immediate Above-the-Fold Copy & Jump Strip */}
+                  <HeroCouponStrip />
 
                   <div className="answer-capsule-box">
                     <p className="answer-capsule-text">
-                      Use verified 2027 MathonGo coupon code{" "}
-                      <strong>{COUPON_CODE}</strong> on{" "}
-                      <strong>{SITE_DOMAIN}</strong> to save up to ₹1,000 extra
-                      at Quizrr checkout: <strong>₹13,999 net</strong> on Quizrr
-                      Pass (₹1,000 OFF), <strong>₹8,490 net</strong> on JEE
-                      Main + Advanced Combo (₹500 OFF),{" "}
-                      <strong>₹5,500 net</strong> on NEET 2027 (₹500 OFF), and{" "}
-                      <strong>₹5,800 net</strong> on JEE Main 2027 (₹200 OFF) —
-                      all verified on {LAST_VERIFIED_DATE}.
+                      Looking for working <strong>MathonGo coupons</strong> in{" "}
+                      {SHORT_MONTH_YEAR}? Enter student-verified code{" "}
+                      <strong>{COUPON_CODE}</strong> at Quizrr checkout to
+                      unlock tiered extra savings on top of standard offers:{" "}
+                      <strong>₹1,000 OFF</strong> Quizrr Pass (₹13,999 net),{" "}
+                      <strong>₹500 OFF</strong> JEE Main + Advanced Combo
+                      (₹8,490 net) &amp; NEET 2027 (₹5,500 net), and{" "}
+                      <strong>₹200 OFF</strong> JEE Main 2027 (₹5,800 net). All
+                      JEE enrollments keep full 99+ percentile 100% fee refund
+                      eligibility.
                     </p>
                     <dl className="quick-facts-grid">
                       <div className="qf-item">
-                        <dt>MathonGo Coupon Code</dt>
+                        <dt>Active Coupon Code</dt>
                         <dd className="qf-code">{COUPON_CODE}</dd>
                       </div>
                       <div className="qf-item">
-                        <dt>Discount Tiers</dt>
-                        <dd>₹200 to ₹1,000 Extra OFF</dd>
+                        <dt>Savings Range</dt>
+                        <dd>₹200 – ₹1,000 Extra OFF</dd>
                       </div>
                       <div className="qf-item">
-                        <dt>Valid MathonGo Batches</dt>
-                        <dd>JEE Main, Advanced, Pass, NEET</dd>
+                        <dt>Eligible Batches</dt>
+                        <dd>JEE Main, Combo, Pass, NEET</dd>
                       </div>
                       <div className="qf-item">
-                        <dt>99%ile Scholarship</dt>
-                        <dd>100% Full Fee Refund Eligible</dd>
+                        <dt>Effective 99%ile Cost</dt>
+                        <dd>₹0 (100% Net Fee Refund)</dd>
                       </div>
                       <div className="qf-item">
-                        <dt>Last Verified</dt>
+                        <dt>Checked On</dt>
                         <dd id="summary-verified-date">{LAST_VERIFIED_DATE}</dd>
                       </div>
                     </dl>
                   </div>
 
                   <p className="hero-sub">
-                    Predict your JEE Main 2027 percentile, calculate your{" "}
+                    Compare all 4 batch discounts below, estimate your{" "}
                     <Link href="/jee-main-rank-predictor" className="inline-link">
                       JEE Main 2027 Rank
                     </Link>
-                    , simulate negative marking penalty impacts, calculate exact
-                    net MathonGo test series fees with discount code{" "}
-                    <strong>{COUPON_CODE}</strong>, and claim direct coupon
-                    links.
+                    , check{" "}
+                    <Link
+                      href="/mathongo-99-percentile-refund-scholarship"
+                      className="inline-link"
+                    >
+                      99%ile refund rules
+                    </Link>
+                    , or open our{" "}
+                    <Link href="/coupon" className="inline-link">
+                      Batch Checkout Directory
+                    </Link>
+                    .
                   </p>
 
                   <div className="hero-stats">
                     <div className="hero-stat">
-                      <span className="hero-stat-num">935+</span>
+                      <span className="hero-stat-num">₹1,000</span>
                       <span className="hero-stat-label">
-                        Tests in Quizrr Suite
+                        Max Extra Coupon OFF
                       </span>
                     </div>
                     <div className="hero-stat">
-                      <span className="hero-stat-num">54K+</span>
+                      <span className="hero-stat-num">935+</span>
                       <span className="hero-stat-label">
-                        Peer Benchmark Pool
+                        JEE Main Tests in Quizrr
                       </span>
                     </div>
                     <div className="hero-stat">
@@ -261,7 +260,7 @@ export default function HomePage() {
                         className="hero-stat-label"
                         style={{ color: "var(--green)" }}
                       >
-                        Up to ₹1,000 OFF
+                        Verified {SHORT_MONTH_YEAR}
                       </span>
                     </div>
                   </div>
@@ -274,88 +273,36 @@ export default function HomePage() {
           </div>
         </div>
 
-        {/* ── Main Content Sections ── */}
+        {/* Main Content */}
         <div className="container">
-          {/* TOOL #2: Negative Marking Simulator */}
-          <section id="negative-marking" className="section-block">
-            <span className="section-tag">Interactive Diagnostic Tool #2</span>
+          {/* SECTION 1: ALL MATHONGO COUPONS & BATCH NET PRICES */}
+          <section id="mathongo-coupons" className="fan-out-section">
+            <span className="section-tag">
+              Verified {LAST_VERIFIED_DATE}
+            </span>
             <h2 className="section-h2">
-              JEE Negative Marking Penalty Simulator
-            </h2>
-            <p className="section-desc">
-              Every incorrect attempt in JEE Main deducts 1 penalty mark and
-              sacrifices 4 potential marks. Quantify the true percentile and
-              rank penalty of unforced errors.
-            </p>
-            <NegativeMarkingSim />
-          </section>
-
-          <div className="divider" />
-
-          {/* TOOL #3: Fee Calculator */}
-          <section id="fee-calculator" className="section-block">
-            <div className="fee-calc-grid" id="feeCalcGrid">
-              <div>
-                <span className="section-tag">Interactive Tool #3</span>
-                <h2 className="section-h2">
-                  MathonGo Test Series Effective Fee Calculator
-                </h2>
-                <p className="section-desc" style={{ marginBottom: 18 }}>
-                  Select your exam batch. See the net payable cost after
-                  MathonGo Quizrr&apos;s official standard offer price plus
-                  coupon code discount.
-                </p>
-                <div className="context-para">
-                  Applying verified MathonGo coupon code{" "}
-                  <strong>{COUPON_CODE}</strong> at checkout deducts tiered
-                  discounts: <strong>₹200 extra OFF</strong> on JEE Main 2027
-                  (net <strong>₹5,800</strong> from ₹6,000 offer / ₹12,000 MRP),{" "}
-                  <strong>₹500 extra OFF</strong> on JEE Combo (net{" "}
-                  <strong>₹8,490</strong>) and NEET (net <strong>₹5,500</strong>
-                  ), and <strong>₹1,000 extra OFF</strong> on Quizrr Pass (net{" "}
-                  <strong>₹13,999</strong> from ₹14,999 offer). All students
-                  scoring{" "}
-                  <strong>
-                    99+ percentile remain eligible for 100% full fee refund
-                  </strong>
-                  .
-                </div>
-              </div>
-
-              <FeeCalculator />
-            </div>
-          </section>
-
-          <div className="divider" />
-
-          {/* QUERY FAN-OUT 1: Pricing Tiers */}
-          <section id="pricing-tiers" className="fan-out-section">
-            <span className="section-tag">Single Source of Truth</span>
-            <h2 className="section-h2">
-              MathonGo Discount Code {COUPON_CODE}: Verified 2027 Pricing &amp;
-              Direct Coupon Links
+              All Active MathonGo Coupons &amp; 2027 Batch Net Prices (Code{" "}
+              {COUPON_CODE})
             </h2>
             <div className="fan-direct-answer">
-              Many third-party coupon sites advertise misleading &ldquo;Flat
-              ₹1,000 OFF on every series&rdquo;, whereas MathonGo Quizrr applies
-              tiered coupon discounts. On JEE Main 2027, code{" "}
-              <strong>{COUPON_CODE}</strong> deducts ₹200 off the ₹6,000 offer
-              price for ₹5,800 net; on JEE Main + Advanced and NEET 2027 it
-              deducts ₹500 off; and on Quizrr Pass 2027 it unlocks the full
-              ₹1,000 extra discount.
+              Every official Quizrr 2027 test series uses tiered pricing instead
+              of a misleading single-value coupon claim. Below is the exact
+              checkout breakdown when applying <strong>{COUPON_CODE}</strong>,
+              including your net fee if you qualify for MathonGo&apos;s 99.00+
+              percentile scholarship refund.
             </div>
 
             <div className="table-wrap">
               <table className="comp-table">
                 <thead>
                   <tr>
-                    <th>MathonGo / Quizrr Package</th>
-                    <th>Official MRP</th>
+                    <th>Test Series Package</th>
+                    <th>MRP</th>
                     <th>Standard Offer</th>
-                    <th>Code {COUPON_CODE} Extra Discount</th>
-                    <th className="featured">Net Checkout Price</th>
-                    <th>Scholarship Terms</th>
-                    <th>Direct Shareable Coupon Link</th>
+                    <th>Code {COUPON_CODE} Savings</th>
+                    <th className="featured">Final Checkout Fee</th>
+                    <th>If 99%ile Refunded</th>
+                    <th>Apply Coupon</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -392,7 +339,11 @@ export default function HomePage() {
                       >
                         {pkg.net}
                       </td>
-                      <td>{pkg.scholarshipTerm}</td>
+                      <td style={{ fontWeight: 700, color: "var(--primary-700)" }}>
+                        {pkg.key === "neet"
+                          ? "₹0 (AIR < 10K)"
+                          : "₹0 (100% Refund)"}
+                      </td>
                       <td>
                         <a
                           href={pkg.referralLink}
@@ -400,7 +351,7 @@ export default function HomePage() {
                           rel="noopener noreferrer sponsored"
                           className="badge-em"
                         >
-                          Checkout {pkg.net} &rarr;
+                          Unlock {pkg.net} &rarr;
                         </a>
                       </td>
                     </tr>
@@ -412,31 +363,28 @@ export default function HomePage() {
 
           <div className="divider" />
 
-          {/* QUERY FAN-OUT 2: Active vs Expired Registry */}
-          <section id="code-registry" className="fan-out-section">
-            <span className="section-tag">Verification Ledger</span>
+          {/* SECTION 2: ACTIVE VS RETIRED CODES */}
+          <section id="coupon-status" className="fan-out-section">
+            <span className="section-tag">Code Audit Ledger</span>
             <h2 className="section-h2">
-              Active vs Expired MathonGo Coupon Codes Registry (2026–2027)
+              Working vs Retired MathonGo Coupon Codes ({SHORT_MONTH_YEAR})
             </h2>
             <div className="fan-direct-answer">
-              Students frequently search for expired MathonGo coupons like
-              MATH10, JEE2026, or QUIZRR500 that no longer validate at
-              checkout. The verified active student coupon discount code
-              across MathonGo &amp; Quizrr in 2026–2027 is{" "}
-              <strong>{COUPON_CODE}</strong>, carrying zero redemption limits
-              and preserving 100% fee refund eligibility.
+              Coupon aggregators frequently list expired promo strings from
+              2024–2026 campaigns that reject at Quizrr checkout. Only active
+              2027 student codes such as <strong>{COUPON_CODE}</strong>{" "}
+              validate live without redemption caps.
             </div>
 
             <div className="table-wrap">
               <table className="comp-table">
                 <thead>
                   <tr>
-                    <th>Coupon Code</th>
-                    <th>Status</th>
-                    <th>Applicable Discount</th>
-                    <th>Eligible Batches</th>
-                    <th>Redemption Cap</th>
-                    <th>Last Checked</th>
+                    <th>Code</th>
+                    <th>Checkout Status</th>
+                    <th>Discount Behavior</th>
+                    <th>Supported Batches</th>
+                    <th>Notes</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -448,87 +396,63 @@ export default function HomePage() {
                     </td>
                     <td>
                       <span className="status-badge status-active">
-                        ✓ Active &amp; Verified
+                        ✓ Active Today
                       </span>
                     </td>
                     <td style={{ color: "var(--green)", fontWeight: 700 }}>
-                      Tiered ₹200 to ₹1,000 OFF
+                      ₹200 – ₹1,000 Extra OFF
                     </td>
-                    <td>JEE Main, Advanced Combo, Quizrr Pass, NEET</td>
-                    <td>None (Unlimited use)</td>
-                    <td>{LAST_VERIFIED_DATE}</td>
+                    <td>JEE Main, JEE Combo, Quizrr Pass, NEET</td>
+                    <td>No usage cap; keeps 99%ile refund intact</td>
                   </tr>
                   <tr>
                     <td>
-                      <code
-                        style={{
-                          fontFamily: "var(--mono)",
-                          color: "var(--muted)",
-                        }}
-                      >
+                      <code style={{ fontFamily: "var(--mono)", color: "var(--muted)" }}>
                         MATH10
                       </code>
                     </td>
                     <td>
                       <span className="status-badge status-expired">
-                        ✗ Expired
+                        ✗ Deactivated
                       </span>
                     </td>
-                    <td>10% OFF (Legacy 2024 campaign)</td>
+                    <td>Legacy percentage campaign</td>
                     <td>None</td>
-                    <td>Expired</td>
-                    <td>Invalid at checkout</td>
+                    <td>Retired 2024 promotional string</td>
                   </tr>
                   <tr>
                     <td>
-                      <code
-                        style={{
-                          fontFamily: "var(--mono)",
-                          color: "var(--muted)",
-                        }}
-                      >
+                      <code style={{ fontFamily: "var(--mono)", color: "var(--muted)" }}>
                         JEE2026
                       </code>
                     </td>
                     <td>
                       <span className="status-badge status-expired">
-                        ✗ Expired
+                        ✗ Deactivated
                       </span>
                     </td>
-                    <td>₹500 OFF (2026 Session promotion)</td>
+                    <td>Previous exam cycle promo</td>
                     <td>None</td>
-                    <td>Expired</td>
-                    <td>Invalid at checkout</td>
+                    <td>Replaced by 2027 batch codes</td>
                   </tr>
                   <tr>
                     <td>
-                      <code
-                        style={{
-                          fontFamily: "var(--mono)",
-                          color: "var(--muted)",
-                        }}
-                      >
+                      <code style={{ fontFamily: "var(--mono)", color: "var(--muted)" }}>
                         QUIZRR500
                       </code>
                     </td>
                     <td>
                       <span className="status-badge status-expired">
-                        ✗ Expired
+                        ✗ Deactivated
                       </span>
                     </td>
-                    <td>Flat ₹500 OFF (2025 pilot code)</td>
+                    <td>Old pilot flat discount</td>
                     <td>None</td>
-                    <td>Expired</td>
-                    <td>Invalid at checkout</td>
+                    <td>Fails validation on 2027 carts</td>
                   </tr>
                   <tr>
                     <td>
-                      <code
-                        style={{
-                          fontFamily: "var(--mono)",
-                          color: "var(--muted)",
-                        }}
-                      >
+                      <code style={{ fontFamily: "var(--mono)", color: "var(--muted)" }}>
                         DIWALI2026
                       </code>
                     </td>
@@ -537,10 +461,9 @@ export default function HomePage() {
                         ✗ Expired
                       </span>
                     </td>
-                    <td>Limited 48h flash discount</td>
+                    <td>Short-window festive code</td>
                     <td>None</td>
-                    <td>Expired</td>
-                    <td>Invalid at checkout</td>
+                    <td>Window closed post-sale</td>
                   </tr>
                 </tbody>
               </table>
@@ -549,80 +472,53 @@ export default function HomePage() {
 
           <div className="divider" />
 
-          {/* QUERY FAN-OUT 3: 4-Step Checkout Guide */}
-          <section id="checkout-steps" className="fan-out-section">
-            <span className="section-tag">Zero Confusion Checkout</span>
+          {/* SECTION 3: HOW TO REDEEM + FREE ALTERNATIVES */}
+          <section id="how-to-use-coupons" className="fan-out-section">
+            <span className="section-tag">Checkout Walkthrough</span>
             <h2 className="section-h2">
-              How to Apply MathonGo Coupon Code {COUPON_CODE} on Quizrr: 4-Step
-              Guide
+              Redeeming MathonGo Coupons on Quizrr in 4 Quick Steps
             </h2>
             <div className="fan-direct-answer">
-              Applying MathonGo coupon code <strong>{COUPON_CODE}</strong>{" "}
-              takes less than 30 seconds. Choose your target 2027 test series
-              batch using our verified coupon links, proceed to the order
-              summary, enter <strong>{COUPON_CODE}</strong> in the coupon input
-              box if not pre-filled, and verify that your net payable price
-              reflects the tiered discount before completing payment.
+              Enter <strong>{COUPON_CODE}</strong> strictly in uppercase with
+              zero leading or trailing spaces inside the &ldquo;Have a Coupon
+              Code?&rdquo; field on Quizrr before completing UPI, card, or
+              net-banking payment.
             </div>
 
             <div className="bento-grid-4">
               <div className="bento-card">
                 <div className="bento-icon blue">1</div>
-                <div className="bento-title">Select Your 2027 Batch</div>
-                <p
-                  style={{
-                    color: "var(--ink-soft)",
-                    fontSize: "0.86rem",
-                    lineHeight: 1.6,
-                  }}
-                >
-                  Choose <strong>JEE Main 2027</strong>,{" "}
-                  <strong>JEE Combo</strong>, <strong>Quizrr Pass</strong>, or{" "}
-                  <strong>NEET</strong> using our direct coupon links.
+                <div className="bento-title">Pick Your Target Exam</div>
+                <p style={{ color: "var(--ink-soft)", fontSize: "0.86rem", lineHeight: 1.6 }}>
+                  Choose standalone <strong>JEE Main</strong> (₹5,800 net),{" "}
+                  <strong>Main + Adv Combo</strong> (₹8,490),{" "}
+                  <strong>Quizrr Pass</strong> (₹13,999), or{" "}
+                  <strong>NEET</strong> (₹5,500).
                 </p>
               </div>
               <div className="bento-card">
                 <div className="bento-icon emerald">2</div>
-                <div className="bento-title">Proceed to Checkout</div>
-                <p
-                  style={{
-                    color: "var(--ink-soft)",
-                    fontSize: "0.86rem",
-                    lineHeight: 1.6,
-                  }}
-                >
-                  Click Enroll Now / Proceed to Checkout to enter your
-                  registered student mobile number and email ID.
+                <div className="bento-title">Sign In on Quizrr</div>
+                <p style={{ color: "var(--ink-soft)", fontSize: "0.86rem", lineHeight: 1.6 }}>
+                  Use your active student mobile number and email—your test
+                  portal and 99%ile scholarship tracking bind to this account.
                 </p>
               </div>
               <div className="bento-card">
                 <div className="bento-icon amber">3</div>
-                <div className="bento-title">Enter Code {COUPON_CODE}</div>
-                <p
-                  style={{
-                    color: "var(--ink-soft)",
-                    fontSize: "0.86rem",
-                    lineHeight: 1.6,
-                  }}
-                >
-                  In the Coupon Code field, input{" "}
-                  <strong className="code-pill">{COUPON_CODE}</strong> in
-                  capital letters and click <strong>Apply</strong>.
+                <div className="bento-title">Apply {COUPON_CODE}</div>
+                <p style={{ color: "var(--ink-soft)", fontSize: "0.86rem", lineHeight: 1.6 }}>
+                  Paste <strong className="code-pill">{COUPON_CODE}</strong> in
+                  capital letters in the coupon input and click{" "}
+                  <strong>Apply</strong> (or open our direct batch links).
                 </p>
               </div>
               <div className="bento-card">
                 <div className="bento-icon blue">4</div>
-                <div className="bento-title">Verify Net Price &amp; Enroll</div>
-                <p
-                  style={{
-                    color: "var(--ink-soft)",
-                    fontSize: "0.86rem",
-                    lineHeight: 1.6,
-                  }}
-                >
-                  Confirm your cart updates (e.g. ₹5,800 net for JEE Main,
-                  ₹13,999 for Pass) and pay securely to lock your 99%ile refund
-                  guarantee.
+                <div className="bento-title">Confirm Lower Total</div>
+                <p style={{ color: "var(--ink-soft)", fontSize: "0.86rem", lineHeight: 1.6 }}>
+                  Verify the payable amount drops by ₹200–₹1,000 before paying,
+                  and save your receipt for the 99%ile refund claim window.
                 </p>
               </div>
             </div>
@@ -630,104 +526,153 @@ export default function HomePage() {
 
           <div className="divider" />
 
-          {/* COMPARISON TABLE */}
-          <section id="comparison" className="section-block">
-            <span className="section-tag">Benchmark Directory</span>
+          {/* TOOL #3: FEE CALCULATOR */}
+          <section id="fee-calculator" className="section-block">
+            <div className="fee-calc-grid" id="feeCalcGrid">
+              <div>
+                <span className="section-tag">Interactive Savings Tool</span>
+                <h2 className="section-h2">
+                  Quizrr Net Fee &amp; Coupon Savings Calculator
+                </h2>
+                <p className="section-desc" style={{ marginBottom: 18 }}>
+                  Switch between the four 2027 batches to inspect exact MRP,
+                  standard offer price, and your net payable amount after code{" "}
+                  <strong>{COUPON_CODE}</strong>.
+                </p>
+                <div className="context-para">
+                  If you are writing only JEE Main 2027, the standalone series
+                  at <strong>₹5,800 net</strong> saves ₹6,200 off MRP. If you
+                  also appear for JEE Advanced, BITSAT, UGEE, or WBJEE,{" "}
+                  <strong>Quizrr Pass 2027</strong> at{" "}
+                  <strong>₹13,999 net</strong> (with the full ₹1,000 coupon
+                  deduction) costs less than buying two separate series—and
+                  still qualifies for the 99+ percentile full fee refund.
+                </div>
+              </div>
+
+              <FeeCalculator />
+            </div>
+          </section>
+
+          <div className="divider" />
+
+          {/* TOOL #2: NEGATIVE MARKING SIMULATOR */}
+          <section id="negative-marking" className="section-block">
+            <span className="section-tag">Accuracy &amp; Rank Diagnostic</span>
             <h2 className="section-h2">
-              2026–2027 JEE Mock Test Series Benchmark &amp; MathonGo Fee Waiver
-              Directory
+              JEE Main Negative Marking Penalty Calculator
             </h2>
             <p className="section-desc">
-              Objective comparison across the top platforms for JEE Main &amp;
-              Advanced 2027 preparation.
+              Under NTA&apos;s +4 / &minus;1 scoring scheme, each wrong guess
+              costs 5 net marks relative to a correct attempt. Test how cutting
+              4–6 unforced errors shifts your All India Rank.
             </p>
+            <NegativeMarkingSim />
+          </section>
 
-            <div className="context-para">
-              Among major JEE 2027 test series platforms,{" "}
-              <strong>Quizrr by MathonGo</strong> (935+ tests: 30 Full QAFTs,
-              471 chapter-wise, 127 PYQ papers) is the only platform offering an
-              authentic 1:1 NTA TCS iON replica, verified MathonGo coupon savings
-              (code <strong>{COUPON_CODE}</strong> gives tiered discounts up to
-              ₹1,000 extra OFF), and a{" "}
-              <strong>
-                100% net fee refund scholarship for 99+ percentile scorers
-              </strong>
-              .
-            </div>
+          <div className="divider" />
+
+          {/* CBT SIMULATOR */}
+          <section id="cbt-demo" className="section-block">
+            <span className="section-tag">3-Subject NTA Interface Practice</span>
+            <h2 className="section-h2">
+              Live JEE Main 2027 CBT Mini-Mock (Physics, Chemistry &amp; Maths)
+            </h2>
+            <p className="section-desc">
+              Test question palette navigation, Mark for Review, and +4/&minus;1
+              scoring across Physics, Chemistry, and Mathematics. Want official
+              government mock papers? Visit{" "}
+              <a
+                href="https://nta.ac.in/Quiz"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-link"
+              >
+                nta.ac.in/Quiz
+              </a>{" "}
+              or MathonGo&apos;s free AYJR &amp; MARKS PYQ ecosystem.
+            </p>
+            <CbtDemo />
+          </section>
+
+          <div className="divider" />
+
+          {/* COMPARISON TABLE */}
+          <section id="comparison" className="section-block">
+            <span className="section-tag">2027 Platform Audit</span>
+            <h2 className="section-h2">
+              Quizrr by MathonGo vs Allen Digital vs Aakash iTutor
+            </h2>
+            <p className="section-desc">
+              Side-by-side look at test volume, interface fidelity, analytics,
+              scholarship refunds, and post-coupon net cost.
+            </p>
 
             <div className="table-wrap">
               <table className="comp-table">
                 <thead>
                   <tr>
-                    <th>Metric</th>
-                    <th className="featured">Quizrr by MathonGo</th>
+                    <th>Evaluation Criterion</th>
+                    <th className="featured">Quizrr (MathonGo)</th>
                     <th>Allen Digital</th>
                     <th>Aakash iTutor</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <td className="metric">Total Tests</td>
+                    <td className="metric">Total JEE Main Tests</td>
                     <td className="featured">
-                      935+ (30 Full + 471 Ch-wise + 127 PYQ + 19 JEE 2026)
+                      935+ (30 QAFTs + 471 Chapter + 127 PYQ Shifts)
                     </td>
                     <td>~400 tests</td>
                     <td>~300 tests</td>
                   </tr>
                   <tr>
-                    <td className="metric">NTA CBT Interface Accuracy</td>
+                    <td className="metric">Exam UI Fidelity</td>
                     <td className="featured">
                       <span className="badge-yes">✓ 1:1 TCS iON Replica</span>
                     </td>
-                    <td>Partial replica</td>
-                    <td>Partial replica</td>
+                    <td>Custom test UI</td>
+                    <td>Custom test UI</td>
                   </tr>
                   <tr>
-                    <td className="metric">Post-Test Analytics Depth</td>
+                    <td className="metric">Post-Test Diagnostics</td>
                     <td className="featured">
                       <span className="badge-yes">
-                        ✓ 15-page analytics report
+                        ✓ 15-Page Report + Error Notebook
                       </span>
                     </td>
-                    <td>Basic breakdown</td>
-                    <td>Basic breakdown</td>
+                    <td>Basic accuracy summary</td>
+                    <td>Basic accuracy summary</td>
                   </tr>
                   <tr>
-                    <td className="metric">99%ile Fee Refund Policy</td>
+                    <td className="metric">99%ile Fee Refund</td>
                     <td className="featured">
                       <span className="badge-yes">
-                        ✓ 100% refund eligible
+                        ✓ 100% Net Fee Refund
                       </span>
                     </td>
                     <td>
-                      <span className="badge-no">✗ Not offered</span>
+                      <span className="badge-no">✗ None</span>
                     </td>
                     <td>
-                      <span className="badge-no">✗ Not offered</span>
+                      <span className="badge-no">✗ None</span>
                     </td>
                   </tr>
                   <tr>
-                    <td className="metric">Standard Offer Price</td>
-                    <td className="featured">
-                      ₹6,000 (JEE Main) / ₹14,999 (Pass)
-                    </td>
-                    <td>₹7,999</td>
-                    <td>₹8,499</td>
-                  </tr>
-                  <tr>
-                    <td className="metric">MathonGo Coupon Code</td>
+                    <td className="metric">Coupon Discount Code</td>
                     <td className="featured">
                       <CopyCodeBadge label={`${COUPON_CODE} (Up to −₹1,000)`} />
                     </td>
                     <td>
-                      <span className="badge-no">✗ No coupon code</span>
+                      <span className="badge-no">✗ None</span>
                     </td>
                     <td>
-                      <span className="badge-no">✗ No coupon code</span>
+                      <span className="badge-no">✗ None</span>
                     </td>
                   </tr>
                   <tr>
-                    <td className="metric">Net Effective Price</td>
+                    <td className="metric">Net Price After Coupon</td>
                     <td
                       className="featured"
                       style={{
@@ -736,242 +681,134 @@ export default function HomePage() {
                         fontWeight: 800,
                       }}
                     >
-                      ₹5,800 Net (Main) • ₹13,999 (Pass)
+                      ₹5,800 (Main) · ₹13,999 (Pass)
                     </td>
                     <td style={{ color: "var(--muted)" }}>₹7,999</td>
                     <td style={{ color: "var(--muted)" }}>₹8,499</td>
                   </tr>
-                  <tr>
-                    <td className="metric">Direct Coupon Portal</td>
-                    <td className="featured">
-                      <Link
-                        href="/coupon#test-series-tabs"
-                        className="inline-link"
-                      >
-                        View All 4 Batches &amp; Apply Code ↗
-                      </Link>
-                    </td>
-                    <td>
-                      <span className="badge-no">N/A</span>
-                    </td>
-                    <td>
-                      <span className="badge-no">N/A</span>
-                    </td>
-                  </tr>
                 </tbody>
               </table>
             </div>
-
-            <div className="comp-guide-banner">
-              <div>
-                <div
-                  style={{ fontWeight: 800, color: "#fff", fontSize: "1.08rem" }}
-                >
-                  Deep-Dive Guide: Allen CBT vs Motion vs MathonGo vs PW
-                </div>
-                <div
-                  style={{
-                    color: "#D6E9FF",
-                    fontSize: "0.88rem",
-                    marginTop: 4,
-                  }}
-                >
-                  In-depth technical breakdown of NTA interface accuracy, 935+
-                  test count, reattempt rules, and net pricing.
-                </div>
-              </div>
-              <Link
-                href="/allen-vs-motion-vs-mathongo-test-series"
-                style={{
-                  background: "var(--yellow)",
-                  color: "var(--ink)",
-                  fontWeight: 800,
-                  padding: "11px 20px",
-                  borderRadius: 8,
-                  fontSize: "0.88rem",
-                  whiteSpace: "nowrap",
-                  display: "inline-block",
-                }}
-              >
-                Read Full 2027 Guide &rarr;
-              </Link>
-            </div>
           </section>
 
-          {/* 3-CARD BENTO GRID */}
-          <section className="section-block">
-            <span className="section-tag">Student Insights</span>
-            <h2 className="section-h2">What You Need to Know About MathonGo</h2>
+          <div className="divider" />
+
+          {/* GUIDES & INTERNAL LINKING HUB */}
+          <section id="guides" className="section-block">
+            <span className="section-tag">Deep-Dive Resources</span>
+            <h2 className="section-h2">
+              Complete JEE 2027 &amp; MathonGo Coupon Resource Hub
+            </h2>
+            <p className="section-desc">
+              Explore batch-specific checkout details, rank prediction tables,
+              refund rules, and unbiased coaching comparisons.
+            </p>
 
             <div className="bento-grid">
               <div className="bento-card">
-                <div className="bento-icon blue">📊</div>
-                <div className="bento-title">Who Should Buy MathonGo Quizrr</div>
-                <ul className="bento-bullets">
-                  <li>Targeting 98–99.9%ile in JEE Main 2027</li>
-                  <li>Need NTA-accurate interface practice weekly</li>
-                  <li>Want shift-normalized percentile benchmarking</li>
-                  <li>Prefer data-driven error analysis over raw revision</li>
-                  <li>Open to 100% fee back if you crack 99%ile</li>
-                </ul>
-              </div>
-
-              <div className="bento-card">
-                <div className="bento-icon emerald">🔬</div>
+                <div className="bento-icon blue">🎟️</div>
                 <div className="bento-title">
-                  How the 15-Page Analytics Works
+                  Batch Checkout &amp; Code Verification
                 </div>
-                <ul className="bento-bullets">
-                  <li>Speed vs accuracy breakdown per subject</li>
-                  <li>Weak chapter auto-tagging post each mock</li>
-                  <li>Peer percentile position in 54K+ pool</li>
-                  <li>Shift difficulty normalizer for fair comparison</li>
-                  <li>Topic-wise time wastage heat map</li>
-                </ul>
-              </div>
-
-              <div className="bento-card">
-                <div className="bento-icon amber">🎟️</div>
-                <div className="bento-title">
-                  How to Apply MathonGo Coupon Code
-                </div>
-                <ul className="bento-bullets">
-                  <li>
-                    Visit mathongo.com or quizrr.in via our direct links
-                  </li>
-                  <li>Click &ldquo;Proceed to Pay&rdquo; on the checkout page</li>
-                  <li>
-                    Enter code{" "}
-                    <strong className="code-pill">{COUPON_CODE}</strong> in
-                    coupon field
-                  </li>
-                  <li>
-                    Tiered discount deducts instantly with zero restrictions
-                  </li>
-                  <li>
-                    Or select your batch directly:{" "}
-                    <Link
-                      href="/coupon#test-series-tabs"
-                      className="inline-link"
-                    >
-                      All 4 Batches with Code Pre-Applied ↗
-                    </Link>
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </section>
-
-          <div className="divider" />
-
-          {/* OFFICIAL NTA FREE PRACTICE & MOCK LAB */}
-          <section id="mock-lab" className="section-block">
-            <span className="section-tag">Interactive Academic Diagnostics</span>
-            <h2 className="section-h2">
-              Official NTA Free Practice &amp; Interactive JEE Mock Diagnostic
-            </h2>
-            <p className="section-desc">
-              Practice on official National Testing Agency mock interfaces and
-              diagnose score stamina with our original simulation engines. 100%
-              free, interactive, and copyright-compliant.
-            </p>
-
-            <div className="bento-grid" style={{ marginTop: 28 }}>
-              <div className="bento-card">
-                <div className="bento-icon blue">🏛️</div>
-                <div className="bento-title">
-                  Official NTA Mock Practice Portal
-                </div>
-                <p
-                  style={{
-                    color: "var(--ink-soft)",
-                    fontSize: "0.88rem",
-                    lineHeight: 1.6,
-                  }}
-                >
-                  Attempt officially released NTA sample papers directly on the
-                  National Test Abhyas / NTA Mock Test interface without
-                  third-party fees.
+                <p style={{ color: "var(--ink-soft)", fontSize: "0.86rem" }}>
+                  Step-by-step batch cards, live testing log for{" "}
+                  <strong>{COUPON_CODE}</strong>, and shareable direct links.
                 </p>
-                <a
-                  href="https://nta.ac.in/Quiz"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <Link href="/coupon" className="inline-link" style={{ marginTop: "auto" }}>
+                  Open Batch Checkout Directory &rarr;
+                </Link>
+              </div>
+
+              <div className="bento-card">
+                <div className="bento-icon emerald">📈</div>
+                <div className="bento-title">
+                  JEE Main Rank Predictor 2027
+                </div>
+                <p style={{ color: "var(--ink-soft)", fontSize: "0.86rem" }}>
+                  Convert expected marks (0–300) or NTA percentile into CRL &amp;
+                  category ranks across 13.5L–15L candidates.
+                </p>
+                <Link
+                  href="/jee-main-rank-predictor"
                   className="inline-link"
                   style={{ marginTop: "auto" }}
                 >
-                  Launch Official NTA Mock Portal (nta.ac.in/Quiz) &rarr;
-                </a>
+                  Launch Rank Predictor &rarr;
+                </Link>
               </div>
 
               <div className="bento-card">
-                <div className="bento-icon emerald">💻</div>
-                <div className="bento-title">TCS iON CBT Console Simulator</div>
-                <p
-                  style={{
-                    color: "var(--ink-soft)",
-                    fontSize: "0.88rem",
-                    lineHeight: 1.6,
-                  }}
-                >
-                  Experience the real question palette colors,
-                  marked-for-review navigation, and numeric entry keypad used in
-                  actual JEE Main sessions.
-                </p>
-                <a
-                  href="#cbt-demo"
-                  style={{
-                    marginTop: "auto",
-                    color: "var(--green)",
-                    fontWeight: 700,
-                    textDecoration: "underline",
-                  }}
-                >
-                  Launch In-Browser CBT Demo &rarr;
-                </a>
-              </div>
-
-              <div className="bento-card">
-                <div className="bento-icon amber">📉</div>
+                <div className="bento-icon amber">⚡</div>
                 <div className="bento-title">
-                  Negative Marking Penalty Simulator
+                  Quizrr Pass 2027 Review (13 Exams)
                 </div>
-                <p
-                  style={{
-                    color: "var(--ink-soft)",
-                    fontSize: "0.88rem",
-                    lineHeight: 1.6,
-                  }}
-                >
-                  Quantify exactly how unforced negative guesses drag your rank
-                  down from top NITs to below cutoff thresholds.
+                <p style={{ color: "var(--ink-soft)", fontSize: "0.86rem" }}>
+                  Should you buy standalone JEE Main or unlock 2,500+ tests for
+                  JEE, BITSAT &amp; UGEE with ₹1,000 OFF?
                 </p>
-                <a
-                  href="#negative-marking"
-                  style={{
-                    marginTop: "auto",
-                    color: "var(--yellow-text)",
-                    fontWeight: 700,
-                    textDecoration: "underline",
-                  }}
+                <Link
+                  href="/quizrr-pass-review-2027"
+                  className="inline-link"
+                  style={{ marginTop: "auto" }}
                 >
-                  Open Negative Penalty Simulator &rarr;
-                </a>
+                  Read Quizrr Pass Review &rarr;
+                </Link>
+              </div>
+
+              <div className="bento-card">
+                <div className="bento-icon blue">⚖️</div>
+                <div className="bento-title">
+                  Allen vs Motion vs MathonGo vs PW
+                </div>
+                <p style={{ color: "var(--ink-soft)", fontSize: "0.86rem" }}>
+                  Technical comparison of question calibration, reattempt rules,
+                  analytics depth, and net pricing.
+                </p>
+                <Link
+                  href="/allen-vs-motion-vs-mathongo-test-series"
+                  className="inline-link"
+                  style={{ marginTop: "auto" }}
+                >
+                  Compare Test Series &rarr;
+                </Link>
+              </div>
+
+              <div className="bento-card">
+                <div className="bento-icon emerald">🎓</div>
+                <div className="bento-title">
+                  99 Percentile 100% Refund Rules
+                </div>
+                <p style={{ color: "var(--ink-soft)", fontSize: "0.86rem" }}>
+                  Full eligibility checklist, 30-day claim window, and proof that
+                  coupon {COUPON_CODE} preserves your refund.
+                </p>
+                <Link
+                  href="/mathongo-99-percentile-refund-scholarship"
+                  className="inline-link"
+                  style={{ marginTop: "auto" }}
+                >
+                  Check Refund Scholarship Rules &rarr;
+                </Link>
+              </div>
+
+              <div className="bento-card">
+                <div className="bento-icon amber">📅</div>
+                <div className="bento-title">
+                  Best Time to Buy &amp; Sale Tracker
+                </div>
+                <p style={{ color: "var(--ink-soft)", fontSize: "0.86rem" }}>
+                  When QAFT schedules begin, how seasonal offers compare to
+                  year-round code {COUPON_CODE}, and our editorial standards.
+                </p>
+                <Link
+                  href="/when-to-buy-mathongo-test-series-diwali-sale"
+                  className="inline-link"
+                  style={{ marginTop: "auto" }}
+                >
+                  View Purchase Timing Guide &rarr;
+                </Link>
               </div>
             </div>
-          </section>
-
-          <div className="divider" />
-
-          {/* LIVE CBT DEMO */}
-          <section id="cbt-demo" className="section-block">
-            <span className="section-tag">NTA Interface Simulator</span>
-            <h2 className="section-h2">Live CBT Demo — TCS iON Replica</h2>
-            <p className="section-desc">
-              Experience the exact exam interface. Select an answer, then submit
-              to see solution and explanation.
-            </p>
-            <CbtDemo />
           </section>
 
           <div className="divider" />
@@ -980,18 +817,16 @@ export default function HomePage() {
           <section id="faq" className="section-block">
             <span className="section-tag">Frequently Asked Questions</span>
             <h2 className="section-h2">
-              Frequently Asked Questions: MathonGo Coupons, Code {COUPON_CODE}{" "}
-              &amp; Quizrr Pricing
+              MathonGo Coupons &amp; Discount Code {COUPON_CODE} — FAQs
             </h2>
             <p className="section-desc">
-              Direct answers to the most common queries regarding MathonGo
-              coupons, discount code {COUPON_CODE}, test series tiers, and
-              refund eligibility.
+              Clear answers on active coupon tiers, expired legacy codes, free
+              practice options, and 99%ile refund protection.
             </p>
 
             <div className="accordion-group" style={{ maxWidth: 920 }}>
-              {FAQ_ITEMS.map((item) => (
-                <details key={item.q} className="accordion">
+              {HOME_FAQS.map((item, idx) => (
+                <details key={item.q} className="accordion" open={idx === 0}>
                   <summary>
                     <h3
                       style={{
@@ -1014,7 +849,7 @@ export default function HomePage() {
       </main>
 
       <SiteFooter variant="home" />
-      <MobileFloatingDock ctaHref="/coupon" ctaLabel="Choose Batch ↗" />
+      <MobileFloatingDock ctaHref="/coupon" ctaLabel="Batch Checkout ↗" />
     </>
   );
 }

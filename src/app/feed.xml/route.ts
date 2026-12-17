@@ -2,6 +2,7 @@ import {
   COUPON_CODE,
   getSiteUrl,
   LAST_MODIFIED_ISO,
+  SHORT_MONTH_YEAR,
   SITE_NAME,
 } from "@/lib/siteConfig";
 
@@ -13,14 +14,14 @@ export function GET() {
 
   const items = [
     {
-      title: `MathonGo Coupon Code (${COUPON_CODE}) — MathonGo Coupon & Discount Dec 2026`,
-      link: `${siteUrl}/coupon`,
-      description: `Verified MathonGo coupon and MathonGo coupon code ${COUPON_CODE}: ₹1,000 extra OFF Quizrr Pass (₹13,999 net), ₹500 extra OFF JEE Main + Advanced Combo & NEET, and ₹200 extra OFF JEE Main 2027 (₹5,800 net).`,
+      title: `MathonGo Coupons 2027 (${COUPON_CODE}) — Verified Quizrr Discount Codes`,
+      link: `${siteUrl}/`,
+      description: `Verified MathonGo coupons (${COUPON_CODE}) for ${SHORT_MONTH_YEAR}: ₹1,000 OFF Quizrr Pass (₹13,999), ₹500 OFF Combo & NEET, ₹200 OFF JEE Main (₹5,800), plus 3-subject NTA CBT demo and JEE Mock Lab.`,
     },
     {
-      title: `MathonGo Coupon Code 2027 (${COUPON_CODE}) | MathonGo Coupon & JEE Mock Lab`,
-      link: `${siteUrl}/`,
-      description: `Free JEE Main 2027 Percentile Predictor, Negative Marking Simulator, TCS iON CBT Demo, and Fee Calculator with code ${COUPON_CODE}.`,
+      title: `Quizrr Batch Checkout & Code ${COUPON_CODE} Verification (${SHORT_MONTH_YEAR})`,
+      link: `${siteUrl}/coupon`,
+      description: `Direct Quizrr batch checkout links, manual cart verification log, and checkout troubleshooting for code ${COUPON_CODE}.`,
     },
     {
       title: `JEE Main Rank Predictor 2027 — Free JEE Mains Rank & Percentile Calculator`,
@@ -28,7 +29,7 @@ export function GET() {
       description: `Predict your JEE Main 2027 CRL rank and category rank (General, OBC-NCL, EWS, SC, ST) from marks or NTA percentile.`,
     },
     {
-      title: `Quizrr Pass 2027 Review — 13-Exam Coverage & ₹1,000 OFF Coupon (${COUPON_CODE})`,
+      title: `Quizrr Pass Review 2027 — 13-Exam Coverage & ₹1,000 OFF Coupon (${COUPON_CODE})`,
       link: `${siteUrl}/quizrr-pass-review-2027`,
       description: `Complete breakdown of Quizrr Pass 2027 covering 2,500+ tests across 13 exams and ₹1,000 extra savings with ${COUPON_CODE}.`,
     },
@@ -42,9 +43,9 @@ export function GET() {
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>${SITE_NAME}</title>
+    <title>MathonGo Coupons &amp; ${SITE_NAME}</title>
     <link>${siteUrl}/</link>
-    <description>Verified MathonGo coupon code ${COUPON_CODE}, Quizrr 2027 test series discounts, and free JEE Main Rank &amp; Percentile Predictor tools.</description>
+    <description>Independent student guide to verified MathonGo coupons (${COUPON_CODE}), Quizrr 2027 batch discounts, and free JEE Main Rank &amp; Percentile tools.</description>
     <language>en-in</language>
     <lastBuildDate>${pubDate}</lastBuildDate>
     <atom:link href="${siteUrl}/feed.xml" rel="self" type="application/rss+xml" />

@@ -417,12 +417,12 @@ export default function AllenVsMathongoPage() {
             To evaluate shift percentiles and test score analytics before
             purchasing, visit our homepage{" "}
             <Link href="/" className="inline-link">
-              MathonGo Coupon Code 2027 ({COUPON_CODE})
+              MathonGo Coupons 2027 ({COUPON_CODE})
             </Link>
             . For instant batch checkout across JEE Main, Advanced Combo,
             Quizrr Pass, and NEET, access the{" "}
             <Link href="/coupon" className="inline-link">
-              Verified Quizrr Checkout Directory
+              Quizrr Batch Checkout Directory
             </Link>
             .
           </p>

@@ -29,99 +29,10 @@ export function HomeNavbar() {
   const closeNav = () => setOpen(false);
 
   return (
-    <header className="navbar">
-      <div className="nav-inner">
-        <Link href="/" className="brand">
-          <div className="brand-mark">
-            <img
-              src="/favicon.svg"
-              alt="MathonGo Logo"
-              width={36}
-              height={36}
-            />
-          </div>
-          <span className="brand-label">
-            JEE <span className="brand-accent">CODES</span>
-          </span>
-        </Link>
-
-        <button
-          type="button"
-          className="nav-toggle"
-          id="navToggle"
-          aria-label="Toggle Navigation Menu"
-          aria-expanded={open}
-          onClick={() => setOpen((prev) => !prev)}
-        >
-          <span />
-          <span />
-          <span />
-        </button>
-
-        <nav className={`nav-links ${open ? "open" : ""}`} id="navLinks">
-          <a href="#percentile" className="nav-link" onClick={closeNav}>
-            Percentile Predictor
-          </a>
-          <Link href="/jee-main-rank-predictor" className="nav-link" onClick={closeNav}>
-            Rank Predictor
-          </Link>
-          <a href="#negative-marking" className="nav-link" onClick={closeNav}>
-            Negative Marking
-          </a>
-          <a href="#fee-calculator" className="nav-link" onClick={closeNav}>
-            Fee Calculator
-          </a>
-          <a href="#pricing-tiers" className="nav-link" onClick={closeNav}>
-            Pricing &amp; Tiers
-          </a>
-          <a href="#cbt-demo" className="nav-link" onClick={closeNav}>
-            CBT Demo
-          </a>
-          <Link href="/coupon" className="nav-link nav-link-dir" onClick={closeNav}>
-            Coupon Directory →
-          </Link>
-        </nav>
-
-        <button
-          type="button"
-          className="nav-cta"
-          onClick={() => copyText(COUPON_CODE)}
-        >
-          Coupon Code <span className="code-chip">{COUPON_CODE}</span> Up to ₹1K Off
-        </button>
-      </div>
-    </header>
-  );
-}
-
-export function SubpageNavbar({ activePath }: { activePath: string }) {
-  const [open, setOpen] = useState(false);
-
-  const links = [
-    { href: "/", label: "NTA Mock Lab" },
-    { href: "/jee-main-rank-predictor", label: "Rank Predictor" },
-    {
-      href: "/allen-vs-motion-vs-mathongo-test-series",
-      label: "Allen vs MathonGo",
-    },
-    { href: "/quizrr-pass-review-2027", label: "Quizrr Pass Review" },
-    {
-      href: "/mathongo-99-percentile-refund-scholarship",
-      label: "99%ile Refund Rules",
-    },
-    {
-      href: "/when-to-buy-mathongo-test-series-diwali-sale",
-      label: "Sale Tracker",
-    },
-    { href: "/about", label: "About" },
-    { href: "/editorial-policy", label: "Editorial Policy" },
-  ];
-
-  return (
     <>
       <div className="independence-bar">
         <strong>
-          Independent student analytics &amp; coupon resource — not affiliated
+          Independent student coupon &amp; JEE analytics guide — not affiliated
           with MathonGo Pvt. Ltd. MathonGo &amp; Quizrr are trademarks of their
           respective owners.
         </strong>
@@ -132,7 +43,105 @@ export function SubpageNavbar({ activePath }: { activePath: string }) {
             <div className="brand-mark">
               <img
                 src="/favicon.svg"
-                alt="MathonGo Logo"
+                alt="JEE Codes & Mock Lab Icon"
+                width={36}
+                height={36}
+              />
+            </div>
+            <span className="brand-label">
+              JEE <span className="brand-accent">CODES</span>
+            </span>
+          </Link>
+
+          <button
+            type="button"
+            className="nav-toggle"
+            id="navToggle"
+            aria-label="Toggle Navigation Menu"
+            aria-expanded={open}
+            onClick={() => setOpen((prev) => !prev)}
+          >
+            <span />
+            <span />
+            <span />
+          </button>
+
+          <nav className={`nav-links ${open ? "open" : ""}`} id="navLinks">
+            <a href="#mathongo-coupons" className="nav-link" onClick={closeNav}>
+              MathonGo Coupons
+            </a>
+            <a href="#percentile" className="nav-link" onClick={closeNav}>
+              Percentile Predictor
+            </a>
+            <Link href="/jee-main-rank-predictor" className="nav-link" onClick={closeNav}>
+              Rank Predictor
+            </Link>
+            <a href="#fee-calculator" className="nav-link" onClick={closeNav}>
+              Fee Calculator
+            </a>
+            <a href="#cbt-demo" className="nav-link" onClick={closeNav}>
+              CBT Demo
+            </a>
+            <a href="#guides" className="nav-link" onClick={closeNav}>
+              Guides
+            </a>
+            <Link href="/coupon" className="nav-link nav-link-dir" onClick={closeNav}>
+              Batch Checkout →
+            </Link>
+          </nav>
+
+          <button
+            type="button"
+            className="nav-cta"
+            onClick={() => copyText(COUPON_CODE)}
+          >
+            Copy Code <span className="code-chip">{COUPON_CODE}</span> Up to ₹1K Off
+          </button>
+        </div>
+      </header>
+    </>
+  );
+}
+
+export function SubpageNavbar({ activePath }: { activePath: string }) {
+  const [open, setOpen] = useState(false);
+
+  const links = [
+    { href: "/", label: "MathonGo Coupons" },
+    { href: "/coupon", label: "Batch Checkout" },
+    { href: "/jee-main-rank-predictor", label: "Rank Predictor" },
+    {
+      href: "/allen-vs-motion-vs-mathongo-test-series",
+      label: "Allen vs MathonGo",
+    },
+    { href: "/quizrr-pass-review-2027", label: "Quizrr Pass Review" },
+    {
+      href: "/mathongo-99-percentile-refund-scholarship",
+      label: "99%ile Refund",
+    },
+    {
+      href: "/when-to-buy-mathongo-test-series-diwali-sale",
+      label: "Sale Timing",
+    },
+    { href: "/about", label: "About" },
+  ];
+
+  return (
+    <>
+      <div className="independence-bar">
+        <strong>
+          Independent student coupon &amp; JEE analytics guide — not affiliated
+          with MathonGo Pvt. Ltd. MathonGo &amp; Quizrr are trademarks of their
+          respective owners.
+        </strong>
+      </div>
+      <header className="navbar">
+        <div className="nav-inner">
+          <Link href="/" className="brand">
+            <div className="brand-mark">
+              <img
+                src="/favicon.svg"
+                alt="JEE Codes & Mock Lab Icon"
                 width={36}
                 height={36}
               />

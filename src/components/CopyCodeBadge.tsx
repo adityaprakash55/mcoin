@@ -119,3 +119,74 @@ export function CopyReferralLinkButton({ url }: { url: string }) {
     </button>
   );
 }
+
+export function HeroCouponStrip() {
+  const { copyText } = useToast();
+
+  return (
+    <div
+      style={{
+        display: "flex",
+        flexWrap: "wrap",
+        alignItems: "center",
+        gap: 10,
+        margin: "16px 0 18px",
+        padding: "12px 14px",
+        background: "#ffffff",
+        border: "1.5px solid var(--border-blue)",
+        borderRadius: "var(--r-md)",
+        boxShadow: "var(--shadow-sm)",
+      }}
+    >
+      <div style={{ display: "flex", alignItems: "center", gap: 10, flex: "1 1 200px" }}>
+        <span
+          style={{
+            fontSize: "0.72rem",
+            fontWeight: 800,
+            textTransform: "uppercase",
+            letterSpacing: "0.06em",
+            color: "var(--muted)",
+          }}
+        >
+          Verified Code
+        </span>
+        <span
+          style={{
+            fontFamily: "var(--mono)",
+            fontSize: "1.1rem",
+            fontWeight: 800,
+            color: "var(--primary-600)",
+            background: "var(--primary-50)",
+            padding: "4px 10px",
+            borderRadius: 6,
+            border: "1px dashed var(--primary-300)",
+          }}
+        >
+          {COUPON_CODE}
+        </span>
+      </div>
+      <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
+        <button
+          type="button"
+          className="btn-tab-direct"
+          style={{ width: "auto", padding: "9px 16px", cursor: "pointer" }}
+          onClick={() =>
+            copyText(
+              COUPON_CODE,
+              `MathonGo coupon code ${COUPON_CODE} copied — paste at Quizrr checkout!`
+            )
+          }
+        >
+          Copy {COUPON_CODE}
+        </button>
+        <a
+          href="#mathongo-coupons"
+          className="btn-tab-copy-link"
+          style={{ width: "auto", padding: "9px 14px", textDecoration: "none" }}
+        >
+          See All 4 Discounts ↓
+        </a>
+      </div>
+    </div>
+  );
+}

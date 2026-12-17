@@ -23,7 +23,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${siteUrl}/coupon`,
       lastModified,
       changeFrequency: "daily",
-      priority: 1.0,
+      priority: 0.9,
       images: [
         `${siteUrl}/mathongo-offer.jpg`,
         `${siteUrl}/code.webp`,
@@ -33,19 +33,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${siteUrl}/jee-main-rank-predictor`,
       lastModified,
       changeFrequency: "daily",
-      priority: 0.95,
+      priority: 0.9,
     },
     {
       url: `${siteUrl}/allen-vs-motion-vs-mathongo-test-series`,
       lastModified,
       changeFrequency: "weekly",
-      priority: 0.85,
+      priority: 0.8,
     },
     {
       url: `${siteUrl}/quizrr-pass-review-2027`,
       lastModified,
       changeFrequency: "weekly",
-      priority: 0.85,
+      priority: 0.8,
     },
     {
       url: `${siteUrl}/mathongo-99-percentile-refund-scholarship`,
@@ -63,13 +63,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${siteUrl}/about`,
       lastModified,
       changeFrequency: "monthly",
-      priority: 0.6,
+      priority: 0.5,
     },
     {
       url: `${siteUrl}/editorial-policy`,
       lastModified,
       changeFrequency: "monthly",
-      priority: 0.6,
+      priority: 0.5,
     },
   ];
 }

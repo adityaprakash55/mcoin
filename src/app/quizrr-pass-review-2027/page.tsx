@@ -285,11 +285,12 @@ export default function QuizrrPassReviewPage() {
             To test your shift score or simulate negative marking deductions
             before enrolling, visit our homepage{" "}
             <Link href="/" className="inline-link">
-              MathonGo Coupon Code 2027 ({COUPON_CODE})
+              MathonGo Coupons 2027 ({COUPON_CODE})
             </Link>
-            . To view individual test batches with code pre-applied, browse our{" "}
+            . To view individual test batches with direct checkout links, browse
+            our{" "}
             <Link href="/coupon" className="inline-link">
-              Verified Quizrr Checkout Directory
+              Quizrr Batch Checkout Directory
             </Link>
             .
           </p>

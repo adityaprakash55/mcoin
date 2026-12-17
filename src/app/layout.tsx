@@ -16,10 +16,10 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(getSiteUrl()),
   title: {
-    default: `MathonGo Coupon Code 2027 (${COUPON_CODE}) — MathonGo Coupons & Discount Code`,
+    default: `MathonGo Coupons 2027 (Code ${COUPON_CODE}) — Verified Quizrr Discount Codes`,
     template: "%s",
   },
-  description: `Verified MathonGo coupons & discount code ${COUPON_CODE} for 2027: Get ₹1,000 OFF Quizrr Pass (₹13,999 net), ₹500 OFF JEE Combo & NEET, and ₹200 OFF JEE Main (₹5,800 net).`,
+  description: `Verified MathonGo coupons & discount code ${COUPON_CODE} for 2027: Save ₹1,000 OFF Quizrr Pass (₹13,999 net), ₹500 OFF JEE Combo & NEET, and ₹200 OFF JEE Main (₹5,800 net).`,
   applicationName: SITE_NAME,
   authors: [{ name: SITE_NAME, url: getSiteUrl() }],
   creator: SITE_NAME,

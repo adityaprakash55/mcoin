@@ -1,6 +1,6 @@
 import React from "react";
 import Link from "next/link";
-import { BATCH_PACKAGES, COUPON_CODE } from "@/lib/siteConfig";
+import { BATCH_PACKAGES, COUPON_CODE, SITE_NAME } from "@/lib/siteConfig";
 
 export function SiteFooter({ variant = "home" }: { variant?: "home" | "coupon" }) {
   return (
@@ -10,17 +10,17 @@ export function SiteFooter({ variant = "home" }: { variant?: "home" | "coupon" }
           <div className="footer-brand">
             <img
               src="/favicon.svg"
-              alt="MathonGo Icon"
+              alt="JEE Codes & Mock Lab Icon"
               width={26}
               height={26}
               style={{ borderRadius: 6 }}
             />
-            JEE 2027 Mock Analytics Lab
+            {SITE_NAME}
           </div>
           <div className="footer-desc">
             {variant === "coupon"
-              ? `Independent student peer portal for JEE 2027 aspirants. Not an official MathonGo corporate website. Verified Coupon Code: ${COUPON_CODE} supports free open academic utilities.`
-              : `Independent student analytics & coupon resource — not affiliated with MathonGo Pvt. Ltd. MathonGo & Quizrr are trademarks of their respective owners. • Verified Coupon Code: ${COUPON_CODE}`}
+              ? `Independent student coupon & JEE analytics guide — not affiliated with MathonGo Pvt. Ltd. Verified Coupon Code: ${COUPON_CODE} supports free open academic utilities.`
+              : `Independent student coupon & JEE analytics guide — not affiliated with MathonGo Pvt. Ltd. MathonGo & Quizrr are trademarks of their respective owners. • Verified Coupon Code: ${COUPON_CODE}`}
           </div>
         </div>
 
@@ -46,6 +46,9 @@ export function SiteFooter({ variant = "home" }: { variant?: "home" | "coupon" }
             <h4>Tools</h4>
             <ul>
               <li>
+                <a href="#mathongo-coupons">MathonGo Coupons ({COUPON_CODE})</a>
+              </li>
+              <li>
                 <a href="#percentile">Percentile Predictor</a>
               </li>
               <li>
@@ -60,10 +63,7 @@ export function SiteFooter({ variant = "home" }: { variant?: "home" | "coupon" }
                 <a href="#fee-calculator">Fee Calculator</a>
               </li>
               <li>
-                <a href="#mock-lab">NTA Mock Lab</a>
-              </li>
-              <li>
-                <a href="#cbt-demo">CBT Simulator</a>
+                <a href="#cbt-demo">3-Subject CBT Simulator</a>
               </li>
             </ul>
           </div>
@@ -73,9 +73,10 @@ export function SiteFooter({ variant = "home" }: { variant?: "home" | "coupon" }
           <h4>Guides &amp; Batches</h4>
           <ul>
             <li>
-              <Link href="/coupon">
-                MathonGo Coupon Code ({COUPON_CODE})
-              </Link>
+              <Link href="/">MathonGo Coupons Hub ({COUPON_CODE})</Link>
+            </li>
+            <li>
+              <Link href="/coupon">Quizrr Batch Checkout Directory</Link>
             </li>
             <li>
               <Link href="/jee-main-rank-predictor">
@@ -113,12 +114,12 @@ export function SiteFooter({ variant = "home" }: { variant?: "home" | "coupon" }
       </div>
 
       <div className="footer-bottom">
-        Independent student analytics &amp; coupon resource — not affiliated
-        with MathonGo Pvt. Ltd. MathonGo &amp; Quizrr are trademarks of their
+        Independent student coupon &amp; analytics guide — not affiliated with
+        MathonGo Pvt. Ltd. MathonGo &amp; Quizrr are trademarks of their
         respective owners. &nbsp;·&nbsp; Verified Coupon Code:{" "}
         <strong style={{ color: "#FFFFFF" }}>{COUPON_CODE}</strong> &nbsp;·&nbsp;{" "}
         <Link href="/coupon" style={{ color: "#7AB7FF", fontWeight: 700 }}>
-          View All 4 Test Series Batches &amp; Apply Code ↗
+          Open Batch Checkout Directory ↗
         </Link>
       </div>
     </footer>
