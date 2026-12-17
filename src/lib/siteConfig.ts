@@ -1,6 +1,6 @@
 export const COUPON_CODE = "MG27WFX";
 
-export const SITE_NAME = "MathonGo";
+export const SITE_NAME = "MathonGo Coupons";
 export const SITE_DOMAIN = "mathongo.co.in";
 export const SITE_HOST = "www.mathongo.co.in";
 export const DEFAULT_SITE_URL = "https://www.mathongo.co.in";
