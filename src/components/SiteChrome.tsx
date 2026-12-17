@@ -29,15 +29,7 @@ export function HomeNavbar() {
   const closeNav = () => setOpen(false);
 
   return (
-    <>
-      <div className="independence-bar">
-        <strong>
-          Independent student coupon &amp; JEE analytics guide — not affiliated
-          with MathonGo Pvt. Ltd. MathonGo &amp; Quizrr are trademarks of their
-          respective owners.
-        </strong>
-      </div>
-      <header className="navbar">
+    <header className="navbar">
         <div className="nav-inner">
           <Link href="/" className="brand">
             <div className="brand-mark">
@@ -99,7 +91,6 @@ export function HomeNavbar() {
           </button>
         </div>
       </header>
-    </>
   );
 }
 
@@ -127,15 +118,7 @@ export function SubpageNavbar({ activePath }: { activePath: string }) {
   ];
 
   return (
-    <>
-      <div className="independence-bar">
-        <strong>
-          Independent student coupon &amp; JEE analytics guide — not affiliated
-          with MathonGo Pvt. Ltd. MathonGo &amp; Quizrr are trademarks of their
-          respective owners.
-        </strong>
-      </div>
-      <header className="navbar">
+    <header className="navbar">
         <div className="nav-inner">
           <Link href="/" className="brand">
             <div className="brand-mark">
@@ -186,7 +169,6 @@ export function SubpageNavbar({ activePath }: { activePath: string }) {
           </Link>
         </div>
       </header>
-    </>
   );
 }
 
