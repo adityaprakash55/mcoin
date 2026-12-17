@@ -43,13 +43,13 @@ export function HomeNavbar() {
             <div className="brand-mark">
               <img
                 src="/favicon.svg"
-                alt="JEE Codes & Mock Lab Icon"
+                alt="MathonGo Logo"
                 width={36}
                 height={36}
               />
             </div>
             <span className="brand-label">
-              JEE <span className="brand-accent">CODES</span>
+              Mathon<span className="brand-accent">Go</span>
             </span>
           </Link>
 
@@ -67,8 +67,11 @@ export function HomeNavbar() {
           </button>
 
           <nav className={`nav-links ${open ? "open" : ""}`} id="navLinks">
+            <a href="#mathongo-results" className="nav-link" onClick={closeNav}>
+              Results
+            </a>
             <a href="#mathongo-coupons" className="nav-link" onClick={closeNav}>
-              MathonGo Coupons
+              Coupons
             </a>
             <a href="#percentile" className="nav-link" onClick={closeNav}>
               Percentile Predictor
@@ -81,9 +84,6 @@ export function HomeNavbar() {
             </a>
             <a href="#cbt-demo" className="nav-link" onClick={closeNav}>
               CBT Demo
-            </a>
-            <a href="#guides" className="nav-link" onClick={closeNav}>
-              Guides
             </a>
             <Link href="/coupon" className="nav-link nav-link-dir" onClick={closeNav}>
               Batch Checkout →
@@ -141,13 +141,13 @@ export function SubpageNavbar({ activePath }: { activePath: string }) {
             <div className="brand-mark">
               <img
                 src="/favicon.svg"
-                alt="JEE Codes & Mock Lab Icon"
+                alt="MathonGo Logo"
                 width={36}
                 height={36}
               />
             </div>
             <span className="brand-label">
-              JEE Lab <span className="brand-accent">2027</span>
+              Mathon<span className="brand-accent">Go</span>
             </span>
           </Link>
 

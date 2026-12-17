@@ -241,15 +241,15 @@ export default function HomePage() {
 
                   <div className="hero-stats">
                     <div className="hero-stat">
-                      <span className="hero-stat-num">₹1,000</span>
+                      <span className="hero-stat-num">2,860+</span>
                       <span className="hero-stat-label">
-                        Max Extra Coupon OFF
+                        99+ %ile Scorers (2026)
                       </span>
                     </div>
                     <div className="hero-stat">
                       <span className="hero-stat-num">935+</span>
                       <span className="hero-stat-label">
-                        JEE Main Tests in Quizrr
+                        Tests in Quizrr Suite
                       </span>
                     </div>
                     <div className="hero-stat">
@@ -260,7 +260,7 @@ export default function HomePage() {
                         className="hero-stat-label"
                         style={{ color: "var(--green)" }}
                       >
-                        Verified {SHORT_MONTH_YEAR}
+                        Up to ₹1,000 OFF
                       </span>
                     </div>
                   </div>
@@ -363,7 +363,108 @@ export default function HomePage() {
 
           <div className="divider" />
 
-          {/* SECTION 2: ACTIVE VS RETIRED CODES */}
+          {/* SECTION 2: MATHONGO & QUIZRR RESULTS + PLATFORM ECOSYSTEM */}
+          <section id="mathongo-results" className="section-block">
+            <span className="section-tag">
+              MathonGo &amp; Quizrr Track Record
+            </span>
+            <h2 className="section-h2">
+              MathonGo JEE Main Results &amp; Inside the Quizrr Platform
+            </h2>
+            <p className="section-desc">
+              Founded by Anup Gupta Sir, MathonGo powers the Quizrr CBT
+              platform, the MARKS PYQ app, and nationwide AYJR open mock
+              tests—delivering consistent 99+ and 100 percentile results.
+            </p>
+
+            <div className="bento-grid-4" style={{ marginTop: 22, marginBottom: 24 }}>
+              <div className="bento-card">
+                <div className="bento-icon blue">🏆</div>
+                <div className="bento-title">2,860+ Scored 99+ %ile</div>
+                <p style={{ color: "var(--ink-soft)", fontSize: "0.86rem", lineHeight: 1.6 }}>
+                  Over <strong>2,860+ Quizrr &amp; MathonGo test takers</strong>{" "}
+                  crossed the <strong>99+ percentile</strong> mark in JEE Main
+                  2026, including <strong>100 percentile</strong> (Shreyas
+                  Mishra) and 99.9+ %ile top rankers.
+                </p>
+              </div>
+              <div className="bento-card">
+                <div className="bento-icon emerald">💸</div>
+                <div className="bento-title">100% Fee Refunded</div>
+                <p style={{ color: "var(--ink-soft)", fontSize: "0.86rem", lineHeight: 1.6 }}>
+                  Every student scoring <strong>99.00+ percentile</strong> in
+                  JEE Main Session 1 or 2 receives a full 100% refund of their
+                  net fee—even when enrolled with code{" "}
+                  <strong className="code-pill">{COUPON_CODE}</strong>.
+                </p>
+              </div>
+              <div className="bento-card">
+                <div className="bento-icon amber">📊</div>
+                <div className="bento-title">15-Page AI Analytics</div>
+                <p style={{ color: "var(--ink-soft)", fontSize: "0.86rem", lineHeight: 1.6 }}>
+                  Quizrr pinpoints silly mistakes vs. conceptual gaps, tracks
+                  per-question time wastage, and builds your automated{" "}
+                  <strong>My Mistakes Notebook</strong> after every mock.
+                </p>
+              </div>
+              <div className="bento-card">
+                <div className="bento-icon blue">📘</div>
+                <div className="bento-title">Revision Kit &amp; MARKS</div>
+                <p style={{ color: "var(--ink-soft)", fontSize: "0.86rem", lineHeight: 1.6 }}>
+                  Includes Formula Revision Sheets, Physics Graphs, Organic
+                  Reaction Mechanisms &amp; NCERT Chemistry Tables alongside
+                  free <strong>AYJR</strong> &amp; <strong>MARKS App</strong>{" "}
+                  PYQs.
+                </p>
+              </div>
+            </div>
+
+            <div className="table-wrap">
+              <table className="comp-table">
+                <thead>
+                  <tr>
+                    <th>MathonGo / Quizrr Highlight</th>
+                    <th>2026–2027 Verified Metric</th>
+                    <th>Student Benefit</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td className="metric">JEE Main 99+ Percentile Achievers</td>
+                    <td className="featured" style={{ color: "var(--green)", fontWeight: 800 }}>
+                      2,860+ Students (incl. 100 %ile &amp; 99.9+ %ile)
+                    </td>
+                    <td>Benchmarked against 54,000+ serious JEE aspirants</td>
+                  </tr>
+                  <tr>
+                    <td className="metric">Quizrr Test Library (JEE Main)</td>
+                    <td className="featured">
+                      935+ Tests (30 QFTs + 471 Chapter + 127 PYQ Shifts)
+                    </td>
+                    <td>1:1 NTA TCS iON CBT interface &amp; shift normalization</td>
+                  </tr>
+                  <tr>
+                    <td className="metric">Quizrr Pass Coverage</td>
+                    <td className="featured">
+                      2,500+ Tests across 13 Engineering Exams
+                    </td>
+                    <td>Covers JEE Main, Adv, BITSAT, UGEE, VITEEE, MET &amp; WBJEE</td>
+                  </tr>
+                  <tr>
+                    <td className="metric">Revision &amp; Error Diagnostics</td>
+                    <td className="featured">
+                      15-Page Report + My Mistakes + Formula Booklets
+                    </td>
+                    <td>Targets +25–40 mark improvement by eliminating negative guesses</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <div className="divider" />
+
+          {/* SECTION 3: ACTIVE VS RETIRED CODES */}
           <section id="coupon-status" className="fan-out-section">
             <span className="section-tag">Code Audit Ledger</span>
             <h2 className="section-h2">

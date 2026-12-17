@@ -4,6 +4,7 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 import "./globals.css";
 import { ToastProvider } from "@/components/ToastProvider";
 import { ScrollProgressBar } from "@/components/SiteChrome";
+import { StudentSavingsFeed } from "@/components/StudentSavingsFeed";
 import { COUPON_CODE, getSiteUrl, SITE_NAME } from "@/lib/siteConfig";
 
 export const viewport: Viewport = {
@@ -97,6 +98,7 @@ export default function RootLayout({
         <ToastProvider>
           <ScrollProgressBar />
           {children}
+          <StudentSavingsFeed />
         </ToastProvider>
         <Analytics />
         <SpeedInsights />

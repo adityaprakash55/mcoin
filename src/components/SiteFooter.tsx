@@ -10,7 +10,7 @@ export function SiteFooter({ variant = "home" }: { variant?: "home" | "coupon" }
           <div className="footer-brand">
             <img
               src="/favicon.svg"
-              alt="JEE Codes & Mock Lab Icon"
+              alt="MathonGo Logo"
               width={26}
               height={26}
               style={{ borderRadius: 6 }}
