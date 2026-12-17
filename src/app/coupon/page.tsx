@@ -123,6 +123,27 @@ export default function CouponDirectoryPage() {
 
       <div className="hero-surface" style={{ paddingBottom: 32 }}>
         <div className="container">
+          <div className="banner-img-wrap">
+            <a href="#test-series-tabs" title={`MathonGo Coupons 2027 — Code ${COUPON_CODE}`}>
+              <picture>
+                <source
+                  media="(max-width: 640px)"
+                  srcSet="/code-mobile.webp"
+                  type="image/webp"
+                />
+                <source srcSet="/code.webp" type="image/webp" />
+                <img
+                  src="/code.png"
+                  alt={`MathonGo Coupons 2027 — Verified Quizrr Discount Code ${COUPON_CODE}`}
+                  className="promo-banner-img"
+                  width={1400}
+                  height={468}
+                  fetchPriority="high"
+                  decoding="async"
+                />
+              </picture>
+            </a>
+          </div>
           <section className="coupon-top-hero">
             <div className="breadcrumb" style={{ marginBottom: 10 }}>
               <Link href="/">MathonGo Coupons</Link> &rsaquo;{" "}

@@ -7,6 +7,15 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   trailingSlash: false,
   compress: true,
+  async redirects() {
+    return [
+      {
+        source: "/coupons",
+        destination: "/coupon",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {

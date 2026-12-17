@@ -2830,3 +2830,124 @@ footer.site-footer {
     min-width: 100%;
   }
 }
+
+/* ── MathonGo.com Faithful Homepage Layout ── */
+.mg-hero-wrap {
+  text-align: center;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 28px 0 18px;
+}
+
+.mg-hero-title {
+  font-size: clamp(2.1rem, 4.6vw, 3.35rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.12;
+  color: var(--ink);
+  margin: 14px 0 18px;
+}
+
+.mg-hero-sub {
+  font-size: clamp(1rem, 1.8vw, 1.15rem);
+  color: var(--ink-soft);
+  max-width: 680px;
+  margin: 0 auto 26px;
+  line-height: 1.6;
+}
+
+.mg-hero-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.mg-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 26px;
+  border-radius: var(--r-sm);
+  background: var(--primary-500);
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 0.96rem;
+  text-decoration: none;
+  box-shadow: 0 6px 18px rgba(0, 117, 255, 0.25);
+  transition: var(--t);
+}
+
+.mg-btn-primary:hover {
+  background: var(--primary-600);
+  transform: translateY(-2px);
+}
+
+.mg-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 24px;
+  border-radius: var(--r-sm);
+  background: #ffffff;
+  color: var(--ink);
+  border: 1.5px solid var(--border-strong);
+  font-weight: 700;
+  font-size: 0.96rem;
+  text-decoration: none;
+  transition: var(--t);
+}
+
+.mg-btn-secondary:hover {
+  border-color: var(--primary-500);
+  color: var(--primary-600);
+  transform: translateY(-2px);
+}
+
+.mg-proof-banner {
+  background: linear-gradient(135deg, #091829 0%, #00316b 65%, #0054b8 100%);
+  color: #ffffff;
+  border-radius: var(--r-lg);
+  padding: 36px 28px;
+  text-align: center;
+  box-shadow: var(--shadow-lg);
+}
+
+.mg-proof-count {
+  font-family: var(--mono);
+  font-size: clamp(2.2rem, 4.5vw, 3.2rem);
+  font-weight: 800;
+  color: var(--yellow);
+}
+
+.mg-series-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+  margin-top: 22px;
+}
+
+.mg-series-card {
+  background: #ffffff;
+  border: 1.5px solid var(--border);
+  border-radius: var(--r-md);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  box-shadow: var(--shadow-sm);
+  transition: var(--t);
+}
+
+.mg-series-card:hover {
+  border-color: var(--primary-400);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-3px);
+}
+
+.mg-series-card.featured {
+  border-color: var(--primary-500);
+  background: linear-gradient(180deg, #ffffff 0%, #f5f9ff 100%);
+}

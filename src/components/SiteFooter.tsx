@@ -43,13 +43,19 @@ export function SiteFooter({ variant = "home" }: { variant?: "home" | "coupon" }
           </div>
         ) : (
           <div className="footer-col">
-            <h4>Tools</h4>
+            <h4>Platforms &amp; Programs</h4>
             <ul>
               <li>
-                <a href="#mathongo-coupons">MathonGo Coupons ({COUPON_CODE})</a>
+                <a href="#test-series">Quizrr Test Series</a>
               </li>
               <li>
-                <a href="#percentile">Percentile Predictor</a>
+                <a href="#courses">Crash Courses</a>
+              </li>
+              <li>
+                <a href="#results">2,868 99%ilers Results</a>
+              </li>
+              <li>
+                <a href="#pyq-books">Free PYQs &amp; MARKS App</a>
               </li>
               <li>
                 <Link href="/jee-main-rank-predictor">
@@ -57,13 +63,7 @@ export function SiteFooter({ variant = "home" }: { variant?: "home" | "coupon" }
                 </Link>
               </li>
               <li>
-                <a href="#negative-marking">Negative Marking Simulator</a>
-              </li>
-              <li>
-                <a href="#fee-calculator">Fee Calculator</a>
-              </li>
-              <li>
-                <a href="#cbt-demo">3-Subject CBT Simulator</a>
+                <Link href="/coupon">MathonGo Coupons ({COUPON_CODE})</Link>
               </li>
             </ul>
           </div>

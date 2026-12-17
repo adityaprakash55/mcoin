@@ -62,6 +62,22 @@ function TestSeriesDropdown({ onNavigate }: { onNavigate: () => void }) {
           </a>
         ))}
         <a
+          href={REFERRAL_LINKS.jeeCombo}
+          target="_blank"
+          rel="noopener noreferrer sponsored"
+          className="nav-dropdown-item"
+          onClick={() => {
+            setDropdownOpen(false);
+            onNavigate();
+          }}
+        >
+          <span>
+            <span className="nav-dropdown-title">JEE Advanced 2027</span>
+            <span className="nav-dropdown-sub">Paper 1 &amp; 2 Mocks</span>
+          </span>
+          <span className="nav-dropdown-badge">₹500 OFF</span>
+        </a>
+        <a
           href={REFERRAL_LINKS.quizrrPass}
           target="_blank"
           rel="noopener noreferrer sponsored"
@@ -73,7 +89,7 @@ function TestSeriesDropdown({ onNavigate }: { onNavigate: () => void }) {
         >
           <span>
             <span className="nav-dropdown-title">
-              BITSAT / UGEE / WBJEE / MHT-CET
+              BITSAT / MHT CET / UGEE / WBJEE
             </span>
             <span className="nav-dropdown-sub">
               Included in Quizrr Pass (13 Exams)
@@ -135,11 +151,14 @@ export function HomeNavbar() {
 
           <nav className={`nav-links ${open ? "open" : ""}`} id="navLinks">
             <TestSeriesDropdown onNavigate={closeNav} />
+            <a href="#courses" className="nav-link" onClick={closeNav}>
+              Courses
+            </a>
             <a href="#results" className="nav-link" onClick={closeNav}>
               Results
             </a>
-            <a href="#ecosystem" className="nav-link" onClick={closeNav}>
-              Quizrr Features
+            <a href="#pyq-books" className="nav-link" onClick={closeNav}>
+              Free Resources
             </a>
             <Link
               href="/jee-main-rank-predictor"
@@ -148,9 +167,6 @@ export function HomeNavbar() {
             >
               Rank Predictor
             </Link>
-            <a href="#cbt-demo" className="nav-link" onClick={closeNav}>
-              CBT Demo
-            </a>
             <Link
               href="/coupon"
               className="nav-link nav-link-dir"
