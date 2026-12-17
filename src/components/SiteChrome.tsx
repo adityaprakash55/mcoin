@@ -2,7 +2,7 @@
 
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
-import { COUPON_CODE } from "@/lib/siteConfig";
+import { BATCH_PACKAGES, COUPON_CODE, REFERRAL_LINKS } from "@/lib/siteConfig";
 import { useToast } from "./ToastProvider";
 
 export function ScrollProgressBar() {
@@ -22,6 +22,70 @@ export function ScrollProgressBar() {
   return <div id="scroll-bar" style={{ width: `${width}%` }} />;
 }
 
+function TestSeriesDropdown({ onNavigate }: { onNavigate: () => void }) {
+  const [dropdownOpen, setDropdownOpen] = useState(false);
+
+  return (
+    <div
+      className="nav-dropdown-wrap"
+      onMouseLeave={() => setDropdownOpen(false)}
+    >
+      <button
+        type="button"
+        className="nav-link nav-dropdown-trigger"
+        aria-expanded={dropdownOpen}
+        onClick={() => setDropdownOpen((prev) => !prev)}
+      >
+        Test Series <span aria-hidden="true">▾</span>
+      </button>
+
+      <div className={`nav-dropdown-menu ${dropdownOpen ? "open" : ""}`}>
+        {BATCH_PACKAGES.map((pkg) => (
+          <a
+            key={pkg.key}
+            href={pkg.referralLink}
+            target="_blank"
+            rel="noopener noreferrer sponsored"
+            className="nav-dropdown-item"
+            onClick={() => {
+              setDropdownOpen(false);
+              onNavigate();
+            }}
+          >
+            <span>
+              <span className="nav-dropdown-title">{pkg.shortLabel}</span>
+              <span className="nav-dropdown-sub">
+                {pkg.testCountLabel} · Net {pkg.net}
+              </span>
+            </span>
+            <span className="nav-dropdown-badge">{pkg.discountPill}</span>
+          </a>
+        ))}
+        <a
+          href={REFERRAL_LINKS.quizrrPass}
+          target="_blank"
+          rel="noopener noreferrer sponsored"
+          className="nav-dropdown-item"
+          onClick={() => {
+            setDropdownOpen(false);
+            onNavigate();
+          }}
+        >
+          <span>
+            <span className="nav-dropdown-title">
+              BITSAT / UGEE / WBJEE / MHT-CET
+            </span>
+            <span className="nav-dropdown-sub">
+              Included in Quizrr Pass (13 Exams)
+            </span>
+          </span>
+          <span className="nav-dropdown-badge">₹1,000 OFF</span>
+        </a>
+      </div>
+    </div>
+  );
+}
+
 export function HomeNavbar() {
   const [open, setOpen] = useState(false);
   const { copyText } = useToast();
@@ -29,7 +93,18 @@ export function HomeNavbar() {
   const closeNav = () => setOpen(false);
 
   return (
-    <header className="navbar">
+    <>
+      <div className="hello-bar">
+        <Link href="/coupon">
+          <span>
+            Quizrr 2027 Test Series Offer Live: Apply Coupon{" "}
+            <span className="hello-bar-pill">{COUPON_CODE}</span> for up to
+            ₹1,000 Extra OFF &amp; 99%ile 100% Fee Refund &rarr;
+          </span>
+        </Link>
+      </div>
+
+      <header className="navbar">
         <div className="nav-inner">
           <Link href="/" className="brand">
             <div className="brand-mark">
@@ -59,26 +134,29 @@ export function HomeNavbar() {
           </button>
 
           <nav className={`nav-links ${open ? "open" : ""}`} id="navLinks">
-            <a href="#mathongo-results" className="nav-link" onClick={closeNav}>
+            <TestSeriesDropdown onNavigate={closeNav} />
+            <a href="#results" className="nav-link" onClick={closeNav}>
               Results
             </a>
-            <a href="#mathongo-coupons" className="nav-link" onClick={closeNav}>
-              Coupons
+            <a href="#ecosystem" className="nav-link" onClick={closeNav}>
+              Quizrr Features
             </a>
-            <a href="#percentile" className="nav-link" onClick={closeNav}>
-              Percentile Predictor
-            </a>
-            <Link href="/jee-main-rank-predictor" className="nav-link" onClick={closeNav}>
+            <Link
+              href="/jee-main-rank-predictor"
+              className="nav-link"
+              onClick={closeNav}
+            >
               Rank Predictor
             </Link>
-            <a href="#fee-calculator" className="nav-link" onClick={closeNav}>
-              Fee Calculator
-            </a>
             <a href="#cbt-demo" className="nav-link" onClick={closeNav}>
               CBT Demo
             </a>
-            <Link href="/coupon" className="nav-link nav-link-dir" onClick={closeNav}>
-              Batch Checkout →
+            <Link
+              href="/coupon"
+              className="nav-link nav-link-dir"
+              onClick={closeNav}
+            >
+              MathonGo Coupons →
             </Link>
           </nav>
 
@@ -87,10 +165,11 @@ export function HomeNavbar() {
             className="nav-cta"
             onClick={() => copyText(COUPON_CODE)}
           >
-            Copy Code <span className="code-chip">{COUPON_CODE}</span> Up to ₹1K Off
+            Code <span className="code-chip">{COUPON_CODE}</span> Up to ₹1K Off
           </button>
         </div>
       </header>
+    </>
   );
 }
 
@@ -98,8 +177,8 @@ export function SubpageNavbar({ activePath }: { activePath: string }) {
   const [open, setOpen] = useState(false);
 
   const links = [
-    { href: "/", label: "MathonGo Coupons" },
-    { href: "/coupon", label: "Batch Checkout" },
+    { href: "/", label: "MathonGo Home" },
+    { href: "/coupon", label: "MathonGo Coupons" },
     { href: "/jee-main-rank-predictor", label: "Rank Predictor" },
     {
       href: "/allen-vs-motion-vs-mathongo-test-series",
@@ -114,11 +193,21 @@ export function SubpageNavbar({ activePath }: { activePath: string }) {
       href: "/when-to-buy-mathongo-test-series-diwali-sale",
       label: "Sale Timing",
     },
-    { href: "/about", label: "About" },
   ];
 
   return (
-    <header className="navbar">
+    <>
+      <div className="hello-bar">
+        <Link href="/coupon">
+          <span>
+            Verified Quizrr 2027 Coupon{" "}
+            <span className="hello-bar-pill">{COUPON_CODE}</span> — Up to ₹1,000
+            Extra OFF on JEE, BITSAT &amp; NEET &rarr;
+          </span>
+        </Link>
+      </div>
+
+      <header className="navbar">
         <div className="nav-inner">
           <Link href="/" className="brand">
             <div className="brand-mark">
@@ -147,6 +236,7 @@ export function SubpageNavbar({ activePath }: { activePath: string }) {
           </button>
 
           <nav className={`nav-links ${open ? "open" : ""}`}>
+            <TestSeriesDropdown onNavigate={() => setOpen(false)} />
             {links.map((item) => (
               <Link
                 key={item.href}
@@ -154,7 +244,11 @@ export function SubpageNavbar({ activePath }: { activePath: string }) {
                 className="nav-link"
                 style={
                   activePath === item.href
-                    ? { color: "var(--primary-600)", fontWeight: 800, background: "var(--primary-50)" }
+                    ? {
+                        color: "var(--primary-600)",
+                        fontWeight: 800,
+                        background: "var(--primary-50)",
+                      }
                     : undefined
                 }
                 onClick={() => setOpen(false)}
@@ -165,16 +259,17 @@ export function SubpageNavbar({ activePath }: { activePath: string }) {
           </nav>
 
           <Link href="/coupon" className="nav-cta">
-            Coupon Code <span className="code-chip">{COUPON_CODE}</span> Up to ₹1K Off
+            MathonGo Coupons <span className="code-chip">{COUPON_CODE}</span>
           </Link>
         </div>
       </header>
+    </>
   );
 }
 
 export function MobileFloatingDock({
   ctaHref = "/coupon",
-  ctaLabel = "Choose Batch ↗",
+  ctaLabel = "MathonGo Coupons ↗",
 }: {
   ctaHref?: string;
   ctaLabel?: string;
