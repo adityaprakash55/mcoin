@@ -22,6 +22,13 @@ export function ScrollProgressBar() {
   return <div id="scroll-bar" style={{ width: `${width}%` }} />;
 }
 
+const DROPDOWN_ICONS: Record<string, string> = {
+  "jee-main": "https://cdn.mathongo.com/homepage/assets/img/exams/jee_main.webp",
+  "jee-combo": "https://cdn.mathongo.com/homepage/assets/img/exams/jee_advanced.webp",
+  "quizrr-pass": "https://cdn.mathongo.com/homepage/assets/img/exams/bitsat.webp",
+  neet: "https://cdn.mathongo.com/homepage/assets/img/exams/neet.webp",
+};
+
 function TestSeriesDropdown({ onNavigate }: { onNavigate: () => void }) {
   const [dropdownOpen, setDropdownOpen] = useState(false);
 
@@ -52,10 +59,19 @@ function TestSeriesDropdown({ onNavigate }: { onNavigate: () => void }) {
               onNavigate();
             }}
           >
-            <span>
-              <span className="nav-dropdown-title">{pkg.shortLabel}</span>
-              <span className="nav-dropdown-sub">
-                {pkg.testCountLabel} · Net {pkg.net}
+            <span style={{ display: "flex", alignItems: "center", gap: 10 }}>
+              <img
+                src={DROPDOWN_ICONS[pkg.key] || DROPDOWN_ICONS["jee-main"]}
+                alt={pkg.shortLabel}
+                width={28}
+                height={28}
+                style={{ borderRadius: 6, objectFit: "contain" }}
+              />
+              <span>
+                <span className="nav-dropdown-title">{pkg.shortLabel}</span>
+                <span className="nav-dropdown-sub">
+                  {pkg.testCountLabel} · Net {pkg.net}
+                </span>
               </span>
             </span>
             <span className="nav-dropdown-badge">{pkg.discountPill}</span>
@@ -122,18 +138,14 @@ export function HomeNavbar() {
 
       <header className="navbar">
         <div className="nav-inner">
-          <Link href="/" className="brand">
-            <div className="brand-mark">
-              <img
-                src="/favicon.svg"
-                alt="MathonGo Logo"
-                width={36}
-                height={36}
-              />
-            </div>
-            <span className="brand-label">
-              Mathon<span className="brand-accent">Go</span>
-            </span>
+          <Link href="/" className="brand" aria-label="MathonGo home">
+            <img
+              src="https://cdn.mathongo.com/homepage/assets/img/brand/logo.svg"
+              alt="MathonGo"
+              width={148}
+              height={36}
+              style={{ height: 34, width: "auto" }}
+            />
           </Link>
 
           <button
@@ -225,18 +237,14 @@ export function SubpageNavbar({ activePath }: { activePath: string }) {
 
       <header className="navbar">
         <div className="nav-inner">
-          <Link href="/" className="brand">
-            <div className="brand-mark">
-              <img
-                src="/favicon.svg"
-                alt="MathonGo Logo"
-                width={36}
-                height={36}
-              />
-            </div>
-            <span className="brand-label">
-              Mathon<span className="brand-accent">Go</span>
-            </span>
+          <Link href="/" className="brand" aria-label="MathonGo home">
+            <img
+              src="https://cdn.mathongo.com/homepage/assets/img/brand/logo.svg"
+              alt="MathonGo"
+              width={148}
+              height={36}
+              style={{ height: 34, width: "auto" }}
+            />
           </Link>
 
           <button
