@@ -24,8 +24,10 @@ export function ScrollProgressBar() {
 
 const DROPDOWN_ICONS: Record<string, string> = {
   "jee-main": "https://cdn.mathongo.com/homepage/assets/img/exams/jee_main.webp",
-  "jee-combo": "https://cdn.mathongo.com/homepage/assets/img/exams/jee_advanced.webp",
-  "quizrr-pass": "https://cdn.mathongo.com/homepage/assets/img/exams/bitsat.webp",
+  "jee-combo":
+    "https://cdn.mathongo.com/homepage/assets/img/exams/jee_advanced.webp",
+  "quizrr-pass":
+    "https://cdn.mathongo.com/homepage/assets/img/exams/bitsat.webp",
   neet: "https://cdn.mathongo.com/homepage/assets/img/exams/neet.webp",
 };
 
@@ -87,9 +89,18 @@ function TestSeriesDropdown({ onNavigate }: { onNavigate: () => void }) {
             onNavigate();
           }}
         >
-          <span>
-            <span className="nav-dropdown-title">JEE Advanced 2027</span>
-            <span className="nav-dropdown-sub">Paper 1 &amp; 2 Mocks</span>
+          <span style={{ display: "flex", alignItems: "center", gap: 10 }}>
+            <img
+              src={DROPDOWN_ICONS["jee-combo"]}
+              alt="JEE Advanced 2027"
+              width={28}
+              height={28}
+              style={{ borderRadius: 6, objectFit: "contain" }}
+            />
+            <span>
+              <span className="nav-dropdown-title">JEE Advanced 2027</span>
+              <span className="nav-dropdown-sub">Paper 1 &amp; 2 Mocks</span>
+            </span>
           </span>
           <span className="nav-dropdown-badge">₹500 OFF</span>
         </a>
@@ -103,12 +114,21 @@ function TestSeriesDropdown({ onNavigate }: { onNavigate: () => void }) {
             onNavigate();
           }}
         >
-          <span>
-            <span className="nav-dropdown-title">
-              BITSAT / MHT CET / UGEE / WBJEE
-            </span>
-            <span className="nav-dropdown-sub">
-              Included in Quizrr Pass (13 Exams)
+          <span style={{ display: "flex", alignItems: "center", gap: 10 }}>
+            <img
+              src={DROPDOWN_ICONS["quizrr-pass"]}
+              alt="BITSAT / MHT CET / UGEE"
+              width={28}
+              height={28}
+              style={{ borderRadius: 6, objectFit: "contain" }}
+            />
+            <span>
+              <span className="nav-dropdown-title">
+                BITSAT / MHT CET / UGEE / WBJEE
+              </span>
+              <span className="nav-dropdown-sub">
+                Included in Quizrr Pass (13 Exams)
+              </span>
             </span>
           </span>
           <span className="nav-dropdown-badge">₹1,000 OFF</span>
@@ -118,11 +138,17 @@ function TestSeriesDropdown({ onNavigate }: { onNavigate: () => void }) {
   );
 }
 
-export function HomeNavbar() {
+function UnifiedNavbar({ activePath }: { activePath: string }) {
   const [open, setOpen] = useState(false);
   const { copyText } = useToast();
-
+  const isHome = activePath === "/";
   const closeNav = () => setOpen(false);
+
+  const activeStyle = {
+    color: "var(--primary-600)",
+    fontWeight: 800,
+    background: "var(--primary-50)",
+  };
 
   return (
     <>
@@ -139,13 +165,17 @@ export function HomeNavbar() {
       <header className="navbar">
         <div className="nav-inner">
           <Link href="/" className="brand" aria-label="MathonGo home">
-            <img
-              src="https://cdn.mathongo.com/homepage/assets/img/brand/logo.svg"
-              alt="MathonGo"
-              width={148}
-              height={36}
-              style={{ height: 34, width: "auto" }}
-            />
+            <div className="brand-mark">
+              <img
+                src="/favicon.svg"
+                alt="MathonGo Logo"
+                width={36}
+                height={36}
+              />
+            </div>
+            <span className="brand-label">
+              Mathon<span className="brand-accent">Go</span>
+            </span>
           </Link>
 
           <button
@@ -163,18 +193,35 @@ export function HomeNavbar() {
 
           <nav className={`nav-links ${open ? "open" : ""}`} id="navLinks">
             <TestSeriesDropdown onNavigate={closeNav} />
-            <a href="#courses" className="nav-link" onClick={closeNav}>
+            <Link
+              href={isHome ? "#courses" : "/#courses"}
+              className="nav-link"
+              onClick={closeNav}
+            >
               Courses
-            </a>
-            <a href="#results" className="nav-link" onClick={closeNav}>
+            </Link>
+            <Link
+              href={isHome ? "#results" : "/#results"}
+              className="nav-link"
+              onClick={closeNav}
+            >
               Results
-            </a>
-            <a href="#pyq-books" className="nav-link" onClick={closeNav}>
+            </Link>
+            <Link
+              href={isHome ? "#pyq-books" : "/#pyq-books"}
+              className="nav-link"
+              onClick={closeNav}
+            >
               Free Resources
-            </a>
+            </Link>
             <Link
               href="/jee-main-rank-predictor"
               className="nav-link"
+              style={
+                activePath === "/jee-main-rank-predictor"
+                  ? activeStyle
+                  : undefined
+              }
               onClick={closeNav}
             >
               Rank Predictor
@@ -182,6 +229,7 @@ export function HomeNavbar() {
             <Link
               href="/coupon"
               className="nav-link nav-link-dir"
+              style={activePath === "/coupon" ? activeStyle : undefined}
               onClick={closeNav}
             >
               MathonGo Coupons →
@@ -201,94 +249,12 @@ export function HomeNavbar() {
   );
 }
 
+export function HomeNavbar() {
+  return <UnifiedNavbar activePath="/" />;
+}
+
 export function SubpageNavbar({ activePath }: { activePath: string }) {
-  const [open, setOpen] = useState(false);
-
-  const links = [
-    { href: "/", label: "MathonGo Home" },
-    { href: "/coupon", label: "MathonGo Coupons" },
-    { href: "/jee-main-rank-predictor", label: "Rank Predictor" },
-    {
-      href: "/allen-vs-motion-vs-mathongo-test-series",
-      label: "Allen vs MathonGo",
-    },
-    { href: "/quizrr-pass-review-2027", label: "Quizrr Pass Review" },
-    {
-      href: "/mathongo-99-percentile-refund-scholarship",
-      label: "99%ile Refund",
-    },
-    {
-      href: "/when-to-buy-mathongo-test-series-diwali-sale",
-      label: "Sale Timing",
-    },
-  ];
-
-  return (
-    <>
-      <div className="hello-bar">
-        <Link href="/coupon">
-          <span>
-            Verified Quizrr 2027 Coupon{" "}
-            <span className="hello-bar-pill">{COUPON_CODE}</span> — Up to ₹1,000
-            Extra OFF on JEE, BITSAT &amp; NEET &rarr;
-          </span>
-        </Link>
-      </div>
-
-      <header className="navbar">
-        <div className="nav-inner">
-          <Link href="/" className="brand" aria-label="MathonGo home">
-            <img
-              src="https://cdn.mathongo.com/homepage/assets/img/brand/logo.svg"
-              alt="MathonGo"
-              width={148}
-              height={36}
-              style={{ height: 34, width: "auto" }}
-            />
-          </Link>
-
-          <button
-            type="button"
-            className="nav-toggle"
-            aria-label="Toggle Navigation Menu"
-            aria-expanded={open}
-            onClick={() => setOpen((prev) => !prev)}
-          >
-            <span />
-            <span />
-            <span />
-          </button>
-
-          <nav className={`nav-links ${open ? "open" : ""}`}>
-            <TestSeriesDropdown onNavigate={() => setOpen(false)} />
-            {links.map((item) => (
-              <Link
-                key={item.href}
-                href={item.href}
-                className="nav-link"
-                style={
-                  activePath === item.href
-                    ? {
-                        color: "var(--primary-600)",
-                        fontWeight: 800,
-                        background: "var(--primary-50)",
-                      }
-                    : undefined
-                }
-                onClick={() => setOpen(false)}
-              >
-                {item.label}
-              </Link>
-            ))}
-          </nav>
-
-          <Link href="/coupon" className="nav-cta">
-            MathonGo Coupons <span className="code-chip">{COUPON_CODE}</span>
-          </Link>
-        </div>
-      </header>
-    </>
-  );
+  return <UnifiedNavbar activePath={activePath} />;
 }
 
 export function MobileFloatingDock({
