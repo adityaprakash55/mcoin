@@ -27,13 +27,12 @@ import {
 export const revalidate = 3600;
 
 const SITE_URL = getSiteUrl();
-const CDN = "https://cdn.mathongo.com/homepage/assets/img/exams";
 
-const BATCH_ICONS: Record<string, string> = {
-  "jee-main": `${CDN}/jee_main.webp`,
-  "jee-combo": `${CDN}/jee_advanced.webp`,
-  "quizrr-pass": `${CDN}/bitsat.webp`,
-  neet: `${CDN}/neet.webp`,
+const BATCH_ICON_STYLES: Record<string, { code: string; bg: string; fg: string }> = {
+  "jee-main": { code: "JM", bg: "#EBF4FF", fg: "#0065DB" },
+  "jee-combo": { code: "JA", bg: "#EEFBF4", fg: "#16A36A" },
+  "quizrr-pass": { code: "13X", bg: "#FFF9EB", fg: "#92400E" },
+  neet: { code: "NT", bg: "#FFF1F4", fg: "#F3164E" },
 };
 
 export const metadata: Metadata = {
@@ -203,6 +202,7 @@ export default function CouponDirectoryPage() {
                 {BATCH_PACKAGES.map((pkg) => (
                   <div
                     key={pkg.key}
+                    id={pkg.key}
                     className={`ts-tab-card ${pkg.featured ? "featured" : ""}`}
                   >
                     <div>
@@ -214,18 +214,23 @@ export default function CouponDirectoryPage() {
                           marginBottom: 10,
                         }}
                       >
-                        <img
-                          src={BATCH_ICONS[pkg.key] || BATCH_ICONS["jee-main"]}
-                          alt={pkg.shortLabel}
-                          width={42}
-                          height={42}
+                        <span
                           style={{
-                            borderRadius: 8,
-                            objectFit: "contain",
-                            background: "var(--bg-soft)",
-                            padding: 3,
+                            width: 42,
+                            height: 42,
+                            borderRadius: 10,
+                            background: (BATCH_ICON_STYLES[pkg.key] || BATCH_ICON_STYLES["jee-main"]).bg,
+                            color: (BATCH_ICON_STYLES[pkg.key] || BATCH_ICON_STYLES["jee-main"]).fg,
+                            display: "inline-flex",
+                            alignItems: "center",
+                            justifyContent: "center",
+                            fontFamily: "var(--mono)",
+                            fontSize: "0.85rem",
+                            fontWeight: 800,
                           }}
-                        />
+                        >
+                          {(BATCH_ICON_STYLES[pkg.key] || BATCH_ICON_STYLES["jee-main"]).code}
+                        </span>
                         <span className={`ts-badge ${pkg.badgeClass}`}>
                           {pkg.badge}
                         </span>

@@ -22,14 +22,36 @@ export function ScrollProgressBar() {
   return <div id="scroll-bar" style={{ width: `${width}%` }} />;
 }
 
-const DROPDOWN_ICONS: Record<string, string> = {
-  "jee-main": "https://cdn.mathongo.com/homepage/assets/img/exams/jee_main.webp",
-  "jee-combo":
-    "https://cdn.mathongo.com/homepage/assets/img/exams/jee_advanced.webp",
-  "quizrr-pass":
-    "https://cdn.mathongo.com/homepage/assets/img/exams/bitsat.webp",
-  neet: "https://cdn.mathongo.com/homepage/assets/img/exams/neet.webp",
+const DROPDOWN_BADGES: Record<string, { label: string; bg: string; fg: string }> = {
+  "jee-main": { label: "JM", bg: "#EBF4FF", fg: "#0065DB" },
+  "jee-combo": { label: "JA", bg: "#EEFBF4", fg: "#16A36A" },
+  "quizrr-pass": { label: "13", bg: "#FFF9EB", fg: "#92400E" },
+  neet: { label: "NT", bg: "#FFF1F4", fg: "#F3164E" },
 };
+
+function DropdownBadge({ badgeKey }: { badgeKey: string }) {
+  const b = DROPDOWN_BADGES[badgeKey] || DROPDOWN_BADGES["jee-main"];
+  return (
+    <span
+      style={{
+        width: 28,
+        height: 28,
+        borderRadius: 7,
+        background: b.bg,
+        color: b.fg,
+        display: "inline-flex",
+        alignItems: "center",
+        justifyContent: "center",
+        fontFamily: "var(--mono)",
+        fontSize: "0.72rem",
+        fontWeight: 800,
+        flexShrink: 0,
+      }}
+    >
+      {b.label}
+    </span>
+  );
+}
 
 function TestSeriesDropdown({ onNavigate }: { onNavigate: () => void }) {
   const [dropdownOpen, setDropdownOpen] = useState(false);
@@ -62,13 +84,7 @@ function TestSeriesDropdown({ onNavigate }: { onNavigate: () => void }) {
             }}
           >
             <span style={{ display: "flex", alignItems: "center", gap: 10 }}>
-              <img
-                src={DROPDOWN_ICONS[pkg.key] || DROPDOWN_ICONS["jee-main"]}
-                alt={pkg.shortLabel}
-                width={28}
-                height={28}
-                style={{ borderRadius: 6, objectFit: "contain" }}
-              />
+              <DropdownBadge badgeKey={pkg.key} />
               <span>
                 <span className="nav-dropdown-title">{pkg.shortLabel}</span>
                 <span className="nav-dropdown-sub">
@@ -90,13 +106,7 @@ function TestSeriesDropdown({ onNavigate }: { onNavigate: () => void }) {
           }}
         >
           <span style={{ display: "flex", alignItems: "center", gap: 10 }}>
-            <img
-              src={DROPDOWN_ICONS["jee-combo"]}
-              alt="JEE Advanced 2027"
-              width={28}
-              height={28}
-              style={{ borderRadius: 6, objectFit: "contain" }}
-            />
+            <DropdownBadge badgeKey="jee-combo" />
             <span>
               <span className="nav-dropdown-title">JEE Advanced 2027</span>
               <span className="nav-dropdown-sub">Paper 1 &amp; 2 Mocks</span>
@@ -115,13 +125,7 @@ function TestSeriesDropdown({ onNavigate }: { onNavigate: () => void }) {
           }}
         >
           <span style={{ display: "flex", alignItems: "center", gap: 10 }}>
-            <img
-              src={DROPDOWN_ICONS["quizrr-pass"]}
-              alt="BITSAT / MHT CET / UGEE"
-              width={28}
-              height={28}
-              style={{ borderRadius: 6, objectFit: "contain" }}
-            />
+            <DropdownBadge badgeKey="quizrr-pass" />
             <span>
               <span className="nav-dropdown-title">
                 BITSAT / MHT CET / UGEE / WBJEE

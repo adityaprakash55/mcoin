@@ -38,8 +38,7 @@ export function buildWebsiteSchema(siteUrl = getSiteUrl()) {
     "@id": `${siteUrl}/#website`,
     url: `${siteUrl}/`,
     name: SITE_NAME,
-    alternateName: ["MathonGo", "www.mathongo.co.in"],
-    description: `Independent student guide for verified MathonGo coupons, Quizrr discount code ${COUPON_CODE} (₹200 to ₹1,000 extra OFF), JEE Main 2027 percentile & rank tools.`,
+    description: `Student-verified guide for MathonGo coupons, Quizrr discount code ${COUPON_CODE} (₹200 to ₹1,000 extra OFF), JEE Main 2027 percentile & rank tools.`,
     inLanguage: "en-IN",
     publisher: { "@id": `${siteUrl}/#organization` },
   };
@@ -122,13 +121,13 @@ export function buildOfferCatalogSchema(
       item: {
         "@type": "Offer",
         name: `${pkg.name} — ${pkg.discountPill} with Code ${COUPON_CODE}`,
-        url: pkg.referralLink,
+        url: `${siteUrl}/coupon#${pkg.key}`,
         price: pkg.numericPrice,
         priceCurrency: "INR",
         validFrom: "2026-11-01",
         priceValidUntil: "2027-11-01",
         availability: "https://schema.org/InStock",
-        seller: { "@type": "Organization", name: "MathonGo Quizrr" },
+        seller: { "@type": "Organization", name: SITE_NAME },
       },
     })),
   };

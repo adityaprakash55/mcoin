@@ -14,8 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "daily",
       priority: 1.0,
       images: [
-        `${siteUrl}/code.webp`,
-        `${siteUrl}/code-mobile.webp`,
+        `${siteUrl}/jee-toppers-hero.jpg`,
         `${siteUrl}/mathongo-offer.jpg`,
       ],
     },
