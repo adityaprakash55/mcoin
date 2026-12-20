@@ -68,20 +68,28 @@ export const metadata: Metadata = {
 
 const CHECKOUT_FAQS: FaqEntry[] = [
   {
-    q: `How much discount does code ${COUPON_CODE} give?`,
+    q: `How much discount does MathonGo coupon code ${COUPON_CODE} give?`,
     a: `${COUPON_CODE} gives ₹1,000 OFF Quizrr Pass (₹13,999 net), ₹500 OFF JEE Main + Advanced Combo (₹8,490 net) and NEET 2027 (₹5,500 net), and ₹200 OFF JEE Main 2027 (₹5,800 net).`,
   },
   {
     q: `Does ${COUPON_CODE} keep my 99%ile 100% fee refund active?`,
-    a: `Yes. Students scoring 99.00+ percentile in JEE Main 2027 receive a 100% refund of their net paid amount.`,
+    a: `Yes. Students scoring 99.00+ percentile in JEE Main 2027 Session 1 or Session 2 receive a 100% refund of their net paid amount upon submitting their NTA scorecard.`,
   },
   {
-    q: `What if ${COUPON_CODE} shows invalid at checkout?`,
-    a: `Enter ${COUPON_CODE} in uppercase with no extra spaces, or click the yellow Get Discount link on your batch card above.`,
+    q: `What if ${COUPON_CODE} shows invalid at Quizrr checkout?`,
+    a: `Enter ${COUPON_CODE} in uppercase with no extra spaces, or click the yellow Get Discount button on your batch card above to load Quizrr with the coupon parameter pre-filled.`,
   },
   {
-    q: "Does Quizrr Pass cover BITSAT, UGEE, and WBJEE?",
+    q: "Does Quizrr Pass cover BITSAT, UGEE, MHT CET, and WBJEE?",
     a: `Yes. Quizrr Pass 2027 includes 13 engineering exams (JEE Main, Advanced, BITSAT, UGEE, WBJEE, VITEEE, MHT CET, COMEDK & MET) with ₹1,000 extra OFF.`,
+  },
+  {
+    q: "Where do I enter the coupon code—MARKS App or Quizrr?",
+    a: `Redeem ${COUPON_CODE} on the Quizrr web checkout screen (quizrr.in) inside the "Have a Coupon Code?" box before payment—not inside the free MARKS PYQ app.`,
+  },
+  {
+    q: "Why do legacy codes like MATH10 or QUIZRR500 fail?",
+    a: `Older campaign strings from 2024–2026 are deactivated. Use active 2027 code ${COUPON_CODE} or launch your batch directly from the cards above.`,
   },
 ];
 

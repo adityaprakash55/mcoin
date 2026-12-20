@@ -14,14 +14,14 @@ export function GET() {
 
   const items = [
     {
-      title: `MathonGo Coupons 2027 (${COUPON_CODE}) — Verified Quizrr Discount Codes`,
+      title: `MathonGo Coupon 2027 (${COUPON_CODE}) — Verified Quizrr Coupon & JEE Lab`,
       link: `${siteUrl}/`,
-      description: `Verified MathonGo coupons (${COUPON_CODE}) for ${SHORT_MONTH_YEAR}: ₹1,000 OFF Quizrr Pass (₹13,999), ₹500 OFF Combo & NEET, ₹200 OFF JEE Main (₹5,800), plus 3-subject NTA CBT demo and JEE Mock Lab.`,
+      description: `Verified MathonGo coupon (${COUPON_CODE}) for ${SHORT_MONTH_YEAR}: ₹1,000 OFF Quizrr Pass (₹13,999), ₹500 OFF Combo & NEET, ₹200 OFF JEE Main (₹5,800), plus 3-subject NTA CBT demo and JEE Mock Lab.`,
     },
     {
-      title: `Quizrr Batch Checkout & Code ${COUPON_CODE} Verification (${SHORT_MONTH_YEAR})`,
+      title: `MathonGo Coupon Code ${COUPON_CODE} — Batch Checkout (${SHORT_MONTH_YEAR})`,
       link: `${siteUrl}/coupon`,
-      description: `Direct Quizrr batch checkout links, manual cart verification log, and checkout troubleshooting for code ${COUPON_CODE}.`,
+      description: `Direct Quizrr batch checkout links, net fee breakdown, and troubleshooting for MathonGo coupon code ${COUPON_CODE}.`,
     },
     {
       title: `JEE Main Rank Predictor 2027 — Free JEE Mains Rank & Percentile Calculator`,
