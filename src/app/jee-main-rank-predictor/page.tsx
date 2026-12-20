@@ -409,7 +409,7 @@ export default function JeeRankPredictorPage() {
             <a
               href={REFERRAL_LINKS.jeeMain}
               target="_blank"
-              rel="noopener noreferrer sponsored"
+              rel="nofollow sponsored noopener noreferrer"
               className="cta-btn-primary"
             >
               Get Quizrr JEE Main 2027 ({COUPON_CODE}) &rarr;

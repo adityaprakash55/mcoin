@@ -250,7 +250,7 @@ export default function CouponDirectoryPage() {
                       <a
                         href={pkg.referralLink}
                         target="_blank"
-                        rel="noopener noreferrer sponsored"
+                        rel="nofollow sponsored noopener noreferrer"
                         className="btn-tab-direct"
                       >
                         Get Discount →
@@ -299,6 +299,60 @@ export default function CouponDirectoryPage() {
                 Confirm ₹200–₹1,000 OFF and lock 99%ile refund eligibility.
               </div>
             </div>
+          </div>
+        </section>
+
+        <div className="divider" />
+
+        {/* Concise Value & Net Fee Matrix */}
+        <section id="value-breakdown" className="section-block">
+          <span className="section-tag">2027 Savings Summary</span>
+          <h2 className="section-h2">
+            Net Fee &amp; Cost-Per-Test Breakdown ({COUPON_CODE})
+          </h2>
+          <p className="section-desc" style={{ marginBottom: 18 }}>
+            Exact rupee savings and scholarship refund eligibility across all
+            four Quizrr 2027 packages when applying{" "}
+            <strong>{COUPON_CODE}</strong>.
+          </p>
+          <div className="table-wrap">
+            <table className="comp-table">
+              <thead>
+                <tr>
+                  <th>Batch</th>
+                  <th>Test Count</th>
+                  <th>Offer Fee</th>
+                  <th>Code {COUPON_CODE}</th>
+                  <th className="featured">Net Payable</th>
+                  <th>99%ile Refund</th>
+                </tr>
+              </thead>
+              <tbody>
+                {BATCH_PACKAGES.map((pkg) => (
+                  <tr key={`val-${pkg.key}`}>
+                    <td className="metric">
+                      <strong>{pkg.name}</strong>
+                    </td>
+                    <td>{pkg.testCountLabel}</td>
+                    <td>{pkg.offer}</td>
+                    <td style={{ color: "var(--yellow-text)", fontWeight: 800 }}>
+                      {pkg.discountPill}
+                    </td>
+                    <td
+                      className="featured"
+                      style={{
+                        color: "var(--green)",
+                        fontWeight: 800,
+                        fontFamily: "var(--mono)",
+                      }}
+                    >
+                      {pkg.net}
+                    </td>
+                    <td>{pkg.scholarshipTerm}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </div>
         </section>
 

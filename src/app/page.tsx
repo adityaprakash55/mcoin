@@ -21,6 +21,10 @@ import {
 import { HomeNavbar, MobileFloatingDock } from "@/components/SiteChrome";
 import { SiteFooter } from "@/components/SiteFooter";
 import { HeroCouponStrip } from "@/components/CopyCodeBadge";
+import { PercentileEstimator } from "@/components/PercentileEstimator";
+import { NegativeMarkingSim } from "@/components/NegativeMarkingSim";
+import { FeeCalculator } from "@/components/FeeCalculator";
+import { CbtDemo } from "@/components/CbtDemo";
 
 export const revalidate = 3600;
 
@@ -380,7 +384,7 @@ export default function HomePage() {
                 <a
                   href={REFERRAL_LINKS.quizrrPass}
                   target="_blank"
-                  rel="noopener noreferrer sponsored"
+                  rel="nofollow sponsored noopener noreferrer"
                   className="btn-tab-direct"
                   style={{ width: "auto", padding: "12px 22px" }}
                 >
@@ -502,7 +506,7 @@ export default function HomePage() {
                       <a
                         href={pkg.referralLink}
                         target="_blank"
-                        rel="noopener noreferrer sponsored"
+                        rel="nofollow sponsored noopener noreferrer"
                         className="btn-tab-direct"
                       >
                         Unlock {pkg.net} &rarr;
@@ -515,15 +519,13 @@ export default function HomePage() {
 
             <div className="exam-pill-strip">
               {MORE_EXAMS.map((exam) => (
-                <a
+                <Link
                   key={exam}
-                  href={REFERRAL_LINKS.quizrrPass}
-                  target="_blank"
-                  rel="noopener noreferrer sponsored"
+                  href="/quizrr-pass-review-2027"
                   className="exam-pill-link"
                 >
                   {exam} &rarr;
-                </a>
+                </Link>
               ))}
             </div>
           </section>
@@ -559,17 +561,43 @@ export default function HomePage() {
                   >
                     {track.desc}
                   </p>
-                  <a
-                    href={track.href}
-                    target="_blank"
-                    rel="noopener noreferrer sponsored"
+                  <Link
+                    href="/coupon"
                     className="inline-link"
                     style={{ marginTop: "auto" }}
                   >
                     View Batch Offer &rarr;
-                  </a>
+                  </Link>
                 </div>
               ))}
+            </div>
+          </section>
+
+          <div className="divider" />
+
+          {/* ── INTERACTIVE JEE 2027 TOOLS LAB (#jee-tools) ── */}
+          <section id="jee-tools" className="section-block">
+            <span className="section-tag">Interactive Student Utilities</span>
+            <h2 className="section-h2">
+              Free JEE 2027 Percentile, Negative Marking &amp; CBT Lab
+            </h2>
+            <p className="section-desc">
+              Benchmark your mock score against NTA shift curves, simulate
+              negative-marking rank penalties, calculate net Quizrr fees, and
+              practice a 3-subject CBT mini-mock.
+            </p>
+
+            <div className="fee-calc-grid" style={{ marginTop: 22 }}>
+              <PercentileEstimator />
+              <FeeCalculator />
+            </div>
+
+            <div style={{ marginTop: 28 }}>
+              <NegativeMarkingSim />
+            </div>
+
+            <div style={{ marginTop: 28 }}>
+              <CbtDemo />
             </div>
           </section>
 

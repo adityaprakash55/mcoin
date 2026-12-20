@@ -33,7 +33,7 @@ export function SiteFooter({ variant = "home" }: { variant?: "home" | "coupon" }
                   <a
                     href={pkg.referralLink}
                     target="_blank"
-                    rel="noopener noreferrer sponsored"
+                    rel="nofollow sponsored noopener noreferrer"
                   >
                     {pkg.shortLabel} ↗
                   </a>

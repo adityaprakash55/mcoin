@@ -16,8 +16,8 @@ const SITE_URL = getSiteUrl();
 const PAGE_URL = `${SITE_URL}/allen-vs-motion-vs-mathongo-test-series`;
 
 export const metadata: Metadata = {
-  title: "Allen vs Motion vs MathonGo Test Series 2027 Comparison",
-  description: `Compare Allen Leader CBT, Motion, PW, and MathonGo Quizrr for JEE 2027. NTA interface replica, test counts, analytics depth, and code ${COUPON_CODE} net fee.`,
+  title: "MathonGo Quizrr vs Allen Digital vs Motion 2027 JEE Test Series",
+  description: `2027 JEE Main & Advanced test series benchmark: compare NTA TCS iON interface accuracy, test counts, analytics, and net fee with code ${COUPON_CODE}.`,
   alternates: { canonical: PAGE_URL },
   openGraph: {
     type: "article",

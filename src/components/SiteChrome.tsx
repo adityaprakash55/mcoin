@@ -76,7 +76,7 @@ function TestSeriesDropdown({ onNavigate }: { onNavigate: () => void }) {
             key={pkg.key}
             href={pkg.referralLink}
             target="_blank"
-            rel="noopener noreferrer sponsored"
+            rel="nofollow sponsored noopener noreferrer"
             className="nav-dropdown-item"
             onClick={() => {
               setDropdownOpen(false);
@@ -98,7 +98,7 @@ function TestSeriesDropdown({ onNavigate }: { onNavigate: () => void }) {
         <a
           href={REFERRAL_LINKS.jeeCombo}
           target="_blank"
-          rel="noopener noreferrer sponsored"
+          rel="nofollow sponsored noopener noreferrer"
           className="nav-dropdown-item"
           onClick={() => {
             setDropdownOpen(false);
@@ -117,7 +117,7 @@ function TestSeriesDropdown({ onNavigate }: { onNavigate: () => void }) {
         <a
           href={REFERRAL_LINKS.quizrrPass}
           target="_blank"
-          rel="noopener noreferrer sponsored"
+          rel="nofollow sponsored noopener noreferrer"
           className="nav-dropdown-item"
           onClick={() => {
             setDropdownOpen(false);

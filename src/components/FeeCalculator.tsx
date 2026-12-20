@@ -91,7 +91,7 @@ export function FeeCalculator() {
           id="directPortalLink"
           href={current.referralLink}
           target="_blank"
-          rel="noopener noreferrer sponsored"
+          rel="nofollow sponsored noopener noreferrer"
           className="btn-calc-action btn-calc-direct"
         >
           Open with Code Applied ↗

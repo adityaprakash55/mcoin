@@ -17,8 +17,8 @@ const SITE_URL = getSiteUrl();
 const PAGE_URL = `${SITE_URL}/when-to-buy-mathongo-test-series-diwali-sale`;
 
 export const metadata: Metadata = {
-  title: `When to Buy MathonGo Test Series: 2027 Sale & Coupon Code ${COUPON_CODE}`,
-  description: `Best time to purchase MathonGo Quizrr test series for JEE 2027: discount windows, launch dates, price trends, and year-round savings with MathonGo discount code ${COUPON_CODE}.`,
+  title: `Best Time to Buy MathonGo Test Series 2027 & Sale vs Code ${COUPON_CODE}`,
+  description: `JEE 2027 Quizrr enrollment calendar: QAFT launch schedule, seasonal sale windows, and year-round savings with MathonGo coupon ${COUPON_CODE}.`,
   keywords: [
     "When to buy MathonGo test series",
     "MathonGo sale discount 2027",
