@@ -26,10 +26,9 @@ const SITE_URL = getSiteUrl();
 const PAGE_URL = `${SITE_URL}/jee-main-rank-predictor`;
 
 export const metadata: Metadata = {
-  title:
-    "JEE Main Rank Predictor 2027 — Free JEE Mains Rank & Percentile Calculator",
+  title: "JEE Main Rank Predictor 2027 — Free Rank & Percentile Calculator",
   description:
-    "Free JEE Main Rank Predictor 2027 & JEE Mains Rank Calculator: Predict your CRL rank, category rank (General, OBC-NCL, EWS, SC, ST), NIT/IIIT college range & JEE Advanced cutoff from marks or percentile.",
+    "Free JEE Main Rank Predictor 2027: calculate CRL & category rank (General, OBC-NCL, EWS, SC, ST), NIT/IIIT range & JEE Advanced cutoff from marks or %ile.",
   keywords: [
     "JEE rank predictor",
     "JEE main rank predictor",

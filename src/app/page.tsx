@@ -32,7 +32,7 @@ const SITE_URL = getSiteUrl();
 
 export const metadata: Metadata = {
   title: `MathonGo Coupons 2027 (${COUPON_CODE}) — Quizrr Discounts & JEE Prep`,
-  description: `Verified MathonGo coupons (${COUPON_CODE}) for ${SHORT_MONTH_YEAR}: save ₹1,000 OFF Quizrr Pass (₹13,999 net), ₹500 OFF JEE Combo & NEET, ₹200 OFF JEE Main (₹5,800) + JEE Rank Predictor & guides.`,
+  description: `Verified MathonGo coupons (${COUPON_CODE}) for ${SHORT_MONTH_YEAR}: ₹1,000 OFF Quizrr Pass (₹13,999), ₹500 OFF Combo & NEET, ₹200 OFF JEE Main + JEE tools.`,
   alternates: {
     canonical: `${SITE_URL}/`,
     languages: {

@@ -36,8 +36,8 @@ const BATCH_ICON_STYLES: Record<string, { code: string; bg: string; fg: string }
 };
 
 export const metadata: Metadata = {
-  title: `MathonGo Coupons 2027 (${COUPON_CODE}) — Verified Quizrr Discount Codes`,
-  description: `Verified MathonGo coupons (${COUPON_CODE}) for ${SHORT_MONTH_YEAR}: ₹1,000 OFF Quizrr Pass (₹13,999), ₹500 OFF JEE Combo & NEET, and ₹200 OFF JEE Main (₹5,800).`,
+  title: `MathonGo Coupon Code ${COUPON_CODE} — Batch Checkout (${SHORT_MONTH_YEAR})`,
+  description: `Apply MathonGo coupon code ${COUPON_CODE} (${SHORT_MONTH_YEAR}): ₹1,000 OFF Quizrr Pass (₹13,999), ₹500 OFF JEE Combo & NEET, and ₹200 OFF JEE Main (₹5,800).`,
   alternates: {
     canonical: `${SITE_URL}/coupon`,
     languages: { "en-IN": `${SITE_URL}/coupon` },
