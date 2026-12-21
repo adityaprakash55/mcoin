@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
-import { getSiteUrl } from "@/lib/siteConfig";
+import { getSiteUrl, SITE_HOST } from "@/lib/siteConfig";
 
-export const revalidate = 3600;
+export const dynamic = "force-dynamic";
 
 export default function robots(): MetadataRoute.Robots {
   const siteUrl = getSiteUrl();
@@ -16,13 +16,9 @@ export default function robots(): MetadataRoute.Robots {
       { userAgent: "Googlebot-Image", allow: "/" },
       { userAgent: "Google-Extended", allow: "/" },
       { userAgent: "Bingbot", allow: "/" },
-      { userAgent: "Bravebot", allow: "/" },
-      { userAgent: "Brave-Search", allow: "/" },
-      { userAgent: "DuckDuckBot", allow: "/" },
-      { userAgent: "DuckAssistBot", allow: "/" },
       { userAgent: "GPTBot", allow: "/" },
-      { userAgent: "OAI-SearchBot", allow: "/" },
       { userAgent: "ChatGPT-User", allow: "/" },
+      { userAgent: "OAI-SearchBot", allow: "/" },
       { userAgent: "ClaudeBot", allow: "/" },
       { userAgent: "Claude-SearchBot", allow: "/" },
       { userAgent: "Claude-User", allow: "/" },
@@ -31,11 +27,12 @@ export default function robots(): MetadataRoute.Robots {
       { userAgent: "Perplexity-User", allow: "/" },
       { userAgent: "Applebot", allow: "/" },
       { userAgent: "Applebot-Extended", allow: "/" },
-      { userAgent: "Amazonbot", allow: "/" },
-      { userAgent: "YouBot", allow: "/" },
+      { userAgent: "Brave-Search", allow: "/" },
       { userAgent: "Meta-ExternalAgent", allow: "/" },
+      { userAgent: "FacebookBot", allow: "/" },
       { userAgent: "CCBot", allow: "/" },
     ],
     sitemap: `${siteUrl}/sitemap.xml`,
+    host: SITE_HOST,
   };
 }

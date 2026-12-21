@@ -4,7 +4,6 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 import "./globals.css";
 import { ToastProvider } from "@/components/ToastProvider";
 import { ScrollProgressBar } from "@/components/SiteChrome";
-import { StudentSavingsFeed } from "@/components/StudentSavingsFeed";
 import { COUPON_CODE, getSiteUrl, SITE_NAME } from "@/lib/siteConfig";
 
 export const viewport: Viewport = {
@@ -17,10 +16,10 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(getSiteUrl()),
   title: {
-    default: `MathonGo Coupon 2027 (${COUPON_CODE}) — Verified Quizrr Coupon & JEE Lab`,
+    default: `MathonGo Coupon Code 2027 (${COUPON_CODE}) — MathonGo Coupons & Discount Code`,
     template: "%s",
   },
-  description: `Verified MathonGo coupons & discount code ${COUPON_CODE} for 2027: Save ₹1,000 OFF Quizrr Pass (₹13,999 net), ₹500 OFF JEE Combo & NEET, and ₹200 OFF JEE Main (₹5,800 net).`,
+  description: `Verified MathonGo coupons & discount code ${COUPON_CODE} for 2027: Get ₹1,000 OFF Quizrr Pass (₹13,999 net), ₹500 OFF JEE Combo & NEET, and ₹200 OFF JEE Main (₹5,800 net).`,
   applicationName: SITE_NAME,
   authors: [{ name: SITE_NAME, url: getSiteUrl() }],
   creator: SITE_NAME,
@@ -87,18 +86,11 @@ export default function RootLayout({
           title="LLMs.txt"
           href="/llms.txt"
         />
-        <link
-          rel="alternate"
-          type="application/rss+xml"
-          title="MathonGo Coupons &amp; JEE 2027 Updates"
-          href="/feed.xml"
-        />
       </head>
       <body>
         <ToastProvider>
           <ScrollProgressBar />
           {children}
-          <StudentSavingsFeed />
         </ToastProvider>
         <Analytics />
         <SpeedInsights />

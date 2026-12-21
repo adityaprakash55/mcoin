@@ -2,7 +2,7 @@
 
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
-import { BATCH_PACKAGES, COUPON_CODE, REFERRAL_LINKS } from "@/lib/siteConfig";
+import { COUPON_CODE } from "@/lib/siteConfig";
 import { useToast } from "./ToastProvider";
 
 export function ScrollProgressBar() {
@@ -22,153 +22,113 @@ export function ScrollProgressBar() {
   return <div id="scroll-bar" style={{ width: `${width}%` }} />;
 }
 
-const DROPDOWN_BADGES: Record<string, { label: string; bg: string; fg: string }> = {
-  "jee-main": { label: "JM", bg: "#EBF4FF", fg: "#0065DB" },
-  "jee-combo": { label: "JA", bg: "#EEFBF4", fg: "#16A36A" },
-  "quizrr-pass": { label: "13", bg: "#FFF9EB", fg: "#92400E" },
-  neet: { label: "NT", bg: "#FFF1F4", fg: "#F3164E" },
-};
-
-function DropdownBadge({ badgeKey }: { badgeKey: string }) {
-  const b = DROPDOWN_BADGES[badgeKey] || DROPDOWN_BADGES["jee-main"];
-  return (
-    <span
-      style={{
-        width: 28,
-        height: 28,
-        borderRadius: 7,
-        background: b.bg,
-        color: b.fg,
-        display: "inline-flex",
-        alignItems: "center",
-        justifyContent: "center",
-        fontFamily: "var(--mono)",
-        fontSize: "0.72rem",
-        fontWeight: 800,
-        flexShrink: 0,
-      }}
-    >
-      {b.label}
-    </span>
-  );
-}
-
-function TestSeriesDropdown({ onNavigate }: { onNavigate: () => void }) {
-  const [dropdownOpen, setDropdownOpen] = useState(false);
-
-  return (
-    <div
-      className="nav-dropdown-wrap"
-      onMouseLeave={() => setDropdownOpen(false)}
-    >
-      <button
-        type="button"
-        className="nav-link nav-dropdown-trigger"
-        aria-expanded={dropdownOpen}
-        onClick={() => setDropdownOpen((prev) => !prev)}
-      >
-        Test Series <span aria-hidden="true">▾</span>
-      </button>
-
-      <div className={`nav-dropdown-menu ${dropdownOpen ? "open" : ""}`}>
-        {BATCH_PACKAGES.map((pkg) => (
-          <a
-            key={pkg.key}
-            href={pkg.referralLink}
-            target="_blank"
-            rel="nofollow sponsored noopener noreferrer"
-            className="nav-dropdown-item"
-            onClick={() => {
-              setDropdownOpen(false);
-              onNavigate();
-            }}
-          >
-            <span style={{ display: "flex", alignItems: "center", gap: 10 }}>
-              <DropdownBadge badgeKey={pkg.key} />
-              <span>
-                <span className="nav-dropdown-title">{pkg.shortLabel}</span>
-                <span className="nav-dropdown-sub">
-                  {pkg.testCountLabel} · Net {pkg.net}
-                </span>
-              </span>
-            </span>
-            <span className="nav-dropdown-badge">{pkg.discountPill}</span>
-          </a>
-        ))}
-        <a
-          href={REFERRAL_LINKS.jeeCombo}
-          target="_blank"
-          rel="nofollow sponsored noopener noreferrer"
-          className="nav-dropdown-item"
-          onClick={() => {
-            setDropdownOpen(false);
-            onNavigate();
-          }}
-        >
-          <span style={{ display: "flex", alignItems: "center", gap: 10 }}>
-            <DropdownBadge badgeKey="jee-combo" />
-            <span>
-              <span className="nav-dropdown-title">JEE Advanced 2027</span>
-              <span className="nav-dropdown-sub">Paper 1 &amp; 2 Mocks</span>
-            </span>
-          </span>
-          <span className="nav-dropdown-badge">₹500 OFF</span>
-        </a>
-        <a
-          href={REFERRAL_LINKS.quizrrPass}
-          target="_blank"
-          rel="nofollow sponsored noopener noreferrer"
-          className="nav-dropdown-item"
-          onClick={() => {
-            setDropdownOpen(false);
-            onNavigate();
-          }}
-        >
-          <span style={{ display: "flex", alignItems: "center", gap: 10 }}>
-            <DropdownBadge badgeKey="quizrr-pass" />
-            <span>
-              <span className="nav-dropdown-title">
-                BITSAT / MHT CET / UGEE / WBJEE
-              </span>
-              <span className="nav-dropdown-sub">
-                Included in Quizrr Pass (13 Exams)
-              </span>
-            </span>
-          </span>
-          <span className="nav-dropdown-badge">₹1,000 OFF</span>
-        </a>
-      </div>
-    </div>
-  );
-}
-
-function UnifiedNavbar({ activePath }: { activePath: string }) {
+export function HomeNavbar() {
   const [open, setOpen] = useState(false);
   const { copyText } = useToast();
-  const isHome = activePath === "/";
+
   const closeNav = () => setOpen(false);
 
-  const activeStyle = {
-    color: "var(--primary-600)",
-    fontWeight: 800,
-    background: "var(--primary-50)",
-  };
+  return (
+    <header className="navbar">
+      <div className="nav-inner">
+        <Link href="/" className="brand">
+          <div className="brand-mark">
+            <img
+              src="/favicon.svg"
+              alt="MathonGo Logo"
+              width={36}
+              height={36}
+            />
+          </div>
+          <span className="brand-label">
+            JEE <span className="brand-accent">CODES</span>
+          </span>
+        </Link>
+
+        <button
+          type="button"
+          className="nav-toggle"
+          id="navToggle"
+          aria-label="Toggle Navigation Menu"
+          aria-expanded={open}
+          onClick={() => setOpen((prev) => !prev)}
+        >
+          <span />
+          <span />
+          <span />
+        </button>
+
+        <nav className={`nav-links ${open ? "open" : ""}`} id="navLinks">
+          <a href="#percentile" className="nav-link" onClick={closeNav}>
+            Percentile Predictor
+          </a>
+          <Link href="/jee-main-rank-predictor" className="nav-link" onClick={closeNav}>
+            Rank Predictor
+          </Link>
+          <a href="#negative-marking" className="nav-link" onClick={closeNav}>
+            Negative Marking
+          </a>
+          <a href="#fee-calculator" className="nav-link" onClick={closeNav}>
+            Fee Calculator
+          </a>
+          <a href="#pricing-tiers" className="nav-link" onClick={closeNav}>
+            Pricing &amp; Tiers
+          </a>
+          <a href="#cbt-demo" className="nav-link" onClick={closeNav}>
+            CBT Demo
+          </a>
+          <Link href="/coupon" className="nav-link nav-link-dir" onClick={closeNav}>
+            Coupon Directory →
+          </Link>
+        </nav>
+
+        <button
+          type="button"
+          className="nav-cta"
+          onClick={() => copyText(COUPON_CODE)}
+        >
+          Coupon Code <span className="code-chip">{COUPON_CODE}</span> Up to ₹1K Off
+        </button>
+      </div>
+    </header>
+  );
+}
+
+export function SubpageNavbar({ activePath }: { activePath: string }) {
+  const [open, setOpen] = useState(false);
+
+  const links = [
+    { href: "/", label: "NTA Mock Lab" },
+    { href: "/jee-main-rank-predictor", label: "Rank Predictor" },
+    {
+      href: "/allen-vs-motion-vs-mathongo-test-series",
+      label: "Allen vs MathonGo",
+    },
+    { href: "/quizrr-pass-review-2027", label: "Quizrr Pass Review" },
+    {
+      href: "/mathongo-99-percentile-refund-scholarship",
+      label: "99%ile Refund Rules",
+    },
+    {
+      href: "/when-to-buy-mathongo-test-series-diwali-sale",
+      label: "Sale Tracker",
+    },
+    { href: "/about", label: "About" },
+    { href: "/editorial-policy", label: "Editorial Policy" },
+  ];
 
   return (
     <>
-      <div className="hello-bar">
-        <Link href="/coupon">
-          <span>
-            Quizrr 2027 Test Series Offer Live: Apply Coupon{" "}
-            <span className="hello-bar-pill">{COUPON_CODE}</span> for up to
-            ₹1,000 Extra OFF &amp; 99%ile 100% Fee Refund &rarr;
-          </span>
-        </Link>
+      <div className="independence-bar">
+        <strong>
+          Independent student analytics &amp; coupon resource — not affiliated
+          with MathonGo Pvt. Ltd. MathonGo &amp; Quizrr are trademarks of their
+          respective owners.
+        </strong>
       </div>
-
       <header className="navbar">
         <div className="nav-inner">
-          <Link href="/" className="brand" aria-label="MathonGo home">
+          <Link href="/" className="brand">
             <div className="brand-mark">
               <img
                 src="/favicon.svg"
@@ -178,14 +138,13 @@ function UnifiedNavbar({ activePath }: { activePath: string }) {
               />
             </div>
             <span className="brand-label">
-              Mathon<span className="brand-accent">Go</span>
+              JEE Lab <span className="brand-accent">2027</span>
             </span>
           </Link>
 
           <button
             type="button"
             className="nav-toggle"
-            id="navToggle"
             aria-label="Toggle Navigation Menu"
             aria-expanded={open}
             onClick={() => setOpen((prev) => !prev)}
@@ -195,75 +154,36 @@ function UnifiedNavbar({ activePath }: { activePath: string }) {
             <span />
           </button>
 
-          <nav className={`nav-links ${open ? "open" : ""}`} id="navLinks">
-            <TestSeriesDropdown onNavigate={closeNav} />
-            <Link
-              href={isHome ? "#courses" : "/#courses"}
-              className="nav-link"
-              onClick={closeNav}
-            >
-              Courses
-            </Link>
-            <Link
-              href={isHome ? "#results" : "/#results"}
-              className="nav-link"
-              onClick={closeNav}
-            >
-              Results
-            </Link>
-            <Link
-              href={isHome ? "#pyq-books" : "/#pyq-books"}
-              className="nav-link"
-              onClick={closeNav}
-            >
-              Free Resources
-            </Link>
-            <Link
-              href="/jee-main-rank-predictor"
-              className="nav-link"
-              style={
-                activePath === "/jee-main-rank-predictor"
-                  ? activeStyle
-                  : undefined
-              }
-              onClick={closeNav}
-            >
-              Rank Predictor
-            </Link>
-            <Link
-              href="/coupon"
-              className="nav-link nav-link-dir"
-              style={activePath === "/coupon" ? activeStyle : undefined}
-              onClick={closeNav}
-            >
-              MathonGo Coupons →
-            </Link>
+          <nav className={`nav-links ${open ? "open" : ""}`}>
+            {links.map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                className="nav-link"
+                style={
+                  activePath === item.href
+                    ? { color: "var(--primary-600)", fontWeight: 800, background: "var(--primary-50)" }
+                    : undefined
+                }
+                onClick={() => setOpen(false)}
+              >
+                {item.label}
+              </Link>
+            ))}
           </nav>
 
-          <button
-            type="button"
-            className="nav-cta"
-            onClick={() => copyText(COUPON_CODE)}
-          >
-            Code <span className="code-chip">{COUPON_CODE}</span> Up to ₹1K Off
-          </button>
+          <Link href="/coupon" className="nav-cta">
+            Coupon Code <span className="code-chip">{COUPON_CODE}</span> Up to ₹1K Off
+          </Link>
         </div>
       </header>
     </>
   );
 }
 
-export function HomeNavbar() {
-  return <UnifiedNavbar activePath="/" />;
-}
-
-export function SubpageNavbar({ activePath }: { activePath: string }) {
-  return <UnifiedNavbar activePath={activePath} />;
-}
-
 export function MobileFloatingDock({
   ctaHref = "/coupon",
-  ctaLabel = "MathonGo Coupons ↗",
+  ctaLabel = "Choose Batch ↗",
 }: {
   ctaHref?: string;
   ctaLabel?: string;

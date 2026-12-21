@@ -17,8 +17,8 @@ const SITE_URL = getSiteUrl();
 const PAGE_URL = `${SITE_URL}/quizrr-pass-review-2027`;
 
 export const metadata: Metadata = {
-  title: `Quizrr Pass 2027 Worth It? 13-Exam Review & Coupon ${COUPON_CODE}`,
-  description: `Detailed Quizrr Pass 2027 breakdown for JEE, BITSAT & UGEE: 2,500+ tests, analytics depth, 99%ile refund rules, and ₹13,999 net fee using ${COUPON_CODE}.`,
+  title: `Quizrr Pass Review 2027: MathonGo Coupon Code ${COUPON_CODE} (₹1,000 OFF)`,
+  description: `Honest Quizrr Pass 2027 review for 13 engineering exams. Features, 2,500+ tests, 99%ile refund, and verified ₹13,999 net checkout with MathonGo discount code ${COUPON_CODE}.`,
   keywords: [
     "Quizrr Pass coupon code",
     "Quizrr Pass review 2027",
@@ -285,12 +285,11 @@ export default function QuizrrPassReviewPage() {
             To test your shift score or simulate negative marking deductions
             before enrolling, visit our homepage{" "}
             <Link href="/" className="inline-link">
-              MathonGo Coupons 2027 ({COUPON_CODE})
+              MathonGo Coupon Code 2027 ({COUPON_CODE})
             </Link>
-            . To view individual test batches with direct checkout links, browse
-            our{" "}
+            . To view individual test batches with code pre-applied, browse our{" "}
             <Link href="/coupon" className="inline-link">
-              Quizrr Batch Checkout Directory
+              Verified Quizrr Checkout Directory
             </Link>
             .
           </p>

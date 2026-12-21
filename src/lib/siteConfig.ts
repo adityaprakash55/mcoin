@@ -1,12 +1,11 @@
 export const COUPON_CODE = "MG27WFX";
 
-export const SITE_NAME = "MathonGo Coupons";
+export const SITE_NAME = "MathonGo Coupons & JEE 2027 Mock Analytics Lab";
 export const SITE_DOMAIN = "mathongo.co.in";
 export const SITE_HOST = "www.mathongo.co.in";
 export const DEFAULT_SITE_URL = "https://www.mathongo.co.in";
-export const LAST_VERIFIED_DATE = "December 21, 2026";
-export const SHORT_MONTH_YEAR = "Dec 2026";
-export const LAST_MODIFIED_ISO = "2026-12-21T01:56:58+05:30";
+export const LAST_VERIFIED_DATE = "December 8, 2026";
+export const LAST_MODIFIED_ISO = "2026-12-08T18:33:00+05:30";
 
 export function getSiteUrl(): string {
   return (process.env.NEXT_PUBLIC_SITE_URL || DEFAULT_SITE_URL).replace(/\/$/, "");
@@ -50,8 +49,7 @@ export const BATCH_PACKAGES: BatchPackage[] = [
     net: "₹5,800",
     numericPrice: "5800.00",
     scholarshipTerm: "100% net refund on 99.00+ percentile",
-    referralLink:
-      "https://www.quizrr.in/jee-main-test-series?amount_to_pay=5800&discount_value=6200&coupon=MG27WFX",
+    referralLink: "https://cutt.ly/yyQbJedZ",
     featured: true,
   },
   {
@@ -70,8 +68,7 @@ export const BATCH_PACKAGES: BatchPackage[] = [
     net: "₹8,490",
     numericPrice: "8490.00",
     scholarshipTerm: "Up to 100% refund on top JEE performance",
-    referralLink:
-      "https://www.quizrr.in/jee-main-advanced-test-series?amount_to_pay=8490&discount_value=12500&coupon=MG27WFX",
+    referralLink: "https://cutt.ly/eyQbJbu4",
   },
   {
     key: "quizrr-pass",
@@ -89,7 +86,7 @@ export const BATCH_PACKAGES: BatchPackage[] = [
     net: "₹13,999",
     numericPrice: "13999.00",
     scholarshipTerm: "Complete 13-exam access; eligible for 99%ile refund",
-    referralLink: "https://www.quizrr.in/pass?coupon=MG27WFX",
+    referralLink: "https://cutt.ly/2yQbJCV3",
   },
   {
     key: "neet",
@@ -107,16 +104,13 @@ export const BATCH_PACKAGES: BatchPackage[] = [
     net: "₹5,500",
     numericPrice: "5500.00",
     scholarshipTerm: "100% net refund for AIR under 10,000",
-    referralLink:
-      "https://www.quizrr.in/neet-test-series?amount_to_pay=5500&discount_value=6500&coupon=MG27WFX",
+    referralLink: "https://cutt.ly/ZyQbKtSW",
   },
 ];
 
 export const REFERRAL_LINKS = {
-  jeeMain:
-    "https://www.quizrr.in/jee-main-test-series?amount_to_pay=5800&discount_value=6200&coupon=MG27WFX",
-  jeeCombo:
-    "https://www.quizrr.in/jee-main-advanced-test-series?amount_to_pay=8490&discount_value=12500&coupon=MG27WFX",
-  quizrrPass: "https://www.quizrr.in/pass?coupon=MG27WFX",
-  neet: "https://www.quizrr.in/neet-test-series?amount_to_pay=5500&discount_value=6500&coupon=MG27WFX",
+  jeeMain: "https://cutt.ly/yyQbJedZ",
+  jeeCombo: "https://cutt.ly/eyQbJbu4",
+  quizrrPass: "https://cutt.ly/2yQbJCV3",
+  neet: "https://cutt.ly/ZyQbKtSW",
 } as const;

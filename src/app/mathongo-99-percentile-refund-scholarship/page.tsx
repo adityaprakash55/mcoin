@@ -16,8 +16,8 @@ const SITE_URL = getSiteUrl();
 const PAGE_URL = `${SITE_URL}/mathongo-99-percentile-refund-scholarship`;
 
 export const metadata: Metadata = {
-  title: "MathonGo 99%ile 100% Fee Refund 2027: Eligibility & Claim",
-  description: `Complete checklist for MathonGo's 99+ percentile 100% fee refund scholarship in JEE Main 2027, claim timeline, and coupon ${COUPON_CODE} eligibility.`,
+  title: "MathonGo 99 Percentile Refund Scholarship 2027 Guide",
+  description: `Guide to MathonGo's 100% fee refund scholarship for 99+ percentile in JEE Main 2027. Eligibility criteria, claim timeline, and MathonGo coupon code ${COUPON_CODE} validity.`,
   keywords: [
     "MathonGo 99 percentile refund",
     "MathonGo refund scholarship 2027",

@@ -276,13 +276,13 @@ export default function EditorialPolicyPage() {
           <p className="article-p" style={{ marginBottom: 0 }}>
             For batch selection with code pre-applied, visit our{" "}
             <Link href="/coupon" className="inline-link">
-              Quizrr Batch Checkout Directory
+              Verified Quizrr Checkout Directory
             </Link>{" "}
-            or explore our{" "}
+            or practice on our{" "}
             <Link href="/" className="inline-link">
-              MathonGo Coupons 2027 ({COUPON_CODE})
+              MathonGo Coupon Code 2027 ({COUPON_CODE})
             </Link>{" "}
-            hub.
+            landing page.
           </p>
         </div>
       </main>

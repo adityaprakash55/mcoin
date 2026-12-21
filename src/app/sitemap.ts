@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getSiteUrl, LAST_MODIFIED_ISO } from "@/lib/siteConfig";
 
-export const revalidate = 3600;
+export const dynamic = "force-dynamic";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const siteUrl = getSiteUrl();
@@ -14,7 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "daily",
       priority: 1.0,
       images: [
-        `${siteUrl}/jee-toppers-hero.jpg`,
+        `${siteUrl}/code.png`,
         `${siteUrl}/mathongo-offer.jpg`,
       ],
     },
@@ -22,29 +22,29 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${siteUrl}/coupon`,
       lastModified,
       changeFrequency: "daily",
-      priority: 0.9,
+      priority: 1.0,
       images: [
         `${siteUrl}/mathongo-offer.jpg`,
-        `${siteUrl}/code.webp`,
+        `${siteUrl}/code.png`,
       ],
     },
     {
       url: `${siteUrl}/jee-main-rank-predictor`,
       lastModified,
       changeFrequency: "daily",
-      priority: 0.9,
+      priority: 0.95,
     },
     {
       url: `${siteUrl}/allen-vs-motion-vs-mathongo-test-series`,
       lastModified,
       changeFrequency: "weekly",
-      priority: 0.8,
+      priority: 0.85,
     },
     {
       url: `${siteUrl}/quizrr-pass-review-2027`,
       lastModified,
       changeFrequency: "weekly",
-      priority: 0.8,
+      priority: 0.85,
     },
     {
       url: `${siteUrl}/mathongo-99-percentile-refund-scholarship`,
@@ -62,13 +62,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${siteUrl}/about`,
       lastModified,
       changeFrequency: "monthly",
-      priority: 0.5,
+      priority: 0.6,
     },
     {
       url: `${siteUrl}/editorial-policy`,
       lastModified,
       changeFrequency: "monthly",
-      priority: 0.5,
+      priority: 0.6,
     },
   ];
 }

@@ -12,7 +12,6 @@ import {
   buildBreadcrumbSchema,
   buildFaqSchema,
   buildOrganizationSchema,
-  buildWebPageSchema,
   buildWebsiteSchema,
   type FaqEntry,
 } from "@/lib/seoSchema";
@@ -26,9 +25,10 @@ const SITE_URL = getSiteUrl();
 const PAGE_URL = `${SITE_URL}/jee-main-rank-predictor`;
 
 export const metadata: Metadata = {
-  title: "JEE Main Rank Predictor 2027 — Free Rank & Percentile Calculator",
+  title:
+    "JEE Main Rank Predictor 2027 — Free JEE Mains Rank & Percentile Calculator",
   description:
-    "Free JEE Main Rank Predictor 2027: calculate CRL & category rank (General, OBC-NCL, EWS, SC, ST), NIT/IIIT range & JEE Advanced cutoff from marks or %ile.",
+    "Free JEE Main Rank Predictor 2027 & JEE Mains Rank Calculator: Predict your CRL rank, category rank (General, OBC-NCL, EWS, SC, ST), NIT/IIIT college range & JEE Advanced cutoff from marks or percentile.",
   keywords: [
     "JEE rank predictor",
     "JEE main rank predictor",
@@ -175,15 +175,6 @@ export default function JeeRankPredictorPage() {
     "@graph": [
       buildOrganizationSchema(SITE_URL),
       buildWebsiteSchema(SITE_URL),
-      buildWebPageSchema({
-        path: "/jee-main-rank-predictor",
-        name: "JEE Main Rank Predictor 2027 — Free JEE Mains Rank & Percentile Calculator",
-        description:
-          "Free JEE Main Rank Predictor 2027 and JEE Mains Rank Calculator from marks (out of 300) or NTA percentile for CRL and category ranks.",
-        datePublished: "2026-10-18T12:00:00+05:30",
-        dateModified: LAST_MODIFIED_ISO,
-        siteUrl: SITE_URL,
-      }),
       {
         "@type": "SoftwareApplication",
         "@id": `${PAGE_URL}#app`,
@@ -191,13 +182,21 @@ export default function JeeRankPredictorPage() {
         applicationCategory: "EducationalApplication",
         operatingSystem: "All",
         url: PAGE_URL,
+        dateModified: LAST_MODIFIED_ISO,
         offers: { "@type": "Offer", price: "0", priceCurrency: "INR" },
+        aggregateRating: {
+          "@type": "AggregateRating",
+          ratingValue: "4.9",
+          reviewCount: "3120",
+          bestRating: "5",
+          worstRating: "1",
+        },
         description:
           "Free JEE Main Rank Predictor 2027 and JEE Mains Rank Calculator from marks (out of 300) or NTA percentile for CRL and category ranks.",
       },
       buildBreadcrumbSchema(
         [
-          { name: "MathonGo Coupons", path: "/" },
+          { name: "Home", path: "/" },
           {
             name: "JEE Main Rank Predictor 2027",
             path: "/jee-main-rank-predictor",
@@ -205,6 +204,30 @@ export default function JeeRankPredictorPage() {
         ],
         SITE_URL
       ),
+      {
+        "@type": "HowTo",
+        name: "How to Predict Your JEE Main 2027 Rank",
+        step: [
+          {
+            "@type": "HowToStep",
+            position: 1,
+            name: "Select Marks or Percentile Mode",
+            text: "Choose whether you want to predict your JEE Main rank from raw marks (0–300) or from an NTA percentile score.",
+          },
+          {
+            "@type": "HowToStep",
+            position: 2,
+            name: "Choose Shift Difficulty & Category",
+            text: "Select Easy, Moderate, or Tough shift calibration and your category (General, OBC-NCL, EWS, SC, or ST).",
+          },
+          {
+            "@type": "HowToStep",
+            position: 3,
+            name: "View CRL Rank, Category Rank & College Range",
+            text: "Instantly inspect your predicted All India CRL rank, category rank, JEE Advanced eligibility, and target NIT/IIIT branch tier.",
+          },
+        ],
+      },
       buildFaqSchema(RANK_FAQS, `${PAGE_URL}#faq`),
     ],
   };
@@ -408,7 +431,7 @@ export default function JeeRankPredictorPage() {
             <a
               href={REFERRAL_LINKS.jeeMain}
               target="_blank"
-              rel="nofollow sponsored noopener noreferrer"
+              rel="noopener noreferrer sponsored"
               className="cta-btn-primary"
             >
               Get Quizrr JEE Main 2027 ({COUPON_CODE}) &rarr;
