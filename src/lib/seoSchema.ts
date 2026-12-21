@@ -127,11 +127,10 @@ export function buildProductSchema(
   };
 }
 
-export function buildHowToSchema(siteUrl = getSiteUrl(), pagePath = "/") {
-  const prefix = pagePath === "/" ? "" : pagePath;
+export function buildHowToSchema(siteUrl = getSiteUrl()) {
   return {
     "@type": "HowTo",
-    "@id": `${siteUrl}${prefix}#howto`,
+    "@id": `${siteUrl}/#howto`,
     name: `How to Apply MathonGo Coupon Code ${COUPON_CODE} on Quizrr`,
     description: `Step-by-step instructions to claim up to ₹1,000 extra OFF on MathonGo Quizrr Test Series and Quizrr Pass 2027 using coupon code ${COUPON_CODE}.`,
     totalTime: "PT1M",
