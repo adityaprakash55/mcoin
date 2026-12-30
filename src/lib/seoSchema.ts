@@ -37,7 +37,7 @@ export function buildWebsiteSchema(siteUrl = getSiteUrl()) {
     "@id": `${siteUrl}/#website`,
     url: `${siteUrl}/`,
     name: `MathonGo Coupons & Discount Code 2027 (${COUPON_CODE})`,
-    description: `Official student coupon resource for MathonGo coupons, Quizrr discount code ${COUPON_CODE} (up to ₹1,000 OFF), JEE percentile predictor, and NTA CBT diagnostics.`,
+    description: `Official student coupon resource for MathonGo coupons, Quizrr discount code ${COUPON_CODE} (up to ₹1,500 OFF), JEE percentile predictor, and NTA CBT diagnostics.`,
     inLanguage: "en-IN",
     publisher: { "@id": `${siteUrl}/#organization` },
   };
@@ -90,7 +90,7 @@ export function buildProductSchema(
     "@type": "Product",
     "@id": `${siteUrl}${pagePath}#product`,
     name,
-    description: `MathonGo Quizrr 2027 test series packages (935+ tests, 1:1 NTA TCS iON CBT replica, 15-page analytics). Apply verified MathonGo coupon code ${COUPON_CODE} for ₹200 to ₹1,000 extra discount.`,
+    description: `MathonGo Quizrr 2027 test series packages (935+ tests, 1:1 NTA TCS iON CBT replica, 15-page analytics). Apply verified MathonGo coupon code ${COUPON_CODE} for ₹200 to ₹1,500 extra discount.`,
     image: [`${siteUrl}/mathongo-offer.jpg`, `${siteUrl}/code.png`],
     sku: "MATHONGO-QUIZRR-2027",
     mpn: COUPON_CODE,
@@ -105,7 +105,7 @@ export function buildProductSchema(
     offers: {
       "@type": "AggregateOffer",
       lowPrice: "5500.00",
-      highPrice: "13999.00",
+      highPrice: "13499.00",
       priceCurrency: "INR",
       offerCount: BATCH_PACKAGES.length,
       offers: BATCH_PACKAGES.map((pkg) => ({
@@ -132,7 +132,7 @@ export function buildHowToSchema(siteUrl = getSiteUrl()) {
     "@type": "HowTo",
     "@id": `${siteUrl}/#howto`,
     name: `How to Apply MathonGo Coupon Code ${COUPON_CODE} on Quizrr`,
-    description: `Step-by-step instructions to claim up to ₹1,000 extra OFF on MathonGo Quizrr Test Series and Quizrr Pass 2027 using coupon code ${COUPON_CODE}.`,
+    description: `Step-by-step instructions to claim up to ₹1,500 extra OFF on MathonGo Quizrr Test Series and Quizrr Pass 2027 using coupon code ${COUPON_CODE}.`,
     totalTime: "PT1M",
     step: [
       {
@@ -145,7 +145,7 @@ export function buildHowToSchema(siteUrl = getSiteUrl()) {
         "@type": "HowToStep",
         position: 2,
         name: "Select Your 2027 Test Series Batch",
-        text: "Choose JEE Main 2027 (₹5,800 net), JEE Main + Advanced Combo (₹8,490 net), Quizrr Pass 2027 (₹13,999 net), or NEET 2027 (₹5,500 net).",
+        text: "Choose JEE Main 2027 (₹5,800 net), JEE Main + Advanced Combo (₹8,490 net), Quizrr Pass 2027 (₹13,499 net), or NEET 2027 (₹5,500 net).",
       },
       {
         "@type": "HowToStep",
@@ -157,7 +157,7 @@ export function buildHowToSchema(siteUrl = getSiteUrl()) {
         "@type": "HowToStep",
         position: 4,
         name: "Verify Tiered Discount & 99%ile Refund Eligibility",
-        text: "Confirm the net price deducts ₹200 to ₹1,000 instantly and complete enrollment to lock your 99%ile 100% fee refund guarantee.",
+        text: "Confirm the net price deducts ₹200 to ₹1,500 instantly and complete enrollment to lock your 99%ile 100% fee refund guarantee.",
       },
     ],
   };

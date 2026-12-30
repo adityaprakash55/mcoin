@@ -30,7 +30,7 @@ const SITE_URL = getSiteUrl();
 
 export const metadata: Metadata = {
   title: `MathonGo Coupon Code 2027 (${COUPON_CODE}) — MathonGo Coupons & Discount Code`,
-  description: `Verified MathonGo coupons & discount code ${COUPON_CODE} for 2027: Save ₹1,000 OFF Quizrr Pass (₹13,999 net), ₹500 OFF JEE Combo & NEET, ₹200 OFF JEE Main (₹5,800 net) + interactive JEE Mock Lab.`,
+  description: `Verified MathonGo coupons & discount code ${COUPON_CODE} for 2027: Save ₹1,500 OFF Quizrr Pass (₹13,499 net), ₹500 OFF JEE Combo & NEET, ₹200 OFF JEE Main (₹5,800 net) + interactive JEE Mock Lab.`,
   keywords: [
     "MathonGo coupons",
     "MathonGo coupon code",
@@ -59,21 +59,21 @@ export const metadata: Metadata = {
     locale: "en_IN",
     url: `${SITE_URL}/`,
     title: `MathonGo Coupon Code 2027 (${COUPON_CODE}) — MathonGo Coupons & Discount Code`,
-    description: `Verified MathonGo Quizrr coupons & discount code ${COUPON_CODE}. JEE Main 2027 net ₹5,800, Quizrr Pass net ₹13,999, plus interactive score percentile predictor.`,
+    description: `Verified MathonGo Quizrr coupons & discount code ${COUPON_CODE}. JEE Main 2027 net ₹5,800, Quizrr Pass net ₹13,499, plus interactive score percentile predictor.`,
     images: [
       {
         url: `${SITE_URL}/mathongo-offer.jpg`,
         width: 1200,
         height: 630,
-        alt: `MathonGo Coupon Code 2027 ${COUPON_CODE} — Up to ₹1,000 OFF on Quizrr Test Series`,
+        alt: `MathonGo Coupon Code 2027 ${COUPON_CODE} — Up to ₹1,500 OFF on Quizrr Test Series`,
       },
     ],
     siteName: SITE_NAME,
   },
   twitter: {
     card: "summary_large_image",
-    title: `MathonGo Coupon Code 2027 (${COUPON_CODE}) — Up to ₹1,000 OFF`,
-    description: `Verified MathonGo coupons & discount code ${COUPON_CODE}: ₹1,000 OFF Quizrr Pass, ₹500 OFF Combo & NEET, ₹200 OFF JEE Main 2027.`,
+    title: `MathonGo Coupon Code 2027 (${COUPON_CODE}) — Up to ₹1,500 OFF`,
+    description: `Verified MathonGo coupons & discount code ${COUPON_CODE}: ₹1,500 OFF Quizrr Pass, ₹500 OFF Combo & NEET, ₹200 OFF JEE Main 2027.`,
     images: [`${SITE_URL}/mathongo-offer.jpg`],
   },
 };
@@ -81,7 +81,7 @@ export const metadata: Metadata = {
 const FAQ_ITEMS: FaqEntry[] = [
   {
     q: `What is the working MathonGo coupon code for 2027 test series?`,
-    a: `The verified MathonGo coupon code for 2027 is ${COUPON_CODE}. Applying ${COUPON_CODE} on Quizrr checkout deducts ₹1,000 extra on Quizrr Pass (₹13,999 net), ₹500 extra on JEE Main + Advanced Combo (₹8,490 net) and NEET 2027 (₹5,500 net), and ₹200 extra on JEE Main 2027 (₹5,800 net).`,
+    a: `The verified MathonGo coupon code for 2027 is ${COUPON_CODE}. Applying ${COUPON_CODE} on Quizrr checkout deducts ₹1,500 extra on Quizrr Pass (₹13,499 net), ₹500 extra on JEE Main + Advanced Combo (₹8,490 net) and NEET 2027 (₹5,500 net), and ₹200 extra on JEE Main 2027 (₹5,800 net).`,
   },
   {
     q: `How much does MathonGo JEE Main 2027 Test Series cost after ${COUPON_CODE}?`,
@@ -89,7 +89,7 @@ const FAQ_ITEMS: FaqEntry[] = [
   },
   {
     q: `How much extra discount does ${COUPON_CODE} give on Quizrr Pass 2027?`,
-    a: `Quizrr Pass 2027 covers 13 engineering entrance exams (JEE Main, JEE Advanced, BITSAT, UGEE, VITEEE, MET, WBJEE, and more). Entering ${COUPON_CODE} at checkout applies the maximum ₹1,000 extra savings, reducing the net fee from ₹14,999 to ₹13,999.`,
+    a: `Quizrr Pass 2027 covers 13 engineering entrance exams (JEE Main, JEE Advanced, BITSAT, UGEE, VITEEE, MET, WBJEE, and more). Entering ${COUPON_CODE} at checkout applies the maximum ₹1,500 extra savings, reducing the net fee from ₹14,999 to ₹13,499.`,
   },
   {
     q: `Am I still eligible for MathonGo's 99 percentile 100% fee refund if I use ${COUPON_CODE}?`,
@@ -155,7 +155,7 @@ export default function HomePage() {
             <div className="banner-img-wrap">
               <Link
                 href="/coupon"
-                title={`MathonGo Coupons & Discount Code 2027 : ${COUPON_CODE} — Tap to Apply Up to ₹1,000 Off`}
+                title={`MathonGo Coupons & Discount Code 2027 : ${COUPON_CODE} — Tap to Apply Up to ₹1,500 Off`}
               >
                 <picture>
                   <source
@@ -196,9 +196,9 @@ export default function HomePage() {
                     <p className="answer-capsule-text">
                       Use verified 2027 MathonGo coupon code{" "}
                       <strong>{COUPON_CODE}</strong> on{" "}
-                      <strong>{SITE_DOMAIN}</strong> to save up to ₹1,000 extra
-                      at Quizrr checkout: <strong>₹13,999 net</strong> on Quizrr
-                      Pass (₹1,000 OFF), <strong>₹8,490 net</strong> on JEE
+                      <strong>{SITE_DOMAIN}</strong> to save up to ₹1,500 extra
+                      at Quizrr checkout: <strong>₹13,499 net</strong> on Quizrr
+                      Pass (₹1,500 OFF), <strong>₹8,490 net</strong> on JEE
                       Main + Advanced Combo (₹500 OFF),{" "}
                       <strong>₹5,500 net</strong> on NEET 2027 (₹500 OFF), and{" "}
                       <strong>₹5,800 net</strong> on JEE Main 2027 (₹200 OFF) —
@@ -211,7 +211,7 @@ export default function HomePage() {
                       </div>
                       <div className="qf-item">
                         <dt>Discount Tiers</dt>
-                        <dd>₹200 to ₹1,000 Extra OFF</dd>
+                        <dd>₹200 to ₹1,500 Extra OFF</dd>
                       </div>
                       <div className="qf-item">
                         <dt>Valid MathonGo Batches</dt>
@@ -260,7 +260,7 @@ export default function HomePage() {
                         className="hero-stat-label"
                         style={{ color: "var(--green)" }}
                       >
-                        Up to ₹1,000 OFF
+                        Up to ₹1,500 OFF
                       </span>
                     </div>
                   </div>
@@ -311,8 +311,8 @@ export default function HomePage() {
                   (net <strong>₹5,800</strong> from ₹6,000 offer / ₹12,000 MRP),{" "}
                   <strong>₹500 extra OFF</strong> on JEE Combo (net{" "}
                   <strong>₹8,490</strong>) and NEET (net <strong>₹5,500</strong>
-                  ), and <strong>₹1,000 extra OFF</strong> on Quizrr Pass (net{" "}
-                  <strong>₹13,999</strong> from ₹14,999 offer). All students
+                  ), and <strong>₹1,500 extra OFF</strong> on Quizrr Pass (net{" "}
+                  <strong>₹13,499</strong> from ₹14,999 offer). All students
                   scoring{" "}
                   <strong>
                     99+ percentile remain eligible for 100% full fee refund
@@ -336,12 +336,12 @@ export default function HomePage() {
             </h2>
             <div className="fan-direct-answer">
               Many third-party coupon sites advertise misleading &ldquo;Flat
-              ₹1,000 OFF on every series&rdquo;, whereas MathonGo Quizrr applies
+              ₹1,500 OFF on every series&rdquo;, whereas MathonGo Quizrr applies
               tiered coupon discounts. On JEE Main 2027, code{" "}
               <strong>{COUPON_CODE}</strong> deducts ₹200 off the ₹6,000 offer
               price for ₹5,800 net; on JEE Main + Advanced and NEET 2027 it
               deducts ₹500 off; and on Quizrr Pass 2027 it unlocks the full
-              ₹1,000 extra discount.
+              ₹1,500 extra discount.
             </div>
 
             <div className="table-wrap">
@@ -451,7 +451,7 @@ export default function HomePage() {
                       </span>
                     </td>
                     <td style={{ color: "var(--green)", fontWeight: 700 }}>
-                      Tiered ₹200 to ₹1,000 OFF
+                      Tiered ₹200 to ₹1,500 OFF
                     </td>
                     <td>JEE Main, Advanced Combo, Quizrr Pass, NEET</td>
                     <td>None (Unlimited use)</td>
@@ -620,7 +620,7 @@ export default function HomePage() {
                   }}
                 >
                   Confirm your cart updates (e.g. ₹5,800 net for JEE Main,
-                  ₹13,999 for Pass) and pay securely to lock your 99%ile refund
+                  ₹13,499 for Pass) and pay securely to lock your 99%ile refund
                   guarantee.
                 </p>
               </div>
@@ -647,7 +647,7 @@ export default function HomePage() {
               471 chapter-wise, 127 PYQ papers) is the only platform offering an
               authentic 1:1 NTA TCS iON replica, verified MathonGo coupon savings
               (code <strong>{COUPON_CODE}</strong> gives tiered discounts up to
-              ₹1,000 extra OFF), and a{" "}
+              ₹1,500 extra OFF), and a{" "}
               <strong>
                 100% net fee refund scholarship for 99+ percentile scorers
               </strong>
@@ -716,7 +716,7 @@ export default function HomePage() {
                   <tr>
                     <td className="metric">MathonGo Coupon Code</td>
                     <td className="featured">
-                      <CopyCodeBadge label={`${COUPON_CODE} (Up to −₹1,000)`} />
+                      <CopyCodeBadge label={`${COUPON_CODE} (Up to −₹1,500)`} />
                     </td>
                     <td>
                       <span className="badge-no">✗ No coupon code</span>
@@ -735,7 +735,7 @@ export default function HomePage() {
                         fontWeight: 800,
                       }}
                     >
-                      ₹5,800 Net (Main) • ₹13,999 (Pass)
+                      ₹5,800 Net (Main) • ₹13,499 (Pass)
                     </td>
                     <td style={{ color: "var(--muted)" }}>₹7,999</td>
                     <td style={{ color: "var(--muted)" }}>₹8,499</td>

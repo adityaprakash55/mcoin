@@ -87,7 +87,7 @@ export function HomeNavbar() {
           className="nav-cta"
           onClick={() => copyText(COUPON_CODE)}
         >
-          Coupon Code <span className="code-chip">{COUPON_CODE}</span> Up to ₹1K Off
+          Coupon Code <span className="code-chip">{COUPON_CODE}</span> Up to ₹1.5K Off
         </button>
       </div>
     </header>
@@ -173,7 +173,7 @@ export function SubpageNavbar({ activePath }: { activePath: string }) {
           </nav>
 
           <Link href="/coupon" className="nav-cta">
-            Coupon Code <span className="code-chip">{COUPON_CODE}</span> Up to ₹1K Off
+            Coupon Code <span className="code-chip">{COUPON_CODE}</span> Up to ₹1.5K Off
           </Link>
         </div>
       </header>
@@ -194,7 +194,7 @@ export function MobileFloatingDock({
     <div id="mobile-bar">
       <div className="mob-info-col">
         <span className="mob-code">{COUPON_CODE}</span>
-        <span className="mob-save">Up to ₹1,000 OFF</span>
+        <span className="mob-save">Up to ₹1,500 OFF</span>
       </div>
       <div className="mob-actions">
         <button

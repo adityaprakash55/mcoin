@@ -186,7 +186,7 @@ export default function ScholarshipPage() {
               Enroll in MathonGo 2027
             </h3>
             <p className="article-p" style={{ marginBottom: 0 }}>
-              Purchase JEE Main 2027 at ₹5,800 net, Quizrr Pass at ₹13,999 net,
+              Purchase JEE Main 2027 at ₹5,800 net, Quizrr Pass at ₹13,499 net,
               or Combo at ₹8,490 net using code{" "}
               <strong className="code-pill">{COUPON_CODE}</strong>.
             </p>
@@ -224,7 +224,7 @@ export default function ScholarshipPage() {
             </h3>
             <p className="article-p" style={{ marginBottom: 0 }}>
               MathonGo processes 100% of the net fee paid (e.g., ₹5,800 or
-              ₹13,999) within 7–10 business days to your original payment
+              ₹13,499) within 7–10 business days to your original payment
               method.
             </p>
           </div>
@@ -241,7 +241,7 @@ export default function ScholarshipPage() {
               Yes. The refund is 100% of the net amount you actually paid. If
               you paid ₹5,800 (JEE Main 2027 offer price ₹6,000 minus ₹200 via{" "}
               <strong>{COUPON_CODE}</strong>), MathonGo refunds ₹5,800. If you
-              purchased Quizrr Pass for ₹13,999 net, MathonGo refunds ₹13,999.
+              purchased Quizrr Pass for ₹13,499 net, MathonGo refunds ₹13,499.
             </div>
           </details>
           <details className="accordion">
@@ -258,7 +258,7 @@ export default function ScholarshipPage() {
             <summary>Can Quizrr Pass subscribers claim the refund?</summary>
             <div className="accordion-body">
               Yes. Quizrr Pass subscribers are eligible for the full refund of
-              the price paid (₹13,999 net with {COUPON_CODE}) if they score
+              the price paid (₹13,499 net with {COUPON_CODE}) if they score
               99.00+ percentile in JEE Main 2027.
             </div>
           </details>
@@ -266,7 +266,7 @@ export default function ScholarshipPage() {
 
         <div className="cta-box">
           <h2>
-            Start Prep Now — Save Up to ₹1,000 &amp; Lock 99%ile Refund
+            Start Prep Now — Save Up to ₹1,500 &amp; Lock 99%ile Refund
             Eligibility
           </h2>
           <p>

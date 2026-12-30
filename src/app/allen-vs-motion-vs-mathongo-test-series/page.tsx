@@ -47,7 +47,7 @@ const FAQS = [
   },
   {
     q: `What is the net fee for MathonGo JEE Main 2027 with code ${COUPON_CODE}?`,
-    a: `The standard offer price is ₹6,000 (MRP ₹12,000). Applying coupon code ${COUPON_CODE} gives ₹200 instant discount, bringing the final payable amount to ₹5,800. For Quizrr Pass (13 exams), code ${COUPON_CODE} gives ₹1,000 OFF (net ₹13,999). This includes access to all 935+ tests and video solutions.`,
+    a: `The standard offer price is ₹6,000 (MRP ₹12,000). Applying coupon code ${COUPON_CODE} gives ₹200 instant discount, bringing the final payable amount to ₹5,800. For Quizrr Pass (13 exams), code ${COUPON_CODE} gives ₹1,500 OFF (net ₹13,499). This includes access to all 935+ tests and video solutions.`,
   },
   {
     q: `Is the 100% fee refund scholarship valid when using coupon code ${COUPON_CODE}?`,
@@ -261,8 +261,8 @@ export default function AllenVsMathongoPage() {
                     ₹5,800 Net
                   </strong>{" "}
                   (₹6,000 offer price minus ₹200 via code{" "}
-                  <code>{COUPON_CODE}</code>; Quizrr Pass at ₹13,999 net with
-                  ₹1,000 OFF)
+                  <code>{COUPON_CODE}</code>; Quizrr Pass at ₹13,499 net with
+                  ₹1,500 OFF)
                 </td>
                 <td>₹8,500 – ₹14,000 (Online vs Physical CBT Center)</td>
                 <td>₹3,500 – ₹6,000</td>
@@ -462,7 +462,7 @@ export default function AllenVsMathongoPage() {
               >
                 Quizrr Pass
               </a>{" "}
-              (₹13,999 net).
+              (₹13,499 net).
             </li>
             <li>
               Click <strong>&ldquo;Proceed to Checkout&rdquo;</strong>.
@@ -473,7 +473,7 @@ export default function AllenVsMathongoPage() {
             </li>
             <li>
               Click <strong>Apply</strong>: The extra coupon discount deducts
-              immediately (₹200 off on JEE Main; ₹500 off on Combo; ₹1,000 off
+              immediately (₹200 off on JEE Main; ₹500 off on Combo; ₹1,500 off
               on Quizrr Pass).
             </li>
           </ol>
@@ -510,10 +510,10 @@ export default function AllenVsMathongoPage() {
         </div>
 
         <div className="cta-box">
-          <h2>Save Up to ₹1,000 on MathonGo Quizrr 2027</h2>
+          <h2>Save Up to ₹1,500 on MathonGo Quizrr 2027</h2>
           <p>
             Enroll in the Quizrr JEE Main 2027 Test Series (935+ tests, net
-            ₹5,800) or the Quizrr Pass (net ₹13,999) and apply verified coupon
+            ₹5,800) or the Quizrr Pass (net ₹13,499) and apply verified coupon
             code <strong>{COUPON_CODE}</strong> at checkout for instant savings.
           </p>
           <Link href="/coupon" className="cta-btn-primary">

@@ -17,8 +17,8 @@ const SITE_URL = getSiteUrl();
 const PAGE_URL = `${SITE_URL}/quizrr-pass-review-2027`;
 
 export const metadata: Metadata = {
-  title: `Quizrr Pass Review 2027: MathonGo Coupon Code ${COUPON_CODE} (₹1,000 OFF)`,
-  description: `Honest Quizrr Pass 2027 review for 13 engineering exams. Features, 2,500+ tests, 99%ile refund, and verified ₹13,999 net checkout with MathonGo discount code ${COUPON_CODE}.`,
+  title: `Quizrr Pass Review 2027: MathonGo Coupon Code ${COUPON_CODE} (₹1,500 OFF)`,
+  description: `Honest Quizrr Pass 2027 review for 13 engineering exams. Features, 2,500+ tests, 99%ile refund, and verified ₹13,499 net checkout with MathonGo discount code ${COUPON_CODE}.`,
   keywords: [
     "Quizrr Pass coupon code",
     "Quizrr Pass review 2027",
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     type: "article",
     url: PAGE_URL,
     title: `Quizrr Pass Review 2027: Code ${COUPON_CODE} Discount & Net Fee`,
-    description: `Honest Quizrr Pass 2027 review covering 13 engineering exams, 2,500+ tests, and ₹13,999 net checkout with code ${COUPON_CODE}.`,
+    description: `Honest Quizrr Pass 2027 review covering 13 engineering exams, 2,500+ tests, and ₹13,499 net checkout with code ${COUPON_CODE}.`,
     images: [`${SITE_URL}/mathongo-offer.jpg`],
     siteName: SITE_NAME,
   },
@@ -65,7 +65,7 @@ export default function QuizrrPassReviewPage() {
         author: { "@type": "Organization", name: SITE_NAME },
         datePublished: "2026-10-18",
         dateModified: LAST_MODIFIED_ISO,
-        description: `Comprehensive review of MathonGo Quizrr Pass 2027 covering 13 engineering exams, 2,500+ tests, analytics depth, 99%ile refund, pricing, and how to save ₹1,000 with code ${COUPON_CODE}.`,
+        description: `Comprehensive review of MathonGo Quizrr Pass 2027 covering 13 engineering exams, 2,500+ tests, analytics depth, 99%ile refund, pricing, and how to save ₹1,500 with code ${COUPON_CODE}.`,
       },
     ],
   };
@@ -85,7 +85,7 @@ export default function QuizrrPassReviewPage() {
         </div>
 
         <h1 className="article-h1">
-          Quizrr Pass 2027 Review — 13-Exam Coverage &amp; ₹1,000 OFF Coupon (
+          Quizrr Pass 2027 Review — 13-Exam Coverage &amp; ₹1,500 OFF Coupon (
           {COUPON_CODE})
         </h1>
 
@@ -95,7 +95,7 @@ export default function QuizrrPassReviewPage() {
           JEE Main (such as JEE Advanced, BITSAT, UGEE, VITEEE, and WBJEE).
           With MathonGo coupon code{" "}
           <strong className="code-pill">{COUPON_CODE}</strong>, you save{" "}
-          <strong>₹1,000 extra</strong> (net <strong>₹13,999</strong> vs
+          <strong>₹1,500 extra</strong> (net <strong>₹13,499</strong> vs
           ₹14,999 offer / ₹33,990 MRP) across <strong>2,500+ tests</strong> and
           keep full 99%ile fee-refund eligibility.
         </div>
@@ -313,10 +313,10 @@ export default function QuizrrPassReviewPage() {
         </div>
 
         <div className="cta-box">
-          <h2>Get Quizrr Pass with ₹1,000 OFF</h2>
+          <h2>Get Quizrr Pass with ₹1,500 OFF</h2>
           <p>
             Apply verified code <strong>{COUPON_CODE}</strong> at checkout on
-            Quizrr to get ₹1,000 EXTRA OFF on Quizrr Pass (net ₹13,999). 100%
+            Quizrr to get ₹1,500 EXTRA OFF on Quizrr Pass (net ₹13,499). 100%
             refund scholarship eligible on 99.00+ percentile.
           </p>
           <a

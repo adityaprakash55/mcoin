@@ -94,7 +94,7 @@ export default function SaleTimingPage() {
           coverage of MathonGo&apos;s scheduled 30 QAFTs and 471 chapter tests
           before Session 1. Because coupon code{" "}
           <strong className="code-pill">{COUPON_CODE}</strong> works year-round
-          (₹5,800 net JEE Main, ₹8,490 Combo, ₹13,999 Quizrr Pass, ₹5,500 NEET),
+          (₹5,800 net JEE Main, ₹8,490 Combo, ₹13,499 Quizrr Pass, ₹5,500 NEET),
           you do not need to wait for temporary flash sales to lock the lowest
           net price.
         </div>
@@ -194,7 +194,7 @@ export default function SaleTimingPage() {
             </h3>
             <p className="article-p" style={{ marginBottom: 0 }}>
               Code {COUPON_CODE} takes ₹200 OFF JEE Main (₹5,800 net), ₹500 OFF
-              Combo (₹8,490 net), and ₹1,000 OFF Quizrr Pass (₹13,999 net)
+              Combo (₹8,490 net), and ₹1,500 OFF Quizrr Pass (₹13,499 net)
               directly at checkout.
             </p>
           </div>

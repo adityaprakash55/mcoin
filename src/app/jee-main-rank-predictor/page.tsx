@@ -425,7 +425,7 @@ export default function JeeRankPredictorPage() {
             <p>
               Practice on MathonGo Quizrr&apos;s 1:1 NTA TCS iON replica with
               935+ tests and 15-page analytics. Use coupon code{" "}
-              <strong>{COUPON_CODE}</strong> for up to ₹1,000 extra OFF plus
+              <strong>{COUPON_CODE}</strong> for up to ₹1,500 extra OFF plus
               100% fee refund on 99+ percentile.
             </p>
             <a

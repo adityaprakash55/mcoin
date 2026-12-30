@@ -5,7 +5,7 @@ import { COUPON_CODE } from "@/lib/siteConfig";
 import { useToast } from "./ToastProvider";
 
 export function CopyCodeBadge({
-  label = `${COUPON_CODE} (Up to −₹1,000)`,
+  label = `${COUPON_CODE} (Up to −₹1,500)`,
 }: {
   label?: string;
 }) {

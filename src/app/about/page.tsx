@@ -82,7 +82,7 @@ export default function AboutPage() {
             <li>
               <strong>Confusing Coupon Claims:</strong> Third-party coupon
               aggregator sites frequently publish expired codes, misleading
-              &ldquo;Flat ₹1,000 OFF on everything&rdquo; headlines, or
+              &ldquo;Flat ₹1,500 OFF on everything&rdquo; headlines, or
               non-functional redirect loops.
             </li>
             <li>
@@ -162,7 +162,7 @@ export default function AboutPage() {
             <li>
               <strong>Tiered Pricing Transparency:</strong> We publish exact fee
               tiers: ₹200 off JEE Main 2027 (net ₹5,800), ₹500 off Combo (net
-              ₹8,490), ₹1,000 off Quizrr Pass (net ₹13,999), and ₹500 off NEET
+              ₹8,490), ₹1,500 off Quizrr Pass (net ₹13,499), and ₹500 off NEET
               (net ₹5,500).
             </li>
             <li>

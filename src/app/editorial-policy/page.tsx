@@ -149,7 +149,7 @@ export default function EditorialPolicyPage() {
         <div className="article-card" style={{ marginBottom: 28 }}>
           <p className="article-p">
             Many online coupon portals publish unverified blanket statements
-            like &ldquo;Flat ₹1,000 OFF on all courses&rdquo;. We strictly
+            like &ldquo;Flat ₹1,500 OFF on all courses&rdquo;. We strictly
             reject this practice. Our site adheres to a single source of truth
             configuration reflecting the verified 2027 Quizrr fee structure:
           </p>
@@ -219,7 +219,7 @@ export default function EditorialPolicyPage() {
             </li>
             <li>
               The refund applies to the net amount paid at checkout (e.g.,
-              ₹5,800 net for JEE Main or ₹13,999 net for Quizrr Pass).
+              ₹5,800 net for JEE Main or ₹13,499 net for Quizrr Pass).
             </li>
             <li>
               The claim window requires submitting your official NTA scorecard
@@ -264,7 +264,7 @@ export default function EditorialPolicyPage() {
             </li>
             <li>
               <strong>Student Savings:</strong> Using this code reduces the
-              student&apos;s checkout price by ₹200 to ₹1,000 extra beneath the
+              student&apos;s checkout price by ₹200 to ₹1,500 extra beneath the
               standard offer price.
             </li>
             <li>
