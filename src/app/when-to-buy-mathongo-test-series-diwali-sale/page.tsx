@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     url: PAGE_URL,
     title: "When to Buy MathonGo Test Series: 2027 Sale & Timing",
     description: `Data-driven guide on the best time to purchase MathonGo Quizrr test series for JEE 2027 and verified year-round savings with code ${COUPON_CODE}.`,
-    images: [`${SITE_URL}/mathongo-offer.jpg`],
+    images: [`${SITE_URL}/mathongo-offer-1500.jpg`],
     siteName: SITE_NAME,
   },
 };

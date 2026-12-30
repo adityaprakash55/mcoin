@@ -55,7 +55,7 @@ export const metadata: Metadata = {
       "Enter your expected JEE Main 2027 marks (out of 300) or NTA percentile to calculate your All India CRL rank, category rank, and NIT/IIIT eligibility.",
     images: [
       {
-        url: `${SITE_URL}/mathongo-offer.jpg`,
+        url: `${SITE_URL}/mathongo-offer-1500.jpg`,
         width: 1200,
         height: 630,
         alt: "JEE Main Rank Predictor 2027 — CRL & Category Rank Calculator",
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
     title: "JEE Main Rank Predictor 2027 — Free JEE Mains Rank Calculator",
     description:
       "Predict your JEE Main 2027 CRL rank, OBC/EWS/SC/ST category rank, and JEE Advanced qualification status instantly.",
-    images: [`${SITE_URL}/mathongo-offer.jpg`],
+    images: [`${SITE_URL}/mathongo-offer-1500.jpg`],
   },
 };
 

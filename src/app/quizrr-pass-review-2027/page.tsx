@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     url: PAGE_URL,
     title: `Quizrr Pass Review 2027: Code ${COUPON_CODE} Discount & Net Fee`,
     description: `Honest Quizrr Pass 2027 review covering 13 engineering exams, 2,500+ tests, and ₹13,499 net checkout with code ${COUPON_CODE}.`,
-    images: [`${SITE_URL}/mathongo-offer.jpg`],
+    images: [`${SITE_URL}/mathongo-offer-1500.jpg`],
     siteName: SITE_NAME,
   },
 };

@@ -54,7 +54,7 @@ export const metadata: Metadata = {
     description: `Verified MathonGo Quizrr coupon code ${COUPON_CODE}: up to ₹1,500 extra OFF on Quizrr Pass, JEE Combo, NEET & JEE Main 2027.`,
     images: [
       {
-        url: `${SITE_URL}/mathongo-offer.jpg`,
+        url: `${SITE_URL}/mathongo-offer-1500.jpg`,
         width: 1200,
         height: 630,
         alt: `MathonGo Coupons & Discount Code ${COUPON_CODE}`,
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `MathonGo Coupons (${COUPON_CODE}) | Up to ₹1,500 OFF Quizrr`,
     description: `Verified MathonGo Quizrr coupon code ${COUPON_CODE}: tiered savings up to ₹1,500 extra OFF on Quizrr Pass, JEE Main 2027, Combo & NEET.`,
-    images: [`${SITE_URL}/mathongo-offer.jpg`],
+    images: [`${SITE_URL}/mathongo-offer-1500.jpg`],
   },
 };
 

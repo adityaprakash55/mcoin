@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     url: PAGE_URL,
     title: `About Us — ${SITE_NAME}`,
     description: `Independent student peer resource providing free NTA mock diagnostics, score analytics, and verified Quizrr coupon code ${COUPON_CODE} verification.`,
-    images: [`${SITE_URL}/mathongo-offer.jpg`],
+    images: [`${SITE_URL}/mathongo-offer-1500.jpg`],
     siteName: SITE_NAME,
   },
 };

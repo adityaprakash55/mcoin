@@ -91,7 +91,7 @@ export function buildProductSchema(
     "@id": `${siteUrl}${pagePath}#product`,
     name,
     description: `MathonGo Quizrr 2027 test series packages (935+ tests, 1:1 NTA TCS iON CBT replica, 15-page analytics). Apply verified MathonGo coupon code ${COUPON_CODE} for ₹200 to ₹1,500 extra discount.`,
-    image: [`${siteUrl}/mathongo-offer.jpg`, `${siteUrl}/code.png`],
+    image: [`${siteUrl}/mathongo-offer-1500.jpg`, `${siteUrl}/code-1500.png`],
     sku: "MATHONGO-QUIZRR-2027",
     mpn: COUPON_CODE,
     brand: { "@type": "Brand", name: "MathonGo Quizrr" },

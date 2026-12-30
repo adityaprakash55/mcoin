@@ -14,8 +14,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "daily",
       priority: 1.0,
       images: [
-        `${siteUrl}/code.png`,
-        `${siteUrl}/mathongo-offer.jpg`,
+        `${siteUrl}/code-1500.png`,
+        `${siteUrl}/mathongo-offer-1500.jpg`,
       ],
     },
     {
@@ -24,8 +24,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "daily",
       priority: 1.0,
       images: [
-        `${siteUrl}/mathongo-offer.jpg`,
-        `${siteUrl}/code.png`,
+        `${siteUrl}/mathongo-offer-1500.jpg`,
+        `${siteUrl}/code-1500.png`,
       ],
     },
     {

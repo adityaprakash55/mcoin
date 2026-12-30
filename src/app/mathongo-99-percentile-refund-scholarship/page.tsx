@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     url: PAGE_URL,
     title: "MathonGo 99 Percentile Refund Scholarship 2027 Guide",
     description: `Eligibility criteria, claim steps, and verified validity with code ${COUPON_CODE} for MathonGo's 100% fee refund scholarship.`,
-    images: [`${SITE_URL}/mathongo-offer.jpg`],
+    images: [`${SITE_URL}/mathongo-offer-1500.jpg`],
     siteName: SITE_NAME,
   },
 };

@@ -25,14 +25,14 @@ export const metadata: Metadata = {
     title:
       "Allen CBT vs Motion vs MathonGo (Quizrr) vs PW Test Series for JEE 2027",
     description: `Side-by-side technical and academic comparison of Allen, Motion, PW, and MathonGo Quizrr JEE 2027 test series covering NTA CBT simulation, analytics depth, reattempt rules, and net fee after coupon code ${COUPON_CODE}.`,
-    images: [`${SITE_URL}/mathongo-offer.jpg`],
+    images: [`${SITE_URL}/mathongo-offer-1500.jpg`],
     siteName: SITE_NAME,
   },
   twitter: {
     card: "summary_large_image",
     title: "Allen vs Motion vs MathonGo vs PW Test Series 2027",
     description: `Technical comparison of JEE 2027 test series: NTA CBT accuracy, shift calibration, analytics reports, and verified discount code ${COUPON_CODE}.`,
-    images: [`${SITE_URL}/mathongo-offer.jpg`],
+    images: [`${SITE_URL}/mathongo-offer-1500.jpg`],
   },
 };
 

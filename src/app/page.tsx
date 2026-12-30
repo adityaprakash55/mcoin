@@ -62,7 +62,7 @@ export const metadata: Metadata = {
     description: `Verified MathonGo coupons & code ${COUPON_CODE}: up to ₹1,500 OFF Quizrr Pass (₹13,499), ₹500 OFF Combo & NEET, ₹200 OFF JEE Main (₹5,800).`,
     images: [
       {
-        url: `${SITE_URL}/mathongo-offer.jpg`,
+        url: `${SITE_URL}/mathongo-offer-1500.jpg`,
         width: 1200,
         height: 630,
         alt: `MathonGo Coupon Code 2027 ${COUPON_CODE} — Up to ₹1,500 OFF on Quizrr Test Series`,
@@ -74,7 +74,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `MathonGo Coupon Code 2027 (${COUPON_CODE}) — Up to ₹1,500 OFF`,
     description: `Verified MathonGo coupons & discount code ${COUPON_CODE}: ₹1,500 OFF Quizrr Pass, ₹500 OFF Combo & NEET, ₹200 OFF JEE Main 2027.`,
-    images: [`${SITE_URL}/mathongo-offer.jpg`],
+    images: [`${SITE_URL}/mathongo-offer-1500.jpg`],
   },
 };
 
@@ -160,12 +160,12 @@ export default function HomePage() {
                 <picture>
                   <source
                     media="(max-width: 640px)"
-                    srcSet="/code-mobile.webp"
+                    srcSet="/code-mobile-1500.webp"
                     type="image/webp"
                   />
-                  <source srcSet="/code.webp" type="image/webp" />
+                  <source srcSet="/code-1500.webp" type="image/webp" />
                   <img
-                    src="/code.png"
+                    src="/code-1500.png"
                     alt={`MathonGo Coupons & Discount Code 2027 : ${COUPON_CODE} — Verified Tiered Extra Discounts on Quizrr Test Series`}
                     className="promo-banner-img"
                     width={1400}

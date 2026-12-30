@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     title: `Editorial & Pricing Verification Policy — ${SITE_NAME}`,
     description:
       "Our editorial standards for verifying Quizrr pricing, NTA CBT test counts, 99 percentile scholarship refund rules, and transparent affiliate disclosures.",
-    images: [`${SITE_URL}/mathongo-offer.jpg`],
+    images: [`${SITE_URL}/mathongo-offer-1500.jpg`],
     siteName: SITE_NAME,
   },
 };

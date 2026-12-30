@@ -36,7 +36,16 @@ const nextConfig: NextConfig = {
         ],
       },
       {
-        source: "/:asset(code\\.webp|code-mobile\\.webp|code\\.png|mathongo-offer\\.jpg|favicon\\.svg|favicon\\.ico|favicon-96x96\\.png|apple-touch-icon\\.png|web-app-manifest-192x192\\.png|web-app-manifest-512x512\\.png)",
+        source: "/:asset(code\\.webp|code-mobile\\.webp|code\\.png|mathongo-offer\\.jpg|code-1500\\.webp|code-mobile-1500\\.webp|code-1500\\.png|mathongo-offer-1500\\.jpg)",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=3600, s-maxage=3600, must-revalidate",
+          },
+        ],
+      },
+      {
+        source: "/:asset(favicon\\.svg|favicon\\.ico|favicon-96x96\\.png|apple-touch-icon\\.png|web-app-manifest-192x192\\.png|web-app-manifest-512x512\\.png)",
         headers: [
           {
             key: "Cache-Control",
