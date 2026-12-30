@@ -36,7 +36,7 @@ export function buildWebsiteSchema(siteUrl = getSiteUrl()) {
     "@type": "WebSite",
     "@id": `${siteUrl}/#website`,
     url: `${siteUrl}/`,
-    name: `MathonGo Coupons & Discount Code 2027 (${COUPON_CODE})`,
+    name: `MathonGo Coupons & Code ${COUPON_CODE} — Up to ₹1,500 OFF`,
     description: `Official student coupon resource for MathonGo coupons, Quizrr discount code ${COUPON_CODE} (up to ₹1,500 OFF), JEE percentile predictor, and NTA CBT diagnostics.`,
     inLanguage: "en-IN",
     publisher: { "@id": `${siteUrl}/#organization` },

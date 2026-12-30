@@ -29,8 +29,8 @@ export const revalidate = 3600;
 const SITE_URL = getSiteUrl();
 
 export const metadata: Metadata = {
-  title: `MathonGo Coupon Code 2027 (${COUPON_CODE}) — MathonGo Coupons & Discount Code`,
-  description: `Verified MathonGo coupons & discount code ${COUPON_CODE} for 2027: Save ₹1,500 OFF Quizrr Pass (₹13,499 net), ₹500 OFF JEE Combo & NEET, ₹200 OFF JEE Main (₹5,800 net) + interactive JEE Mock Lab.`,
+  title: `MathonGo Coupon Code 2027 (${COUPON_CODE}): Up to ₹1,500 OFF`,
+  description: `Verified MathonGo coupons & code ${COUPON_CODE} for 2027: Save up to ₹1,500 OFF Quizrr Pass (₹13,499 net), ₹500 OFF Combo & NEET, ₹200 OFF JEE Main (₹5,800).`,
   keywords: [
     "MathonGo coupons",
     "MathonGo coupon code",
@@ -58,8 +58,8 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     url: `${SITE_URL}/`,
-    title: `MathonGo Coupon Code 2027 (${COUPON_CODE}) — MathonGo Coupons & Discount Code`,
-    description: `Verified MathonGo Quizrr coupons & discount code ${COUPON_CODE}. JEE Main 2027 net ₹5,800, Quizrr Pass net ₹13,499, plus interactive score percentile predictor.`,
+    title: `MathonGo Coupon Code 2027 (${COUPON_CODE}): Up to ₹1,500 OFF`,
+    description: `Verified MathonGo coupons & code ${COUPON_CODE}: up to ₹1,500 OFF Quizrr Pass (₹13,499), ₹500 OFF Combo & NEET, ₹200 OFF JEE Main (₹5,800).`,
     images: [
       {
         url: `${SITE_URL}/mathongo-offer.jpg`,
@@ -188,8 +188,8 @@ export default function HomePage() {
 
                   <h1 className="hero-h1">
                     MathonGo Coupon Code 2027 (
-                    <span className="accent">{COUPON_CODE}</span>): MathonGo
-                    Coupons, Discount Links &amp; JEE Mock Lab
+                    <span className="accent">{COUPON_CODE}</span>): Up to ₹1,500
+                    OFF &amp; JEE Mock Lab
                   </h1>
 
                   <div className="answer-capsule-box">

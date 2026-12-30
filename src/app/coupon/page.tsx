@@ -27,8 +27,8 @@ export const revalidate = 3600;
 const SITE_URL = getSiteUrl();
 
 export const metadata: Metadata = {
-  title: `MathonGo Coupons & Discount Code 2027 (${COUPON_CODE}) | Up to ₹1,500 OFF`,
-  description: `Verified MathonGo coupons & Quizrr discount code ${COUPON_CODE} for 2027 batches. Unlock ₹1,500 OFF Quizrr Pass (₹13,499), ₹500 OFF JEE Combo & NEET, and ₹200 OFF JEE Main (₹5,800).`,
+  title: `MathonGo Coupons (${COUPON_CODE}) | Up to ₹1,500 OFF Quizrr`,
+  description: `Verified MathonGo coupon ${COUPON_CODE} for 2027: Save up to ₹1,500 OFF Quizrr Pass (₹13,499), ₹500 OFF JEE Combo & NEET, ₹200 OFF JEE Main (₹5,800).`,
   keywords: [
     "MathonGo coupons",
     "Mathongo discount coupon code 2027",
@@ -50,8 +50,8 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     url: `${SITE_URL}/coupon`,
-    title: `MathonGo Coupons & Discount Code 2027 (${COUPON_CODE}) | Up to ₹1,500 OFF`,
-    description: `Verified directory for MathonGo Quizrr 2027 test series: discount code ${COUPON_CODE}, tiered savings, and direct shareable checkout links.`,
+    title: `MathonGo Coupons (${COUPON_CODE}) | Up to ₹1,500 OFF Quizrr`,
+    description: `Verified MathonGo Quizrr coupon code ${COUPON_CODE}: up to ₹1,500 extra OFF on Quizrr Pass, JEE Combo, NEET & JEE Main 2027.`,
     images: [
       {
         url: `${SITE_URL}/mathongo-offer.jpg`,
@@ -64,7 +64,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `MathonGo Coupons & Discount Code 2027 (${COUPON_CODE})`,
+    title: `MathonGo Coupons (${COUPON_CODE}) | Up to ₹1,500 OFF Quizrr`,
     description: `Verified MathonGo Quizrr coupon code ${COUPON_CODE}: tiered savings up to ₹1,500 extra OFF on Quizrr Pass, JEE Main 2027, Combo & NEET.`,
     images: [`${SITE_URL}/mathongo-offer.jpg`],
   },
